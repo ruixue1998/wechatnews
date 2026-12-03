@@ -1,1 +1,122 @@
-[]
+[
+  {
+    "title_zh": "路透社称腾讯、阿里和字节拟把部分英伟达预算转向国产芯片",
+    "content_zh": "据路透社报道，腾讯、阿里巴巴和字节跳动正在调整 2027 年的芯片和算力服务采购计划，拟把原先分配给英伟达的部分预算转向国产芯片。四名知情人士称，美国上月收紧了中国企业远程使用境外数据中心内先进英伟达算力的限制。\n\n知情人士称，腾讯可能增加对其投资的燧原科技的采购，阿里计划增加对旗下平头哥的投入。字节跳动则计划提高自研芯片投入，并继续向华为和寒武纪采购。",
+    "image_url": "",
+    "date": "2026-12-03 08:08",
+    "title_en": "Chinese Tech Giants Shift Nvidia Budgets to Domestic Chipmakers",
+    "content_en": "Chinese tech behemoths Tencent, Alibaba, and ByteDance are adjusting their 2027 procurement plans, reallocating a portion of their hardware budget originally intended for Nvidia toward domestic semiconductor suppliers, according to a Reuters report citing sources familiar with the matter.\n\nThe strategic pivot follows tighter U.S. restrictions enacted last month, which restrict Chinese companies from remotely accessing advanced Nvidia computing power hosted in overseas data centers.\n\nUnder the revised plans, Tencent is expected to increase chip purchases from Enflame Technology, a startup in which it holds a stake. Alibaba plans to boost investment in its in-house chip design unit, T-Head. Meanwhile, ByteDance aims to expand its proprietary chip development while continuing hardware purchases from Huawei and Cambricon."
+  },
+  {
+    "title_zh": "AI 推理云公司 Groq 换帅，由前谷歌云基础设施负责人接任",
+    "content_zh": "Groq 宣布任命 Sachin Gupta 为 CEO，即日生效。Gupta 此前负责谷歌云基础设施和解决方案业务，管理网络、存储和分布式云等产品及工程团队，也负责推动谷歌云的全球扩张。\n\nGroq 最初以 AI 推理芯片 LPU 起家，去年 12 月向英伟达作出非独家技术授权后继续独立运营。公司称，目前在全球 13 个数据中心拥有约 54 兆瓦已投运容量，计划明年用英伟达 Groq 3 LPX 和 Vera Rubin 系统扩容。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256373448-10.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "AI Cloud Startup Groq Names Former Google Cloud Exec Sachin Gupta as CEO",
+    "content_en": "AI inference cloud company Groq has appointed Sachin Gupta as its new Chief Executive Officer, effective immediately. Gupta previously spearheaded Google Cloud’s infrastructure and solutions division, where he managed networking, storage, distributed cloud engineering, and global expansion.\n\nOriginally built around its Language Processing Unit (LPU) chips, Groq continues to operate independently after entering a non-exclusive technology licensing agreement with Nvidia last December.\n\nGroq currently operates roughly 54 megawatts of capacity across 13 global data centers. The company plans to further scale its compute infrastructure next year using Groq 3 LPX and Nvidia's Vera Rubin systems."
+  },
+  {
+    "title_zh": "工信部拟为人形机器人制定强制标准，涉及情感交互和隐私",
+    "content_zh": "工信部就《人形机器人 伦理设计要求》强制性国家标准的制定计划公开征求意见，拟给人形机器人从研发、生产到运营、回收各环节划定伦理要求。\n\n据新华社报道，标准拟要求设备开机后持续提示机器人身份，亲密肢体交互需用户主动确认，并提供情感模式一键关闭功能，禁止诱导用户产生情感依赖。\n\n数据保护方面，还拟纳入生物特征加密存储、数据限时清理、整机报废时不可逆销毁数据等要求。\n\n同期公示的还有人形机器人电气安全、机械安全等 8 项强制性国标制修订计划，公示时间为 12 月 3 日至 9 日。",
+    "image_url": "",
+    "date": "2026-12-03 08:08",
+    "title_en": "China Proposes Mandatory Rules for Humanoid Robots Targeting Privacy and Emotional Interaction",
+    "content_en": "China’s Ministry of Industry and Information Technology (MIIT) has launched a public consultation on proposed mandatory national standards titled \"Ethical Design Requirements for Humanoid Robots.\" The framework seeks to establish ethical boundaries across every phase of a robot's lifecycle, including research, manufacturing, operation, and recycling.\n\nAccording to state media, the draft standards require humanoid robots to continuously signify their synthetic identity upon power-up. Intimate physical interaction must require explicit user confirmation, and devices must offer a one-click function to disable emotional modes while prohibiting features designed to induce emotional dependency.\n\nOn the data protection front, the proposal includes mandatory encryption for biometric data, strict retention time limits, and irreversible data destruction upon decommissioning the hardware.\n\nThe ethics initiative is part of a broader package of eight mandatory draft national standards—covering electrical and mechanical safety—open for public comment through December 9."
+  },
+  {
+    "title_zh": "💡 魏建军呼吁汽车四年一换代，称频繁推新会加快旧车贬值",
+    "content_zh": "在 11 月 27 日的广州车展上，长城汽车董事长魏建军被问及 2027 年新车投放节奏可能放缓，他说「放缓是合理的」，并呼吁行业维持约四年一换代的节奏。他提到，过去一个平台通常十年推出两代车，小众车型也有七八年才换代的情况。\n\n魏建军把车看作家庭需要长期持有的耐用品。他认为，新车迭代过快会加速上一代车型贬值，也会抬高售后成本。品牌和车型多起来以后，单款车型的保有量低，配件就容易变贵。他还提到，有的车连拆保险杠、换灯都不方便，给维修增加了不必要的麻烦。\n\n他以特斯拉 Model 3 和 Model Y 为例，两款车上市多年，仍然可以持续升级智能化功能。魏建军认为，车企控制换代节奏也有利于提高研发、配套、渠道和维修的效率，他把这些环节的效率视为车企在海外站稳脚跟的前提。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256376297-11.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "Great Wall Motor Chairman Calls for 4-Year Car Redesign Cycles to Curb Depreciation",
+    "content_en": "Great Wall Motor Chairman Wei Jianjun has urged the automotive industry to adopt a four-year vehicle redesign cycle, arguing that overly frequent product launches harm consumers and carmakers alike. Speaking at the Guangzhou Auto Show, Wei highlighted that rapid iterations accelerate the depreciation of older models and drive up after-sales maintenance costs.\n\nWei emphasized that cars should be treated as long-term durable goods rather than fast-moving consumer electronics. He pointed to Tesla's Model 3 and Model Y as successful examples of long-lasting hardware platforms that continuously evolve through software updates. A more measured product cadence, he noted, improves efficiency across R&D, supply chains, and service networks—a vital foundation for automakers expanding overseas."
+  },
+  {
+    "title_zh": "首发 13499 元，PICO 发布分体式头显 Space Pro",
+    "content_zh": "PICO 于 12 月 2 日发布混合现实头显 PICO Space Pro，并于当天在中国开售。头显用线缆连接外置计算盒，电池和主要运算单元放在盒内，佩戴时可以把盒子放进口袋或搁在桌上。\n\n头戴部分重 264 克，两块 1.35 英寸 Micro-OLED 屏幕提供单眼 4K 级显示。高通骁龙至尊空间计算处理器负责通用运算和渲染，PICO 自研的 Luna 芯片负责空间感知与追踪。头显搭载 PICO OS 6，支持眼动和手势操作，可在同一空间里布置多块虚拟屏幕。\n\n它还支持 PC 串流接入 SteamVR，可通过 SMB 或 DLNA 读取个人 NAS 里的影片，包括左右分屏的 3D 片源。\n\n头显接入豆包，用户可以就眼前的画面提问。PICO 同场公布了 Seedance Space，用于生成 180 度立体视频。\n\n16GB + 256GB 版售价 15999 元，开售前五天每天限量 1000 台以 13499 元发售。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256378687-12.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "PICO Debuts Space Pro Split MR Headset Featuring Dual 4K Micro-OLED Displays",
+    "content_en": "PICO has officially launched its new mixed-reality headset, the PICO Space Pro, featuring a tethered split design that offloads the battery and core processing unit to an external compute box. Weighing just 264 grams on the head, the device delivers a single-eye 4K visual experience powered by dual 1.35-inch Micro-OLED displays.\n\nUnder the hood, the Space Pro combines Qualcomm's Snapdragon spatial computing processor with PICO's custom Luna chip for real-time spatial tracking. Running PICO OS 6, it supports intuitive eye- and hand-tracking, multi-window spatial multitasking, PC VR streaming via SteamVR, and direct NAS video playback. The device also integrates ByteDance's Doubao AI assistant to answer queries about real-world surroundings.\n\nPriced at 15,999 RMB for the 16GB + 256GB model, PICO is offering a daily limited promotional price of 13,499 RMB for the first five days of sales."
+  },
+  {
+    "title_zh": "富士发布 X-T6 和二代 50–140mm F2.8 长焦镜头",
+    "content_zh": "富士在 12 月 2 日的巴黎 X Summit 上发布无反相机 X-T6，以及第二代 XF50-140mm F2.8 长焦变焦镜头。\n\nX-T6 搭载 4020 万像素的 X-Trans CMOS 6 HR 传感器和 X-Processor 6 处理器。富士将相位检测像素从绿色改为白色，以扩大相位对焦像素的感光范围，并更新了主体识别模型。\n\n新机支持 8K/30p 视频和最高 8 档五轴机身防抖，还增加了 FORTE CHROME 胶片模拟。X-T6 使用新的 NP-W255 电池，按富士公布的普通模式测得约可拍 590 张，也兼容上一代 NP-W235。\n\nX-T6 售价 2099 美元，约合人民币 14000 元。\n\nXF50-140mm F2.8 R LM OIS WR II 重约 615 克，较上代减重 38%、缩短约 40mm，取消了脚架环。全焦段最近对焦距离为 50cm，镜头防抖最高 5.5 档。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256380769-13.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "Fujifilm Unveils X-T6 Mirrorless Camera and Redesigned 50-140mm F2.8 Telephoto Lens",
+    "content_en": "Fujifilm officially announced its next-generation X-T6 mirrorless camera and the updated XF 50-140mm F2.8 R LM OIS WR II telephoto zoom lens at its Paris X Summit. The X-T6 features a 40.2-megapixel X-Trans CMOS 6 HR sensor paired with the X-Processor 6, bringing improved phase-detection autofocus sensitivity, enhanced subject recognition, and up to 8 stops of 5-axis in-body image stabilization.\n\nAdditional upgrades to the X-T6 include 8K/30p video recording, a new \"FORTE CHROME\" Film Simulation mode, and an upgraded NP-W255 battery offering roughly 590 shots per charge. The camera body is priced at $2,099.\n\nAlongside the camera, Fujifilm introduced the redesigned 50-140mm F2.8 telephoto lens, which is 38% lighter (weighing roughly 615 grams) and 40mm shorter than its predecessor. The updated lens removes the tripod collar, offers a 50cm minimum focus distance throughout the zoom range, and features up to 5.5 stops of optical image stabilization."
+  },
+  {
+    "title_zh": "阿里 Qoder 推出云端助手 QBot，关掉电脑也能继续处理任务",
+    "content_zh": "阿里的编程工具 Qoder 在 0.6.1 版推出云端助手 QBot。用户可以在聊天中交代任务，比如根据发布说明整理检查清单。QBot 可在云电脑上继续处理，也可把一部分工作交给已获得授权的本地设备，结果会回到对话中。\n\n阿里云在「码上 2027」大会上演示了多个 Bot 的协作方式。用户可以创建负责不同工作的 Bot，由主 Bot 分派子任务并收集结果。在安卓开发示例中，QBot 在云电脑上构建应用、完成测试，再把截图和录屏发给用户确认。\n\nQoder 同时加入 Forge 测试功能，可为开发、测试和评审分别指定模型。从 12 月 2 日起，Qoder 向个人、团队和企业订阅用户发放限时体验额度，领取和使用截至 12 月 17 日。企业用户需先由管理员启用 QBot。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256382536-14.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "Alibaba Launches QBot for Coding Tool Qoder, Enabling Offline Task Execution",
+    "content_en": "Alibaba's coding assistant Qoder has introduced a cloud-based AI agent called QBot in version 0.6.1. Users can assign tasks via a chat interface—such as generating checklists from release notes—and QBot can continue processing them on cloud virtual machines or delegate tasks to authorized local devices. Results are delivered directly back to the chat, even if the user shuts down their computer.\n\nAt Alibaba Cloud's recent developer conference, the company demonstrated multi-agent collaboration. Developers can set up specialized bots managed by a primary bot that assigns sub-tasks and consolidates the output. In an Android development demo, QBot built an app in the cloud, ran tests, and sent screenshots and screen recordings back to the developer for review.\n\nQoder 0.6.1 also introduces \"Forge,\" a testing feature allowing developers to assign specific AI models to development, testing, and code review phases. From December 2 to December 17, Alibaba is offering limited-time trial credits for individual, team, and enterprise subscribers."
+  },
+  {
+    "title_zh": "比亚迪仰望鼎曜限量版预售 208 万元，中国市场将率先交付",
+    "content_zh": "据第一财经报道，仰望汽车总经理胡晓庆在广州车展期间表示，仰望鼎曜山河鼎韵限量版的国内预售价为 208 万元，海外市场计划定价更高。该版本全球限量 399 辆，预计 2027 年开始交付，中国市场将是首站。\n\n鼎曜是仰望新设纯电豪华序列的首款车，搭载云辇-X 全主动车身控制系统。胡晓庆说，限量版前格栅镶嵌宝石，车标采用真金，车内出风口带有玉饰。她也提到，比亚迪计划将全主动车身控制技术用于旗下更多车型。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256385965-15.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "BYD's Ultra-Luxury Yangwang Unveils 2.08 Million Yuan Limited Edition SUV",
+    "content_en": "Yangwang, BYD's ultra-luxury flagship brand, announced a pre-sale price of 2.08 million RMB ($287,000) for its limited-edition \"Dingyao\" model during the Guangzhou Auto Show. Global production will be strictly capped at 399 units, with deliveries expected to begin in 2027, starting first in the Chinese market. Overseas pricing is projected to be even higher.\n\nThe Dingyao is the debut model of Yangwang's new all-electric luxury series and features BYD's advanced DiSus-X fully active body control system. To reinforce its ultra-luxury positioning, the vehicle boasts gemstone-embedded front grilles, a pure gold emblem, and genuine jade trim on the interior air vents. BYD also plans to roll out its fully active body control technology to additional models across its lineup."
+  },
+  {
+    "title_zh": "智谱开放 GLM-5.4 按量 API，沿用上一代定价",
+    "content_zh": "智谱开放平台现可按量调用 GLM-5.4。国内平台的价格与 GLM-5.3 相同，每百万 Token 的输入、输出和缓存命中分别为 8 元、28 元和 2 元。\n\nGLM-5.4 保留了 100 万 Token 上下文，输入从上一代的文本扩展到图片、视频和文件，输出为文本。模型文档列明，思考模式只能开启，可以通过参数设置推理强度。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256388838-16.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "Zhipu AI Opens GLM-5.4 API Access with Multimodal Upgrades at Unchanged Rates",
+    "content_en": "Zhipu AI has officially made its latest GLM-5.4 model available via pay-as-you-go API calls. Domestic pricing remains identical to its predecessor, GLM-5.3, set at 8 RMB per million input tokens, 28 RMB per million output tokens, and 2 RMB per million cache hits.\n\nGLM-5.4 maintains a massive 1-million-token context window while expanding input support from text-only to images, videos, and documents, generating text outputs. Technical documentation indicates that the model's \"thinking mode\" is permanently active by default, though developers can configure parameters to adjust the reasoning depth."
+  },
+  {
+    "title_zh": "字节 Seed TTS 3.0 语音合成模型在同音色盲测中排到首位",
+    "content_zh": "Artificial Analysis 12 月 2 日更新语音合成的同音色榜单，字节跳动 Seed TTS 3.0 的点估计排第一，得分区间与阿里 Qwen-Audio-3.1-TTS-Plus 重叠。测试给英语参评模型统一使用八组美式和英式音色，再由听众对生成效果投票。榜单列出的参考价格是每百万字符 20 美元。\n\n据字节旗下 BytePlus 文档，Seed TTS 3.0 支持 80 多种声音控制标签，可以在台词里逐句标注耳语、笑声或说话方式。预设音色覆盖 100 多种语言和变体。同一段音色样本可用于合成其他受支持语言的台词。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256395647-20.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "ByteDance’s Seed TTS 3.0 Tops Voice Synthesis Leaderboard in Blind Test",
+    "content_en": "ByteDance's Seed TTS 3.0 has claimed the top spot on Artificial Analysis's latest same-voice speech synthesis leaderboard, updated on December 2. Its point estimate led the rankings, overlapping in score range with Alibaba’s Qwen-Audio-3.1-TTS-Plus. The benchmark evaluated English models using eight standardized sets of American and British voices, with final scores determined by listener votes. The model is listed at a reference price of $20 per million characters.\n\nAccording to documentation from ByteDance's BytePlus platform, Seed TTS 3.0 supports over 80 voice control tags, allowing line-by-line fine-tuning for nuances such as whispering, laughter, and speaking styles. Preset voices cover more than 100 languages and regional variants, enabling a single audio sample to synthesize speech across multiple supported languages."
+  },
+  {
+    "title_zh": "ChatGPT 常驻助手 Dots 向 Plus 用户开放，覆盖英国和欧洲经济区",
+    "content_zh": "OpenAI 宣布扩大 ChatGPT 常驻助手 Dots 的开放范围。Dots 开始分批面向 Plus 用户推出，英国、瑞士和欧洲经济区同时向 Pro 用户开放。个人用户需年满 18 岁，可在桌面版或网页端创建自己的 dot。\n\nDots 拥有独立的云端电脑，用户可为它设定目标、连接应用，并决定哪些动作需要确认。它可以在对话结束后继续跟进任务，例如监测邮件和日程，发现需要处理的事项后回到对话里汇报。OpenAI 同时推出活动视图，用户可在对话里查看 dot 正在进行的工作。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256397767-21.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "OpenAI Expands ChatGPT’s Persistent Assistant ‘Dots’ to Plus Users and Europe",
+    "content_en": "OpenAI is expanding the availability of Dots, its persistent assistant for ChatGPT. The feature is rolling out in batches to ChatGPT Plus subscribers and is now available to Pro users across the UK, Switzerland, and the European Economic Area (EEA). Individual users aged 18 and older can create their own \"dot\" via the desktop app or web interface.\n\nOperating on dedicated cloud computers, each dot allows users to set goals, connect third-party applications, and configure required action approvals. Unlike standard chat sessions, Dots can continuously execute background tasks—such as monitoring emails and calendars—and report back once actionable items arise. OpenAI has also introduced an activity view within the chat interface, enabling users to monitor their dot’s real-time progress."
+  },
+  {
+    "title_zh": "谷歌升级 Gemini 实时语音，翻译开口等待缩至两秒内",
+    "content_zh": "谷歌推出实时语音模型 Gemini 4 Live 和实时翻译模型 Gemini 4 Live Translate。按谷歌测试，语音对话的首段音频等待时间从上一代的一秒多降至 0.39 秒，实时语音翻译开始播报的等待时间则从三秒多降至两秒内，支持超过 70 种语言。\n\nGemini 4 Live 已在 Gemini 应用及谷歌开发工具 Antigravity 中提供，并正向 Google 搜索的实时功能推送。翻译模型则陆续上线 Google 翻译和 Google Meet，增加自动回声抑制，方便用扬声器播放译文。\n\n两款模型也在 Google AI Studio 和 Gemini Live API 陆续开放，开发者可选用超过 2000 种预设声音。Gemini 4 Live 允许开发者调节推理强度，遇到需要调用多个工具的请求时，模型可以先用语音回应，再继续处理任务。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256400066-22.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "Google Unveils Gemini 4 Live and Live Translate with Sub-2-Second Latency",
+    "content_en": "Google has introduced Gemini 4 Live and Gemini 4 Live Translate, bringing significant performance upgrades to real-time voice interaction and translation. According to Google, initial audio response latency for voice conversations has dropped from over a second to just 0.39 seconds. Meanwhile, real-time voice translation latency has been cut from over three seconds to under two seconds, with support for more than 70 languages.\n\nGemini 4 Live is currently available in the Gemini app and Google’s Antigravity developer environment, while rolling out to Google Search’s live features. The translation model is coming to Google Translate and Google Meet, featuring automated echo cancellation for seamless speaker output.\n\nBoth models are becoming available via Google AI Studio and the Gemini Live API, offering developers access to over 2,000 preset voices. Gemini 4 Live also allows developers to tune reasoning intensity, enabling the model to deliver immediate voice replies while asynchronously executing complex tool calls."
+  },
+  {
+    "title_zh": "麦当劳中国开售 EVA 变形玩具，炸鸡桶能变成初号机",
+    "content_zh": "麦当劳中国于 12 月 2 日推出《新世纪福音战士》联动玩具。炸鸡桶、可乐杯和薯条盒分别可以变形为初号机、零号机和 2 号机。三款合计供应 50 万份。\n\n在中国内地参与活动的餐厅，通过麦当劳 App、小程序或店内自助点餐机购买餐品，可加 66 元换购一款。单笔订单最多加购三款，同款限购一件。同期还有包含真嗣、零、明日香等角色镭射徽章的联动套餐。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256401470-23.gif!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "McDonald's China Launches Evangelion Collab Featuring Transforming Fast-Food Toys",
+    "content_en": "McDonald’s China launched an official collaboration with *Neon Genesis Evangelion* on December 2, introducing a limited collection of 500,000 transforming toys. The line turns iconic fast-food packaging—a fried chicken bucket, a cola cup, and a fries box—into EVA Unit-01, Unit-00, and Unit-02, respectively.\n\nCustomers at participating locations in mainland China can purchase a toy for an additional 66 RMB with any food order placed via the McDonald's app, WeChat mini-program, or in-store kiosks. Purchases are capped at three toys per order, with a limit of one per design. McDonald's is also offering thematic meal sets that include collectible laser badges featuring characters Shinji, Rei, and Asuka."
+  },
+  {
+    "title_zh": "12306 新增购票偏好，可选择避开静音车厢",
+    "content_zh": "据梨视频报道，铁路 12306 于 12 月 1 日在部分列车的购票界面新增「请不要为我分配『静音车厢』席位」选项。购票时，旅客可以在同一栏选择优先分配静音车厢，或表达避开静音车厢的意愿。\n\n铁路 12306 客服确认了上线日期。系统会根据余票安排座位，普通车厢售罄时，勾选新选项的旅客仍可能被分到静音车厢。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256409488-24.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "China Railway's 12306 App Adds Option to Opt Out of Quiet Carriages",
+    "content_en": "China Railway’s official booking platform, 12306, updated its ticketing interface on December 1 to include a new seating preference allowing passengers to opt out of quiet carriages on select train routes. Travelers can now explicitly request to avoid quiet cars or prioritize them during booking.\n\nAccording to 12306 customer service, seat assignments remain dependent on overall ticket availability. If standard carriages sell out, passengers who selected the opt-out preference may still be assigned seats in quiet carriages."
+  },
+  {
+    "title_zh": "乐高将单卖能发声的智能积木，明年 4 月开售",
+    "content_zh": "乐高公布了两款不依附主题套装的 SMART Play 产品。其中，单块 SMART Brick 将于 2027 年 4 月在美国、英国等首发市场开售，美国售价为 29.99 美元，包装内不附充电器。\n\n先上市的是入门套装 All-in-One Activator。套装含智能积木、充电器和三个感应标签，可以拼成飞机、卡车和河马。把标签装进模型后，倾斜飞机能触发引擎声，把河马翻过来会响起鼾声。套装已开启预订，明年 1 月 1 日发售，美国售价为 39.99 美元。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256411072-25.jpg!360",
+    "date": "2026-12-03 08:08",
+    "title_en": "LEGO Unveils Standalone Sound-Emitting 'SMART Play' Bricks",
+    "content_en": "LEGO has announced two standalone SMART Play products designed to function independently of themed sets. Among them, the individual SMART Brick is scheduled to launch in initial markets—including the U.S. and the UK—in April 2027 for $29.99 USD, sold without a charger.\n\nAhead of the standalone release, LEGO will launch an entry-level \"All-in-One Activator\" kit on January 1 for $39.99 USD. Now available for pre-order, the set includes a SMART Brick, a charger, and three interactive motion tags. Building models like a plane, truck, or hippo and inserting the tags triggers dynamic sound effects, such as engine roars when tilting the plane or snoring sounds when flipping the hippo upside down."
+  }
+]
