@@ -1,122 +1,306 @@
 [
   {
-    "title_zh": "路透社称腾讯、阿里和字节拟把部分英伟达预算转向国产芯片",
-    "content_zh": "据路透社报道，腾讯、阿里巴巴和字节跳动正在调整 2027 年的芯片和算力服务采购计划，拟把原先分配给英伟达的部分预算转向国产芯片。四名知情人士称，美国上月收紧了中国企业远程使用境外数据中心内先进英伟达算力的限制。\n\n知情人士称，腾讯可能增加对其投资的燧原科技的采购，阿里计划增加对旗下平头哥的投入。字节跳动则计划提高自研芯片投入，并继续向华为和寒武纪采购。",
+    "title_zh": "苹果、OpenAI 等八家科技巨头呼吁升级互联网加密技术",
+    "content_zh": "昨天，苹果、微软、谷歌、亚马逊、Anthropic、Cloudflare、OpenAI 和甲骨文联合发声，支持各类机构尽快迁移至美国国家标准与技术研究院（NIST）的后量子密码标准。八家公司表示，正在协助机构和政府在互联网上推进这项迁移。\n\n美国国家网络总监办公室、国家安全局和网络安全与基础设施安全局 12 月 2 日联合表示，已有美国 AI 公司向政府披露了影响部分现用密码系统安全性的研究发现。\n\n三家机构评估，这些进展现阶段尚未带来迫在眉睫、波及广泛的威胁。美国国家安全局另向国家安全系统的运营方和供应商提出加快迁移的建议，包括梳理现有加密依赖，在采购中优先考虑支持后量子标准的产品。\n\n另据《纽约时报》报道，美国国家安全局（NSA）近期要求 OpenAI 和 Anthropic 暂停公开 AI 密码学研究，并将后续研究限制在一个与该机构密切协调的小型团队内。此前，两家实验室向政府披露了 AI 发现的针对结构化格密码的理论攻击方法。\n\n目前，互联网广泛使用的 RSA、椭圆曲线加密等技术，未来可能被具备足够计算能力的量子计算机破解。攻击者甚至可以提前收集加密数据，等未来再尝试解密。\n\n🔗 相关阅读：为了保护所有人的密码，全球最大的科技公司们联手了",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343602125-1.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Tech Giants Call for Urgent Global Shift to Post-Quantum Encryption",
+    "content_en": "Eight major technology leaders—including Apple, Microsoft, Google, Amazon, Anthropic, Cloudflare, OpenAI, and Oracle—have issued a joint call urging organizations worldwide to rapidly transition to the National Institute of Standards and Technology’s (NIST) post-quantum cryptography standards. The alliance announced it is actively assisting governments and institutions with this critical infrastructure upgrade.\n\nThe push comes after U.S. cybersecurity agencies revealed that AI research labs disclosed findings impacting current cryptographic systems. Reports indicate the NSA requested OpenAI and Anthropic to temporarily halt public research into AI-driven cryptography after discovering theoretical attack vectors against structured lattice cryptography.\n\nLegacy encryption standards such as RSA and Elliptic Curve Cryptography (ECC) face eventual breakdown as quantum computing advances. Security experts warn that threat actors are already harvesting encrypted internet traffic today to decrypt once quantum capabilities mature."
+  },
+  {
+    "title_zh": "微信新版适配 iPhone Duo，不再有黑边",
+    "content_zh": "微信 12 月 3 日推送 iOS 版 8.0.81。爱范儿实测发现，在折叠状态下，聊天列表和朋友圈能利用 iPhone Duo 外屏原先留白的区域，四个底部功能标签改为在屏幕右侧竖排。视频号的部分播放页面仍会为控件留出空间。\n\n新版还为 iPhone Duo 的部分界面加入了液态玻璃效果，聊天标签栏、视频返回和小窗播放按钮等控件采用悬浮样式。同版本在爱范儿测试的直板 iPhone Pro 上没有出现明显的界面变化。\n\n爱范儿核对安装包发现，这版微信改用 iOS 27.1 SDK 编译。苹果的开发文档显示，用该版本 SDK 编译的应用可以延伸至内外屏边缘，工具栏和标签栏也可移到状态栏下方竖排。\n\n新版微信还会识别摄像头和内屏分隔区域，让页面背景延伸至边缘，文字和按钮则避开遮挡。\n\n🔗 相关阅读：刚刚！微信完美适配 iPhone Duo，终于没有「公摊面积」",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343605509-2.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "WeChat Updates iOS App with Full Display Optimization for iPhone Duo",
+    "content_en": "Tencent has released WeChat version 8.0.81 for iOS, bringing native optimization for the foldable iPhone Duo. The update eliminates black borders on the display, allowing the chat list and Moments feed to stretch entirely to the screen edges.\n\nTo maximize usable real estate in folded mode, the primary bottom tab bar has been repositioned into a vertical column along the right side of the screen. The release also introduces floating control elements and liquid glass visual effects across various sub-interfaces.\n\nDeveloper analysis indicates the update was compiled with the iOS 27.1 SDK. This framework enables applications to extend seamlessly to outer and inner display margins while dynamically routing text and controls around screen hinges and camera cutouts."
+  },
+  {
+    "title_zh": "iPhone 输入法被指「文字恐怖谷」，出现异常联想现象",
+    "content_zh": "12 月 3 日，「iOS 输入法 文字恐怖谷」词条登顶热搜榜单，大量苹果用户在社交平台反馈 iOS 自带输入法出现异常联想现象。\n\n具体表现为，当用户输入「学校」二字时，候选栏会固定出现「贵阳市第四十中学」等陌生地名，且后续联想文本出现大段逻辑断裂、语义循环的破碎语句，例如无限重复「行为方式」等词汇，该现象被网友称为「文字恐怖谷」。\n\n有用户表示，自己从未去过贵阳，也没有搜索过相关学校，即便还原了所有键盘设置，问题依然存在。\n\n针对该问题，苹果客服回应称，若用户通讯录中存有相关学校名称，会优先显示；若未存过且使用的是苹果自带键盘，则一般是输入预测功能识别错误导致。\n\n此外，据白鹿视频报道，苹果客服回应表示，该问题是输入法词库记忆的原因，不会对手机造成任何损害。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343608469-3.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Bizarre iOS Keyboard Predictive Text Glitch Triggers Viral Concerns",
+    "content_en": "A strange predictive text glitch in the native iOS keyboard recently went viral across social media platforms, with users coining the term \"Text Uncanny Valley\" to describe the unsettling phenomenon.\n\nAccording to user reports, typing standard words like \"school\" caused the keyboard to suggest specific, obscure place names—such as \"Guiyang No. 40 Middle School\"—followed by infinite, nonsensical loops of repetitive phrasing. Affected users noted they had no personal connection to these locations and that resetting keyboard settings did not resolve the issue.\n\nApple customer support addressed the complaints, stating the behavior stems from predictive text recognition errors or accumulated keyboard memory, emphasizing that the issue poses no security risk or harm to devices."
+  },
+  {
+    "title_zh": "曝 Meta 考虑推出手机，智能手表项目也要复活了",
+    "content_zh": "据彭博社记者 Mark Gurman 报道，Meta 正在重新调整硬件战略，考虑开发一款类似智能手机的设备，此前搁置的智能手表项目也重新回到了产品规划中。\n\nMeta CTO Andrew Bosworth 在接受彭博社采访时表示，Muse 的出现让不少过去难以找到产品定位的硬件重新变得有意义。\n\n被问及是否会推出一款配备更大屏幕、类似手机的矩形设备时，他回答：「我会考虑的。」\n\n这套硬件战略的核心是 Muse AI。Meta 希望围绕它打造一个「设备矩阵」（Constellation），让用户可以通过不同设备与 AI 交互：\n\nBosworth 认为，AI Agent 有机会绕过传统智能手机生态对第三方 App 的依赖。Meta 计划在 2027 年进一步围绕 Muse 推进硬件布局。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343610159-4.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Meta Considers Smartphone-Like Device and Smartwatch Revival Driven by AI Breakthroughs",
+    "content_en": "Meta is re-evaluating its hardware strategy, considering the development of a smartphone-like device while resurrecting its previously shelved smartwatch project, according to Bloomberg's Mark Gurman.\n\nSpeaking to Bloomberg, Meta CTO Andrew Bosworth stated that the emergence of \"Muse AI\" has given new purpose to hardware concepts that previously struggled to find product-market fit. When asked about potentially launching a rectangular, larger-screen device similar to a smartphone, Bosworth noted he would consider it.\n\nAt the core of Meta's hardware vision is a device \"Constellation\" built around Muse AI. Bosworth believes AI agents could eventually bypass traditional smartphone ecosystems' reliance on third-party apps. Meta aims to further expand its Muse-centered hardware ecosystem by 2027."
+  },
+  {
+    "title_zh": "字节 Seed 首次公开大模型路线：坚持自研，不做蒸馏",
+    "content_zh": "字节跳动 Seed 管理层朱文佳昨天在 2026 字节跳动奖学金活动上，首次对外系统分享了团队的大模型技术思考和研发路线，回应了此前引发关注的「不蒸馏」决定。\n\n他表示，蒸馏虽然能帮助模型在短期内快速提升能力，但长期价值有限，还可能让团队失去完整的模型研发经验和方法论，因此 Seed 最终决定坚持自研。\n\n在技术路线方面，字节选择集中资源押注 Scaling，不投资其他通用大模型公司，并计划进一步扩大下一代模型的参数规模，同时提升训练数据质量、算力规模和训练效率。\n\n朱文佳还透露，字节已经在国产 AI 芯片上完整跑通预训练，未来也会用国产卡训练更大规模的模型。\n\n除了大模型训练，Seed 还在探索 AI for Science、持续学习和 Physical AI。其通用模型已经能够驱动科研工作流完成蛋白质分子设计，部分成果通过了外部 CRO 验证；机器人方向则尝试直接基于通用基座模型输出可执行动作指令。\n\n组织层面，Seed 于去年设立前沿探索部门 Seed Edge，并取消其 OKR 和绩效考核，以支持长期研究。朱文佳坦言，字节目前与 OpenAI、Anthropic 等 Frontier Labs 仍有明显差距，坚持自研也存在掉队风险，但他认为 AGI 发展仍处于序幕阶段，企业需要保持信念和勇气，继续追求智能上限。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343613796-5.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "ByteDance Seed Unveils AI Roadmap: Commits to In-House Models and Rejects Knowledge Distillation",
+    "content_en": "At a recent company event, Zhu Wenjia, head of ByteDance’s AI research arm Seed, publicly outlined the team's technical roadmap for the first time, addressing their decision to reject knowledge distillation in favor of purely in-house model development.\n\nZhu explained that while distillation offers short-term performance gains, its long-term value is limited and could strip the team of crucial R&D experience. ByteDance is instead doubling down on scaling laws, concentrating resources on expanding model parameters, improving data quality, and enhancing training efficiency without investing in outside foundation model startups. Additionally, Seed has successfully completed pre-training on domestic AI chips and plans to train even larger models on native hardware in the future.\n\nBeyond LLMs, Seed is exploring AI for Science, continuous learning, and physical AI, already achieving validated breakthroughs in protein design and direct robotic action output. To support long-term research, Seed launched an exploratory unit called \"Seed Edge\" last year, freeing it from traditional OKRs and performance evaluations. Despite acknowledging a gap with leaders like OpenAI and Anthropic, Zhu emphasized that AGI development is still in its infancy, requiring long-term conviction and vision."
+  },
+  {
+    "title_zh": "比特币跌破 5.3 万美元，17 年前的 200 枚 BTC 突然转移",
+    "content_zh": "12 月 3 日，比特币在亚洲交易时段加速下跌，随后跌破 5.3 万美元，创下 2024 年 8 月以来新低。以太坊、Solana 等加密货币也同步走低。CoinGlass 数据显示，过去 24 小时加密货币市场约有 18 亿美元仓位被强制平仓，其中多头占 90.2%。\n\n资金流向方面，美国现货比特币 ETF 11 月净流出约 62 亿美元，创产品推出以来单月纪录。不过，12 月 2 日相关 ETF 重新录得约 1.9 亿美元净流入。Glassnode 指出，部分资金流出可能来自对冲基金平掉套利仓位，并不完全代表投资者看空比特币。\n\n同日下午，Whale Alert 记录到 4 笔来自休眠约 17 年地址的比特币转账，各转出 50 BTC，合计 200 BTC，资金均转入新地址。\n\n这些交易引发了市场对后量子密码安全问题的讨论。此前，美国三家机构评估认为，目前披露的相关研究尚未对现有密码系统构成即时、广泛的威胁。目前也没有证据表明这 200 BTC 已经卖出，或对当日行情造成抛压。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343615429-6.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Bitcoin Plunges Below $53K as 200 Dormant BTC Move After 17 Years",
+    "content_en": "Bitcoin dropped below $53,000 during Asian trading hours on December 3, reaching its lowest level since August 2024. The broader crypto market experienced steep liquidations totaling $1.8 billion within 24 hours, with long positions accounting for over 90% of the losses.\n\nThe drop follows a record $6.2 billion in net outflows from U.S. spot Bitcoin ETFs in November, though funds saw a slight rebound with $190 million in net inflows on December 2. Analytics firm Glassnode suggested the November outflows likely reflected hedge funds unwinding arbitrage trades rather than outright bearish sentiment.\n\nAdding to market chatter, blockchain tracking service Whale Alert reported the transfer of 200 BTC—dormant for nearly 17 years—across four transactions into new addresses. While the sudden movement sparked discussions around quantum computing security, experts noted no immediate threat, and there is no evidence the transferred coins were sold or contributed to the market drop."
+  },
+  {
+    "title_zh": "何小鹏预计人形机器人 IRON 售价超过 30 万元",
+    "content_zh": "小鹏集团董事长兼 CEO 何小鹏在接受彭博社采访时表示，人形机器人 IRON 的售价将超过 30 万元，与小鹏高端车型 GX 相当。\n\n他认为，IRON 初期用于门店导购和博物馆导览，比投入工厂产线更具经济性。按现有生产计划，约 98% 的机器人将供外部商业伙伴使用。\n\n小鹏计划于 2027 年 1 月开始量产 IRON，并于第二季度推出。何小鹏预计，小鹏人形机器人业务的利润会在未来 3 至 5 年超过汽车业务。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343617316-7.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "XPeng's Humanoid Robot IRON to Cost Over $41,000, Mass Production Eyed for 2027",
+    "content_en": "XPeng Chairman and CEO He Xiaopeng revealed in an interview with Bloomberg that the company's humanoid robot, IRON, will be priced above 300,000 RMB (approximately $41,000), putting it in the same price tier as XPeng's flagship GX vehicle.\n\nInitially, IRON will serve as store sales assistants and museum guides rather than factory workers, a strategy He considers more cost-effective during the early phase. Under current production plans, about 98% of the units will be allocated to external commercial partners.\n\nMass production of IRON is scheduled to begin in January 2027, with an official market launch planned for the second quarter. He expressed high confidence in the venture, forecasting that profits from XPeng's humanoid robot division could surpass those of its core automotive business within three to five years."
+  },
+  {
+    "title_zh": "车企全年目标进入最后一个月，零跑离百万辆还差约 11.55 万辆",
+    "content_zh": "12 月进入全年目标的最后一个月。综合车企产销快报、交付公告及《21 世纪经济报道》汇总，零跑前 11 个月累计交付约 88.45 万辆，离 100 万辆目标还差约 11.55 万辆，略多于 11 月单月的 11.18 万辆。上汽、吉利和奇瑞的累计销量也已超过各自年度目标的八成。\n\n按整车销量计算，上汽累计售出约 401.6 万辆，对应 500 万辆目标的 80.3%。吉利汽车约 285.8 万辆，对应 345 万辆目标的 82.8%。奇瑞约 277.9 万辆，对应 320 万辆目标的 86.8%。长安汽车累计销售约 216.8 万辆，长城汽车约 117.7 万辆，按报道列出的全年目标计算均在 65% 左右。比亚迪同期新能源汽车销量约 412.2 万辆，去年全年约售出 460.2 万辆。\n\n按交付量计算，小鹏累计交付约 39.46 万辆，相当于 55 万至 60 万辆目标的约 66% 至 72%。蔚来累计交付 36.89 万辆，折合报道所列目标区间的约 75% 至 81%。理想累计交付约 36.77 万辆。小米汽车连续两个月公布单月交付超过 5 万辆，小米公布的月度交付以区间披露。",
     "image_url": "",
-    "date": "2026-12-03 08:08",
-    "title_en": "Chinese Tech Giants Shift Nvidia Budgets to Domestic Chipmakers",
-    "content_en": "Chinese tech behemoths Tencent, Alibaba, and ByteDance are adjusting their 2027 procurement plans, reallocating a portion of their hardware budget originally intended for Nvidia toward domestic semiconductor suppliers, according to a Reuters report citing sources familiar with the matter.\n\nThe strategic pivot follows tighter U.S. restrictions enacted last month, which restrict Chinese companies from remotely accessing advanced Nvidia computing power hosted in overseas data centers.\n\nUnder the revised plans, Tencent is expected to increase chip purchases from Enflame Technology, a startup in which it holds a stake. Alibaba plans to boost investment in its in-house chip design unit, T-Head. Meanwhile, ByteDance aims to expand its proprietary chip development while continuing hardware purchases from Huawei and Cambricon."
+    "date": "2026-12-04 08:24",
+    "title_en": "Chinese Automakers Sprint Toward Annual Targets as Year-End Approaches",
+    "content_en": "As Chinese automakers enter the final month of the year, major players are racing to hit their annual sales targets. Leapmotor reported cumulative deliveries of roughly 884,500 vehicles in the first 11 months, leaving a gap of about 115,500 units to reach its 1-million-unit goal—a target just slightly higher than its November delivery volume of 111,800 units.\n\nSeveral legacy auto giants have achieved over 80% of their annual targets. SAIC Motor led with cumulative sales of approximately 4.02 million vehicles (80.3% of its 5-million target), Geely reached around 2.86 million units (82.8% of its 3.45-million goal), and Chery sold nearly 2.78 million vehicles (86.8% of its 3.2-million target). Meanwhile, Changan and Great Wall Motor both stand at around 65% completion. BYD recorded total new energy vehicle (NEV) sales of approximately 4.12 million units during the period.\n\nAmong key EV startups, XPeng delivered around 394,600 vehicles, achieving 66% to 72% of its full-year target of 550,000 to 600,000 units. NIO accumulated 368,900 deliveries (75% to 81% of its target range), while Li Auto reached roughly 367,700 deliveries. Xiaomi Auto maintained strong momentum, reporting over 50,000 monthly deliveries for two consecutive months."
   },
   {
-    "title_zh": "AI 推理云公司 Groq 换帅，由前谷歌云基础设施负责人接任",
-    "content_zh": "Groq 宣布任命 Sachin Gupta 为 CEO，即日生效。Gupta 此前负责谷歌云基础设施和解决方案业务，管理网络、存储和分布式云等产品及工程团队，也负责推动谷歌云的全球扩张。\n\nGroq 最初以 AI 推理芯片 LPU 起家，去年 12 月向英伟达作出非独家技术授权后继续独立运营。公司称，目前在全球 13 个数据中心拥有约 54 兆瓦已投运容量，计划明年用英伟达 Groq 3 LPX 和 Vera Rubin 系统扩容。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256373448-10.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "AI Cloud Startup Groq Names Former Google Cloud Exec Sachin Gupta as CEO",
-    "content_en": "AI inference cloud company Groq has appointed Sachin Gupta as its new Chief Executive Officer, effective immediately. Gupta previously spearheaded Google Cloud’s infrastructure and solutions division, where he managed networking, storage, distributed cloud engineering, and global expansion.\n\nOriginally built around its Language Processing Unit (LPU) chips, Groq continues to operate independently after entering a non-exclusive technology licensing agreement with Nvidia last December.\n\nGroq currently operates roughly 54 megawatts of capacity across 13 global data centers. The company plans to further scale its compute infrastructure next year using Groq 3 LPX and Nvidia's Vera Rubin systems."
+    "title_zh": "OPPO 与阿里巴巴深化 AI 合作，将探索个人智能体跨应用协作",
+    "content_zh": "OPPO 宣布与阿里巴巴进一步深化 AI 战略合作。双方将把合作延伸到个人智能体、终端应用生态及企业应用，探索不同设备间的软硬件协同，以及系统级助手与其他智能体之间的任务协作。OPPO 首席产品官刘作虎和阿里巴巴集团 CEO 吴泳铭出席了签约仪式。\n\n此前，OPPO 已通过智能体互联技术把小布助手接入支付宝、飞猪、高德等服务。以支付宝为例，用户可以从小布助手发出语音请求，由支付宝的「阿宝」查找并办理相应服务，覆盖出行、观影及部分民生事项。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343620747-8.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "OPPO and Alibaba Expand AI Partnership to Enable Cross-App Agent Collaboration",
+    "content_en": "OPPO and Alibaba Group have announced a further expansion of their strategic partnership in artificial intelligence. The collaboration will cover personal AI agents, device application ecosystems, and enterprise applications, focusing on software-hardware synergies across multi-device environments and task coordination between system-level AI assistants and third-party agents. The signing ceremony was attended by OPPO Chief Product Officer Pete Lau and Alibaba Group CEO Eddie Wu.\n\nThis partnership builds on existing integration between the two tech giants. OPPO's system assistant, Breeno (Xiaobu), has already leveraged agent connectivity technology to integrate with Alibaba services such as Alipay, Fliggy, and Amap.\n\nThrough this integration, users can issue voice commands to Breeno, which then collaborates with Alipay's AI assistant, 'Abao,' to execute tasks ranging from travel bookings and movie ticketing to civic service processing."
   },
   {
-    "title_zh": "工信部拟为人形机器人制定强制标准，涉及情感交互和隐私",
-    "content_zh": "工信部就《人形机器人 伦理设计要求》强制性国家标准的制定计划公开征求意见，拟给人形机器人从研发、生产到运营、回收各环节划定伦理要求。\n\n据新华社报道，标准拟要求设备开机后持续提示机器人身份，亲密肢体交互需用户主动确认，并提供情感模式一键关闭功能，禁止诱导用户产生情感依赖。\n\n数据保护方面，还拟纳入生物特征加密存储、数据限时清理、整机报废时不可逆销毁数据等要求。\n\n同期公示的还有人形机器人电气安全、机械安全等 8 项强制性国标制修订计划，公示时间为 12 月 3 日至 9 日。",
+    "title_zh": "全球 NAND 闪存营收单季创新高，出货容量环比只增 6%",
+    "content_zh": "Counterpoint Research 的三季度存储追踪报告显示，2026 年第三季度全球 NAND 闪存营收环比增长 23%，创单季新高。\n\n同期，按容量计的出货量环比增长 6%，每比特的综合平均售价上涨约 16%。企业级 SSD 在销售组合中的占比越高，厂商的营收份额越容易提升。\n\n三星在出货量和营收两项排名中均居首，分别占 24% 和 28%。长江存储以 16% 的份额连续第二季度排在出货量第三位。由于产品组合仍以非服务器产品为主，长江存储的营收份额为 13%，排名第五。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343622228-9.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Global NAND Flash Revenue Hits Record High in Q3 Driven by Rising Prices",
+    "content_en": "Global NAND flash memory revenue surged 23% quarter-on-quarter in Q3 to reach a record high, according to Counterpoint Research's latest market report. The growth was primarily propelled by a 16% increase in average selling price (ASP) per bit, even though bit shipment volume grew by just 6%.\n\nVendors with a higher proportion of enterprise SSDs in their sales mix capitalized on market demand to expand their revenue share. Samsung retained its top position in both volume and revenue, capturing 24% and 28% of the global market, respectively. YMTC secured third place in shipments for the second consecutive quarter with a 16% share, though it ranked fifth in revenue at 13% due to its focus on non-server products."
+  },
+  {
+    "title_zh": "豆包工作向企业开放「AI 同事」，可用独立身份加入飞书团队",
+    "content_zh": "豆包工作于 12 月 3 日将此前推出的「豆包工作伙伴」更名为「豆包工作 AI 同事」，并向所有企业客户开放。企业管理员在管理后台开启创建权限后，团队可以在飞书创建 AI 同事，按组织审批流程让它以独立身份加入，再按任务配置访问权限。\n\nAI 同事可以读取获得授权的工作上下文，跟进任务，并把处理结果发回团队。企业可通过豆包工作 AI 同事官网或飞书内的同名应用创建，启用后可获得 14 天有效的免费试用额度。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343626425-10.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Doubao Work Launches 'AI Colleagues' for Enterprise Feishu Teams",
+    "content_en": "On December 3, Doubao Work rebranded its AI tool to \"Doubao Work AI Colleague\" and rolled out the feature to all enterprise clients. Once granted administrative permission, teams can create AI colleagues within Feishu, allowing them to join as independent identities following standard organizational approval processes with customized task-based access.\n\nThese AI colleagues can analyze authorized work context, manage and follow up on tasks, and report results back to human team members. Enterprises can onboard AI colleagues through the official website or the dedicated Feishu app, with each activation including a 14-day free trial."
+  },
+  {
+    "title_zh": "纳斯达克拟开启每日 23 小时交易，港交所征询增设早晚市意见",
+    "content_zh": "纳斯达克计划从美东时间 12 月 6 日 21:00（北京时间 12 月 7 日 10:00）起扩展美股交易时段，达到每周 5 天、每天约 23 小时。新增隔夜时段为美东时间 21:00 至次日 03:55，交易日晚上 20:00 至 21:00 继续用于清算等流程。常规交易仍为美东时间 09:30 至 16:00，开盘和收盘竞价照常确定正式参考价。\n\n纳斯达克在给发行人的最新问答中说明，隔夜交易也将纳入市场监察，并以正式收盘价和晚间成交价为参考设置价格限制。美国证交会的公开材料显示，相关交易所和行情基础设施正为 12 月 6 日启用做准备，交易规则仍以汇总行情系统就绪为条件。\n\n香港交易所则于 12 月 3 日发布讨论文件，征询增设证券早间和晚间交易的意见。文件给出的示例时间是早间 06:00 至 09:00，晚间 18:00 至次日 01:00。两段作为补充交易时段，现行开盘及收盘竞价继续决定正式开收盘价。意见征集截至 2027 年 1 月 29 日。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343627817-11.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Nasdaq Prepares for 23-Hour Daily Trading as HKEX Considers Extended Hours",
+    "content_en": "Nasdaq plans to extend U.S. stock trading to 23 hours a day, five days a week, starting December 6 at 9:00 PM EST. The move adds a new overnight session from 9:00 PM to 3:55 AM EST the following day while keeping regular trading hours (9:30 AM to 4:00 PM EST) intact. Overnight trades will be subject to market surveillance and price limits based on official closing and evening execution prices.\n\nSimultaneously, the Hong Kong Stock Exchange (HKEX) issued a consultation paper on December 3 seeking public feedback on introducing proposed morning (6:00 AM to 9:00 AM) and evening (6:00 PM to 1:00 AM next day) trading sessions. The proposed hours would serve as supplementary trading windows, leaving existing opening and closing auctions unaffected. The consultation period runs through January 29, 2027."
+  },
+  {
+    "title_zh": "DeepSeek 为开源 AI 设立三级门槛，前沿能力模型或限制开源",
+    "content_zh": "DeepSeek 发布《AI 系统性风险管理政策摘要》，将模型按照不同领域的风险能力划分为 L1、L2、L3 三个等级，并制定了不同的发布要求。\n\n这套机制重点关注四类风险：\n\n其中，L3 级的限制最严格：如果模型在某个特定风险领域达到或超过全球前沿水平，就必须经过严格的安全评估。只有能够证明剩余风险处于可接受范围，才允许公开模型权重。\n\nDeepSeek 还专门提出了「无护栏评测」：对于计划开源的模型，需要关闭服务层的安全防护，重新评估模型本身的能力和行为倾向，避免模型在公开权重后被轻易移除安全限制。\n\n此外，DeepSeek 已成立人工智能科技伦理委员会，成员不少于 7 人。所有 L2 及以上级别模型的开源权重发布，都必须经过委员会批准。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343630131-12.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "DeepSeek Introduces Three-Tier Risk Framework for Open-Source AI Models",
+    "content_en": "DeepSeek has published its *AI Systemic Risk Management Policy Summary*, introducing a three-tiered risk framework (L1, L2, and L3) to determine safety requirements for model releases based on potential capabilities and hazards.\n\nThe strictest restrictions apply to L3 models. If a model reaches or exceeds global frontier levels in specific high-risk areas, it must undergo rigorous safety evaluations. Public release of its weights will only be permitted if residual risks are proven to be within an acceptable range. To ensure safety controls cannot be easily bypassed after open-sourcing, DeepSeek also introduced \"un-guarded evaluations,\" which assess a model's intrinsic behaviors without service-layer protections.\n\nAdditionally, DeepSeek has established an AI Tech Ethics Committee of at least seven members. Moving forward, any open-source weight release for L2 models and above must receive formal approval from the committee."
+  },
+  {
+    "title_zh": "亚马逊追加订购 120 次蓝色起源火箭发射，用于部署宽带卫星",
+    "content_zh": "蓝色起源 12 月 3 日宣布，亚马逊的低轨卫星网络 Amazon Leo 追加订购 120 次「新格伦」火箭发射，计划从 2029 年开始执行。亚马逊也成为「新格伦」重型配置 9×4 的首个客户。\n\n9×4 由现有 7×2 方案发展而来，整流罩直径从 7 米增至 8.7 米，可用载荷容积增加近七成。蓝色起源正在建设新的上面级生产设施，并增建两座海上回收平台，为提高发射频率做准备。\n\n蓝色起源称，Amazon Leo 自 2025 年 4 月启动规模部署以来，已执行 15 次任务、部署逾 400 颗卫星，首批服务将在未来数周内开通。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343633303-13.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Amazon Orders 120 Additional Blue Origin Launches for LEO Satellite Network",
+    "content_en": "Blue Origin announced that Amazon has placed an order for 120 additional New Glenn rocket launches starting in 2029 to expand its low-Earth orbit (LEO) satellite network, Amazon Leo. This deal makes Amazon the first customer for New Glenn's heavy-lift \"9x4\" configuration.\n\nThe 9x4 design expands on the 7x2 configuration, increasing the fairing diameter from 7 meters to 8.7 meters and boosting available payload volume by nearly 70%. To prepare for the higher launch frequency, Blue Origin is building new upper-stage production facilities and adding two offshore recovery platforms.\n\nSince beginning large-scale deployment in April 2025, Amazon Leo has completed 15 missions and deployed over 400 satellites. Its initial broadband services are set to launch in the coming weeks."
+  },
+  {
+    "title_zh": "罗小黑版权方诉拓竹一审宣判，法院驳回全部诉求",
+    "content_zh": "据界面新闻、澎湃新闻报道，《罗小黑战记》版权方北京寒木春华动画技术有限公司提起的著作权纠纷已迎来一审判决。\n\n法院驳回原告全部诉求，认定包括深圳创客世界科技有限公司在内的三家被告未侵害原告著作权。该公司运营拓竹旗下的 3D 打印模型分享平台 MakerWorld。\n\n这起诉讼的案由为侵害作品信息网络传播权，去年 12 月 25 日首次开庭。MakerWorld 采用开放分享模式：玩家上传可打印的数字模型，其他人下载文件后，可以用自己的设备制作实物。围绕版权的争议也因此延伸到模型文件如何上传、分发和下架。\n\n此前，泡泡玛特也曾就平台上的 LABUBU 相关模型起诉拓竹。该案在今年 3 月以和解告终，平台下架了涉事模型。",
     "image_url": "",
-    "date": "2026-12-03 08:08",
-    "title_en": "China Proposes Mandatory Rules for Humanoid Robots Targeting Privacy and Emotional Interaction",
-    "content_en": "China’s Ministry of Industry and Information Technology (MIIT) has launched a public consultation on proposed mandatory national standards titled \"Ethical Design Requirements for Humanoid Robots.\" The framework seeks to establish ethical boundaries across every phase of a robot's lifecycle, including research, manufacturing, operation, and recycling.\n\nAccording to state media, the draft standards require humanoid robots to continuously signify their synthetic identity upon power-up. Intimate physical interaction must require explicit user confirmation, and devices must offer a one-click function to disable emotional modes while prohibiting features designed to induce emotional dependency.\n\nOn the data protection front, the proposal includes mandatory encryption for biometric data, strict retention time limits, and irreversible data destruction upon decommissioning the hardware.\n\nThe ethics initiative is part of a broader package of eight mandatory draft national standards—covering electrical and mechanical safety—open for public comment through December 9."
+    "date": "2026-12-04 08:24",
+    "title_en": "Court Dismisses Copyright Lawsuit Against Bambu Lab's 3D Platform MakerWorld",
+    "content_en": "A court has rendered a first-instance judgment dismissing all claims brought by Beijing Hanmu Chunhua Animation Technology, the copyright owner of *The Legend of Hei*, against Bambu Lab and its affiliated operators of MakerWorld, a 3D printing model-sharing platform.\n\nThe lawsuit alleged infringement of information network dissemination rights. The core dispute centered on MakerWorld's open-sharing model, where users upload printable digital files for others to download, raising questions over platform liability regarding uploading, distribution, and takedown processes.\n\nThis follows a previous copyright dispute where toy maker Pop Mart sued Bambu Lab over user-uploaded models of its LABUBU character. That case ended in a settlement in March after the platform removed the disputed models."
   },
   {
-    "title_zh": "💡 魏建军呼吁汽车四年一换代，称频繁推新会加快旧车贬值",
-    "content_zh": "在 11 月 27 日的广州车展上，长城汽车董事长魏建军被问及 2027 年新车投放节奏可能放缓，他说「放缓是合理的」，并呼吁行业维持约四年一换代的节奏。他提到，过去一个平台通常十年推出两代车，小众车型也有七八年才换代的情况。\n\n魏建军把车看作家庭需要长期持有的耐用品。他认为，新车迭代过快会加速上一代车型贬值，也会抬高售后成本。品牌和车型多起来以后，单款车型的保有量低，配件就容易变贵。他还提到，有的车连拆保险杠、换灯都不方便，给维修增加了不必要的麻烦。\n\n他以特斯拉 Model 3 和 Model Y 为例，两款车上市多年，仍然可以持续升级智能化功能。魏建军认为，车企控制换代节奏也有利于提高研发、配套、渠道和维修的效率，他把这些环节的效率视为车企在海外站稳脚跟的前提。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256376297-11.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "Great Wall Motor Chairman Calls for 4-Year Car Redesign Cycles to Curb Depreciation",
-    "content_en": "Great Wall Motor Chairman Wei Jianjun has urged the automotive industry to adopt a four-year vehicle redesign cycle, arguing that overly frequent product launches harm consumers and carmakers alike. Speaking at the Guangzhou Auto Show, Wei highlighted that rapid iterations accelerate the depreciation of older models and drive up after-sales maintenance costs.\n\nWei emphasized that cars should be treated as long-term durable goods rather than fast-moving consumer electronics. He pointed to Tesla's Model 3 and Model Y as successful examples of long-lasting hardware platforms that continuously evolve through software updates. A more measured product cadence, he noted, improves efficiency across R&D, supply chains, and service networks—a vital foundation for automakers expanding overseas."
+    "title_zh": "特斯拉董事长在股东大会回应 SpaceX 合并谈判，双方仍在磋商",
+    "content_zh": "特斯拉董事长罗宾·德诺姆在 12 月 3 日的股东大会上表示，特斯拉与 SpaceX 的谈判已有进展，双方尚未就合并达成协议。\n\n德诺姆领导负责评估合并的特斯拉特别委员会。她说，委员会仍在与顾问和 SpaceX 方面一起处理多个复杂问题。\n\n两家公司此前已分别成立特别委员会，评估潜在的业务合并。按双方提交给美国证券交易委员会的文件，交易如能谈妥，还要履行各自的审批程序。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343635669-14.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Tesla-SpaceX Merger Talks Progressing but No Deal Yet, Says Chair Robyn Denholm",
+    "content_en": "Tesla Chair Robyn Denholm confirmed during a shareholder meeting on December 3 that discussions regarding a potential merger with SpaceX are advancing, though no final agreement has been reached.\n\nDenholm, who heads the special committee appointed by Tesla to evaluate the transaction, noted that the panel continues to work through several complex issues alongside independent advisors and representatives from SpaceX.\n\nBoth companies previously formed dedicated committees to evaluate the proposed business combination. According to regulatory filings with the U.S. Securities and Exchange Commission (SEC), any finalized agreement will remain subject to formal approval processes from both companies."
   },
   {
-    "title_zh": "首发 13499 元，PICO 发布分体式头显 Space Pro",
-    "content_zh": "PICO 于 12 月 2 日发布混合现实头显 PICO Space Pro，并于当天在中国开售。头显用线缆连接外置计算盒，电池和主要运算单元放在盒内，佩戴时可以把盒子放进口袋或搁在桌上。\n\n头戴部分重 264 克，两块 1.35 英寸 Micro-OLED 屏幕提供单眼 4K 级显示。高通骁龙至尊空间计算处理器负责通用运算和渲染，PICO 自研的 Luna 芯片负责空间感知与追踪。头显搭载 PICO OS 6，支持眼动和手势操作，可在同一空间里布置多块虚拟屏幕。\n\n它还支持 PC 串流接入 SteamVR，可通过 SMB 或 DLNA 读取个人 NAS 里的影片，包括左右分屏的 3D 片源。\n\n头显接入豆包，用户可以就眼前的画面提问。PICO 同场公布了 Seedance Space，用于生成 180 度立体视频。\n\n16GB + 256GB 版售价 15999 元，开售前五天每天限量 1000 台以 13499 元发售。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256378687-12.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "PICO Debuts Space Pro Split MR Headset Featuring Dual 4K Micro-OLED Displays",
-    "content_en": "PICO has officially launched its new mixed-reality headset, the PICO Space Pro, featuring a tethered split design that offloads the battery and core processing unit to an external compute box. Weighing just 264 grams on the head, the device delivers a single-eye 4K visual experience powered by dual 1.35-inch Micro-OLED displays.\n\nUnder the hood, the Space Pro combines Qualcomm's Snapdragon spatial computing processor with PICO's custom Luna chip for real-time spatial tracking. Running PICO OS 6, it supports intuitive eye- and hand-tracking, multi-window spatial multitasking, PC VR streaming via SteamVR, and direct NAS video playback. The device also integrates ByteDance's Doubao AI assistant to answer queries about real-world surroundings.\n\nPriced at 15,999 RMB for the 16GB + 256GB model, PICO is offering a daily limited promotional price of 13,499 RMB for the first five days of sales."
+    "title_zh": "OpenAI 基金会承诺投入 1 亿美元，帮助非营利机构部署 AI",
+    "content_zh": "OpenAI 基金会发起 Frontier for All 计划，承诺投入 1 亿美元，支持非营利机构把 AI 用到自己的服务中。参与机构可以自行选择工具，OpenAI 的工程师和专家会参与项目实施。\n\n计划包括资助机构聘用为期两年的 AI 工程师、支持机构建立自己的技术团队，以及提供从项目规划到上线的协助。首批工程师岗位已开始接受申请，基金会邀请了美国、南美洲、非洲和亚洲的 30 家机构接收这批工程师。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343636775-15.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "OpenAI Foundation Pledges $100 Million to Help Nonprofits Deploy AI",
+    "content_en": "The OpenAI Foundation has launched the \"Frontier for All\" initiative, pledging $100 million to empower non-profit organizations to integrate artificial intelligence into their operations. Participating institutions are free to choose their preferred software tools while benefiting from direct technical support provided by OpenAI experts and engineers.\n\nThe initiative focuses on funding two-year AI engineering roles within selected non-profits, helping them establish internal tech teams and offering guidance from initial planning to project launch. Applications for the first batch of engineering positions are now open, with 30 host institutions invited across North America, South America, Africa, and Asia."
   },
   {
-    "title_zh": "富士发布 X-T6 和二代 50–140mm F2.8 长焦镜头",
-    "content_zh": "富士在 12 月 2 日的巴黎 X Summit 上发布无反相机 X-T6，以及第二代 XF50-140mm F2.8 长焦变焦镜头。\n\nX-T6 搭载 4020 万像素的 X-Trans CMOS 6 HR 传感器和 X-Processor 6 处理器。富士将相位检测像素从绿色改为白色，以扩大相位对焦像素的感光范围，并更新了主体识别模型。\n\n新机支持 8K/30p 视频和最高 8 档五轴机身防抖，还增加了 FORTE CHROME 胶片模拟。X-T6 使用新的 NP-W255 电池，按富士公布的普通模式测得约可拍 590 张，也兼容上一代 NP-W235。\n\nX-T6 售价 2099 美元，约合人民币 14000 元。\n\nXF50-140mm F2.8 R LM OIS WR II 重约 615 克，较上代减重 38%、缩短约 40mm，取消了脚架环。全焦段最近对焦距离为 50cm，镜头防抖最高 5.5 档。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256380769-13.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "Fujifilm Unveils X-T6 Mirrorless Camera and Redesigned 50-140mm F2.8 Telephoto Lens",
-    "content_en": "Fujifilm officially announced its next-generation X-T6 mirrorless camera and the updated XF 50-140mm F2.8 R LM OIS WR II telephoto zoom lens at its Paris X Summit. The X-T6 features a 40.2-megapixel X-Trans CMOS 6 HR sensor paired with the X-Processor 6, bringing improved phase-detection autofocus sensitivity, enhanced subject recognition, and up to 8 stops of 5-axis in-body image stabilization.\n\nAdditional upgrades to the X-T6 include 8K/30p video recording, a new \"FORTE CHROME\" Film Simulation mode, and an upgraded NP-W255 battery offering roughly 590 shots per charge. The camera body is priced at $2,099.\n\nAlongside the camera, Fujifilm introduced the redesigned 50-140mm F2.8 telephoto lens, which is 38% lighter (weighing roughly 615 grams) and 40mm shorter than its predecessor. The updated lens removes the tripod collar, offers a 50cm minimum focus distance throughout the zoom range, and features up to 5.5 stops of optical image stabilization."
+    "title_zh": "亚马逊上调 Trainium4 性能目标，算力拟达上一代 10 倍",
+    "content_zh": "亚马逊在 AWS re:Invent 大会上更新了 Trainium4 路线图，预计这款 AI 芯片于 2027 年下半年推出。相比 Trainium3，亚马逊现在给出的目标是 10 倍算力、5 倍内存带宽和 2 倍内存容量。去年首次公布 Trainium4 时，算力目标为至少 6 倍，内存带宽目标为 4 倍。\n\nTrainium4 将采用亚马逊称为 CPTC 的量化技术。按亚马逊公布的测试结果，这项技术在维持模型质量的同时，可以把保存对话上下文的键值缓存压缩至原来的约 29%。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343639356-16.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Amazon Boosts Trainium4 Targets, Aiming for 10x Compute Power Over Previous Generation",
+    "content_en": "At its annual AWS re:Invent conference, Amazon unveiled an updated roadmap for its next-generation Trainium4 AI chip, which is scheduled for release in the second half of 2027. Compared to the Trainium3, Amazon has raised its performance targets to deliver 10 times the compute power, 5 times the memory bandwidth, and twice the memory capacity. These updated goals surpass the company's initial projections announced last year, which targeted a 6x boost in compute power and a 4x increase in bandwidth.\n\nTrainium4 will feature a proprietary quantization technology called CPTC. According to Amazon, benchmark tests show that CPTC can compress key-value (KV) context caches down to approximately 29% of their original size while maintaining model quality."
   },
   {
-    "title_zh": "阿里 Qoder 推出云端助手 QBot，关掉电脑也能继续处理任务",
-    "content_zh": "阿里的编程工具 Qoder 在 0.6.1 版推出云端助手 QBot。用户可以在聊天中交代任务，比如根据发布说明整理检查清单。QBot 可在云电脑上继续处理，也可把一部分工作交给已获得授权的本地设备，结果会回到对话中。\n\n阿里云在「码上 2027」大会上演示了多个 Bot 的协作方式。用户可以创建负责不同工作的 Bot，由主 Bot 分派子任务并收集结果。在安卓开发示例中，QBot 在云电脑上构建应用、完成测试，再把截图和录屏发给用户确认。\n\nQoder 同时加入 Forge 测试功能，可为开发、测试和评审分别指定模型。从 12 月 2 日起，Qoder 向个人、团队和企业订阅用户发放限时体验额度，领取和使用截至 12 月 17 日。企业用户需先由管理员启用 QBot。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256382536-14.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "Alibaba Launches QBot for Coding Tool Qoder, Enabling Offline Task Execution",
-    "content_en": "Alibaba's coding assistant Qoder has introduced a cloud-based AI agent called QBot in version 0.6.1. Users can assign tasks via a chat interface—such as generating checklists from release notes—and QBot can continue processing them on cloud virtual machines or delegate tasks to authorized local devices. Results are delivered directly back to the chat, even if the user shuts down their computer.\n\nAt Alibaba Cloud's recent developer conference, the company demonstrated multi-agent collaboration. Developers can set up specialized bots managed by a primary bot that assigns sub-tasks and consolidates the output. In an Android development demo, QBot built an app in the cloud, ran tests, and sent screenshots and screen recordings back to the developer for review.\n\nQoder 0.6.1 also introduces \"Forge,\" a testing feature allowing developers to assign specific AI models to development, testing, and code review phases. From December 2 to December 17, Alibaba is offering limited-time trial credits for individual, team, and enterprise subscribers."
+    "title_zh": "乐享科技披露 Pre-A+ 轮融资，小型人形机器人已交付逾 2000 台",
+    "content_zh": "人形机器人公司乐享科技 12 月 3 日披露，已于 9 月完成数亿元 Pre-A+ 轮融资，成立以来完成五轮融资，累计金额超过 10 亿元。苏创投、渝富高质基金、吴中创投、吴中经开创投和卓璞资本等参与投资，光源资本担任独家财务顾问。公司称，本轮资金将用于扩大交付、研发和招募人才。\n\n乐享科技表示，面向家用场景设计的小型人形机器人 M1「小迷你」自 10 月起具备批量生产和交付能力，截至 11 月底已交付超过 2000 台。目前主要通过企业合作落地，已进入康养、幼儿园和智能家居等场景。以幼儿园为例，M1 可在教室内自主移动，辅助老师记录日常活动并发出提醒。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343642807-17.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Lexxiang Tech Secures Major Pre-A+ Round, Delivers Over 2,000 Small Humanoid Robots",
+    "content_en": "Humanoid robotics startup Lexxiang Technology announced on December 3 that it secured a Pre-A+ funding round of hundreds of millions of yuan in September. This marks the company's fifth financing round since its founding, bringing its cumulative funding total to over 1 billion yuan.\n\nInvestors in this round include Suchuangtou, Yufu High-Quality Fund, Wuzhong Venture Capital, Wuzhong Economic Development VC, and Zhuopu Capital, with LightSource Capital acting as the exclusive financial advisor. Lexxiang plans to use the new capital to scale up product deliveries, boost R&D, and recruit talent.\n\nDesigned for residential and commercial environments, Lexxiang's small humanoid robot, the M1 \"Mini,\" achieved mass production and delivery capabilities in October. As of late November, the company has delivered over 2,000 units. Deployed primarily through enterprise partnerships, the M1 is actively used in eldercare, preschools, and smart home environments—such as assisting kindergarten teachers by autonomously navigating classrooms, logging daily activities, and issuing timely reminders."
   },
   {
-    "title_zh": "比亚迪仰望鼎曜限量版预售 208 万元，中国市场将率先交付",
-    "content_zh": "据第一财经报道，仰望汽车总经理胡晓庆在广州车展期间表示，仰望鼎曜山河鼎韵限量版的国内预售价为 208 万元，海外市场计划定价更高。该版本全球限量 399 辆，预计 2027 年开始交付，中国市场将是首站。\n\n鼎曜是仰望新设纯电豪华序列的首款车，搭载云辇-X 全主动车身控制系统。胡晓庆说，限量版前格栅镶嵌宝石，车标采用真金，车内出风口带有玉饰。她也提到，比亚迪计划将全主动车身控制技术用于旗下更多车型。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256385965-15.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "BYD's Ultra-Luxury Yangwang Unveils 2.08 Million Yuan Limited Edition SUV",
-    "content_en": "Yangwang, BYD's ultra-luxury flagship brand, announced a pre-sale price of 2.08 million RMB ($287,000) for its limited-edition \"Dingyao\" model during the Guangzhou Auto Show. Global production will be strictly capped at 399 units, with deliveries expected to begin in 2027, starting first in the Chinese market. Overseas pricing is projected to be even higher.\n\nThe Dingyao is the debut model of Yangwang's new all-electric luxury series and features BYD's advanced DiSus-X fully active body control system. To reinforce its ultra-luxury positioning, the vehicle boasts gemstone-embedded front grilles, a pure gold emblem, and genuine jade trim on the interior air vents. BYD also plans to roll out its fully active body control technology to additional models across its lineup."
+    "title_zh": "💡 OpenAI 首席经济学家：AI 已拉动 GDP，企业提效或要 18 至 24 个月才会反映在数据里",
+    "content_zh": "OpenAI 首席经济学家 Ronnie Chatterji 在华盛顿举行的 CNBC 首席财务官委员会峰会上说，大建数据中心、采购芯片和服务器，已经为美国经济增长作出贡献。生产率衡量的是企业用同样的投入能产出多少。他预计，还要 18 至 24 个月，企业层面的提效才可能明显反映在总体生产率数据里。\n\n他提到，企业引入新技术时，要先花钱改造流程、让员工熟悉新工具，短期效率甚至可能下滑，收益随后才出现。这是他所说的「J 曲线」。他也举了上世纪 90 年代的例子。当时企业已经大量投资和使用信息技术，统计数据过了几年才经修订显出生产率的改善。他认为，现在也可能有一部分变化还没被统计捕捉。\n\nChatterji 援引 OpenAI 的企业使用数据说，使用最深入的客户主要来自金融和专业服务，医疗与制造业也在跟进。每逢新模型推出，这批客户的使用强度和输出量都会进一步拉开与中位企业的差距。他把差异归因于应用方式。先行企业把 AI 接进内部软件，用于可以反复执行的工作。还有不少企业仍在处理内部审批、治理和组织阻力。\n\n他以美国建材零售商劳氏为例。劳氏把同店销售额定为目标，让门店一线员工用 AI 快速弄清货架上有什么商品，以便现场回答顾客问题。他说，这种部署带动了同店销售。他认为，企业要先决定想改善哪项业务，再选一个能检验结果的指标。至于有人预测 AI 会推动美国 GDP 年复一年实现两位数增长，他认为这样的预期过高。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343644581-18.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "OpenAI Chief Economist: Enterprise AI Efficiency Gains Will Take 18–24 Months to Reflect in Economic Data",
+    "content_en": "Speaking at the CNBC CFO Council Summit in Washington, OpenAI Chief Economist Ronnie Chatterji highlighted that massive infrastructure spending on data centers, chips, and servers is already boosting U.S. GDP growth. However, he estimated it will take another 18 to 24 months before enterprise-level productivity gains clearly register in macro economic statistics.\n\nChatterji explained this lag using the \"J-curve\" concept: when companies adopt new technology, initial costs for process redesign and employee training can temporarily depress efficiency before long-term benefits materialize. Drawing a parallel to the 1990s IT boom, he noted that official productivity metrics lagged behind real-world tech adoption by several years, suggesting today's data may similarly fail to capture ongoing transformations.\n\nAccording to OpenAI's enterprise usage data, frontrunners in finance, professional services, healthcare, and manufacturing are expanding their lead over average firms. The key differentiator lies in implementation: leading companies integrate AI directly into internal software for automated workflows, whereas others remain bogged down by administrative approvals and organizational resistance.\n\nCiting retailer Lowe's as a practical example, Chatterji noted how equipping store employees with AI to instantly check inventory boosted same-store sales. He advised businesses to identify specific operational targets before deploying AI, while cautioning that predictions of sustained, double-digit annual GDP growth driven by AI are overly optimistic."
   },
   {
-    "title_zh": "智谱开放 GLM-5.4 按量 API，沿用上一代定价",
-    "content_zh": "智谱开放平台现可按量调用 GLM-5.4。国内平台的价格与 GLM-5.3 相同，每百万 Token 的输入、输出和缓存命中分别为 8 元、28 元和 2 元。\n\nGLM-5.4 保留了 100 万 Token 上下文，输入从上一代的文本扩展到图片、视频和文件，输出为文本。模型文档列明，思考模式只能开启，可以通过参数设置推理强度。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256388838-16.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "Zhipu AI Opens GLM-5.4 API Access with Multimodal Upgrades at Unchanged Rates",
-    "content_en": "Zhipu AI has officially made its latest GLM-5.4 model available via pay-as-you-go API calls. Domestic pricing remains identical to its predecessor, GLM-5.3, set at 8 RMB per million input tokens, 28 RMB per million output tokens, and 2 RMB per million cache hits.\n\nGLM-5.4 maintains a massive 1-million-token context window while expanding input support from text-only to images, videos, and documents, generating text outputs. Technical documentation indicates that the model's \"thinking mode\" is permanently active by default, though developers can configure parameters to adjust the reasoning depth."
+    "title_zh": "小米 18 标准版官宣本月发布，首次搭载 2 亿像素潜望长焦",
+    "content_zh": "小米集团总裁卢伟冰于 12 月 3 日预告，小米 18 标准版将在本月发布。\n\n小米在同日的影像沟通会上公布了新机的徕卡双 2 亿像素方案，其中主摄采用光影猎人 960 传感器，另一颗为潜望式长焦。潜望长焦首次用于小米数字系列标准版。\n\n小米还把 18 Pro 系列首发的「传奇一瞬」功能带到标准版，利用影像模型处理景深虚化。卢伟冰公布的白色机型采用居中打孔直屏，背部左上角是带徕卡标识的圆角矩形相机模组。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343645842-19.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Xiaomi 18 Standard Edition Set for December Launch, Debuting 200MP Periscope Telephoto Lens",
+    "content_en": "Xiaomi Group President Lu Weibing announced on December 3 that the flagship Xiaomi 18 standard edition will officially launch later this month.\n\nAt an imaging technology event held the same day, Xiaomi unveiled a dual-200MP Leica camera system for the upcoming device. The setup pairs a Light Hunter 960 main sensor with a 200MP periscope telephoto lens—marking the first time a periscope telephoto camera has been included on a standard model in Xiaomi's flagship lineup.\n\nThe Xiaomi 18 will also inherit advanced AI portrait-depth processing features previously reserved for the Pro series. Preview images reveal a sleek white model featuring a flat display with a centered hole-punch cutout, alongside a rounded rectangular rear camera module sporting the iconic Leica branding."
   },
   {
-    "title_zh": "字节 Seed TTS 3.0 语音合成模型在同音色盲测中排到首位",
-    "content_zh": "Artificial Analysis 12 月 2 日更新语音合成的同音色榜单，字节跳动 Seed TTS 3.0 的点估计排第一，得分区间与阿里 Qwen-Audio-3.1-TTS-Plus 重叠。测试给英语参评模型统一使用八组美式和英式音色，再由听众对生成效果投票。榜单列出的参考价格是每百万字符 20 美元。\n\n据字节旗下 BytePlus 文档，Seed TTS 3.0 支持 80 多种声音控制标签，可以在台词里逐句标注耳语、笑声或说话方式。预设音色覆盖 100 多种语言和变体。同一段音色样本可用于合成其他受支持语言的台词。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256395647-20.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "ByteDance’s Seed TTS 3.0 Tops Voice Synthesis Leaderboard in Blind Test",
-    "content_en": "ByteDance's Seed TTS 3.0 has claimed the top spot on Artificial Analysis's latest same-voice speech synthesis leaderboard, updated on December 2. Its point estimate led the rankings, overlapping in score range with Alibaba’s Qwen-Audio-3.1-TTS-Plus. The benchmark evaluated English models using eight standardized sets of American and British voices, with final scores determined by listener votes. The model is listed at a reference price of $20 per million characters.\n\nAccording to documentation from ByteDance's BytePlus platform, Seed TTS 3.0 supports over 80 voice control tags, allowing line-by-line fine-tuning for nuances such as whispering, laughter, and speaking styles. Preset voices cover more than 100 languages and regional variants, enabling a single audio sample to synthesize speech across multiple supported languages."
+    "title_zh": "13999 元，尼康发布 Z 70，搭载 4100 万像素 APS-C 传感器",
+    "content_zh": "尼康于 12 月 3 日发布 APS-C 画幅微单相机 Z 70。新机采用 4100 万有效像素的背照式 CMOS 传感器和 EXPEED 7 影像处理器，自动区域对焦模式下有 493 个对焦点，支持识别人、动物和车辆等 9 类主体。\n\nZ 70 是尼康 Z 系列首款配备机身防抖的 APS-C 相机，支持最高每秒 120 张的高速画面捕捉和预拍摄，也能在机内录制 8K 60p RAW 视频。机背增加了可旋转的多重选择器，用于浏览菜单和回放照片。\n\n尼康 Z 70 的官方参考价为：单机身 13,999 元，18–140mm VR 套机 16,999 元，16–50mm f/2.8 VR 套机 18,699 元",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343648672-20.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Nikon Unveils Z 70 APS-C Camera Featuring 41MP Sensor and 8K RAW Video",
+    "content_en": "Nikon has officially launched the Z 70, its latest APS-C mirrorless camera powered by a 41-megapixel back-illuminated CMOS sensor and the EXPEED 7 image processor. The camera features an advanced autofocus system with 493 AF points in auto-area mode, capable of detecting nine distinct subject categories, including people, animals, and vehicles.\n\nThe Z 70 marks the first APS-C camera in Nikon's Z lineup to incorporate in-body image stabilization (IBIS). Designed for high-speed performance, it supports continuous shooting at up to 120 fps with pre-release capture, alongside internal 8K 60p RAW video recording. For enhanced control, the rear panel features a new rotatable multi-selector to streamline menu navigation and image playback.\n\nThe Nikon Z 70 is priced at 13,999 RMB for the body only. Kit options include the 18–140mm VR kit at 16,999 RMB and the 16–50mm f/2.8 VR kit at 18,699 RMB."
   },
   {
-    "title_zh": "ChatGPT 常驻助手 Dots 向 Plus 用户开放，覆盖英国和欧洲经济区",
-    "content_zh": "OpenAI 宣布扩大 ChatGPT 常驻助手 Dots 的开放范围。Dots 开始分批面向 Plus 用户推出，英国、瑞士和欧洲经济区同时向 Pro 用户开放。个人用户需年满 18 岁，可在桌面版或网页端创建自己的 dot。\n\nDots 拥有独立的云端电脑，用户可为它设定目标、连接应用，并决定哪些动作需要确认。它可以在对话结束后继续跟进任务，例如监测邮件和日程，发现需要处理的事项后回到对话里汇报。OpenAI 同时推出活动视图，用户可在对话里查看 dot 正在进行的工作。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256397767-21.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "OpenAI Expands ChatGPT’s Persistent Assistant ‘Dots’ to Plus Users and Europe",
-    "content_en": "OpenAI is expanding the availability of Dots, its persistent assistant for ChatGPT. The feature is rolling out in batches to ChatGPT Plus subscribers and is now available to Pro users across the UK, Switzerland, and the European Economic Area (EEA). Individual users aged 18 and older can create their own \"dot\" via the desktop app or web interface.\n\nOperating on dedicated cloud computers, each dot allows users to set goals, connect third-party applications, and configure required action approvals. Unlike standard chat sessions, Dots can continuously execute background tasks—such as monitoring emails and calendars—and report back once actionable items arise. OpenAI has also introduced an activity view within the chat interface, enabling users to monitor their dot’s real-time progress."
+    "title_zh": "MiniMax 发布 M4，2.74 万亿参数模型用 SSD 分担显存压力",
+    "content_zh": "MiniMax 昨晚发布新一代旗舰模型 M4，已通过 API、M Plan 和 MiniMax Code 提供。模型原生支持多模态，总参数量为 2.74 万亿，每个 Token 激活 660 亿参数，支持百万 Token 上下文。MiniMax 计划在完成内部和第三方安全评测后，于未来几周开放模型权重。\n\n为了让长上下文推理少占用高带宽内存，M4 在全部注意力层使用新的稀疏注意力机制，并把生成阶段的大部分缓存放在 SSD 上，只在高带宽内存里保留频繁访问的数据和索引。MiniMax 称，这套设计已用于华为 950DT 和阿里平头哥真武 M890 超节点。\n\nAPPSO 提前试用 M4 时，让它从零编写可在浏览器运行的互动 3D 场景。模型一次生成了带高密度街景和空地切换的场景，还能在较长的任务中持续调试。国内 API 每百万 Token 的输入、输出和缓存读取价格分别为 5 元、20 元和 0.3 元。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343652639-21.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "MiniMax Launches M4 Multimodal Model with 2.74 Trillion Parameters and SSD Offloading",
+    "content_en": "AI startup MiniMax has unveiled its next-generation flagship model, M4, now available via API, M Plan, and MiniMax Code. The natively multimodal model features 2.74 trillion parameters—activating 66 billion per token—and supports a context window of 1 million tokens. MiniMax plans to open-source the model weights in the coming weeks following safety assessments.\n\nTo significantly lower high-bandwidth memory (HBM) requirements during long-context tasks, M4 introduces a novel sparse attention mechanism across all layers. Most generation-stage cache data is offloaded to SSDs, retaining only frequently accessed data and indices in HBM. According to MiniMax, this architecture is already deployed on Huawei 950DT and Alibaba T-Head Zhenwu M890 supernodes.\n\nIn early evaluations, M4 demonstrated strong capabilities in sustained multi-step tasks, such as generating interactive 3D browser scenes from scratch. In China, API pricing is set at 5 RMB per million input tokens, 20 RMB per million output tokens, and 0.3 RMB per million cache-read tokens."
   },
   {
-    "title_zh": "谷歌升级 Gemini 实时语音，翻译开口等待缩至两秒内",
-    "content_zh": "谷歌推出实时语音模型 Gemini 4 Live 和实时翻译模型 Gemini 4 Live Translate。按谷歌测试，语音对话的首段音频等待时间从上一代的一秒多降至 0.39 秒，实时语音翻译开始播报的等待时间则从三秒多降至两秒内，支持超过 70 种语言。\n\nGemini 4 Live 已在 Gemini 应用及谷歌开发工具 Antigravity 中提供，并正向 Google 搜索的实时功能推送。翻译模型则陆续上线 Google 翻译和 Google Meet，增加自动回声抑制，方便用扬声器播放译文。\n\n两款模型也在 Google AI Studio 和 Gemini Live API 陆续开放，开发者可选用超过 2000 种预设声音。Gemini 4 Live 允许开发者调节推理强度，遇到需要调用多个工具的请求时，模型可以先用语音回应，再继续处理任务。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256400066-22.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "Google Unveils Gemini 4 Live and Live Translate with Sub-2-Second Latency",
-    "content_en": "Google has introduced Gemini 4 Live and Gemini 4 Live Translate, bringing significant performance upgrades to real-time voice interaction and translation. According to Google, initial audio response latency for voice conversations has dropped from over a second to just 0.39 seconds. Meanwhile, real-time voice translation latency has been cut from over three seconds to under two seconds, with support for more than 70 languages.\n\nGemini 4 Live is currently available in the Gemini app and Google’s Antigravity developer environment, while rolling out to Google Search’s live features. The translation model is coming to Google Translate and Google Meet, featuring automated echo cancellation for seamless speaker output.\n\nBoth models are becoming available via Google AI Studio and the Gemini Live API, offering developers access to over 2,000 preset voices. Gemini 4 Live also allows developers to tune reasoning intensity, enabling the model to deliver immediate voice replies while asynchronously executing complex tool calls."
+    "title_zh": "小米智能音箱 2 Pro 开启预约",
+    "content_zh": "小米智能音箱 2 Pro 于 12 月 3 日在小米商城开启预约，提供深空灰、月光银和樱花粉。球形机身正面新增一块屏幕，可显示时钟、音乐律动和小爱助手的交互状态。\n\n音箱支持「超级小爱」，可以用语音控制米家设备。新品采用低频与中高频两个发声单元，输出功率为 30W，并支持通过 AirPlay 2 或小米妙播从其他设备播放音乐。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343654791-22.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Xiaomi Opens Pre-Orders for Smart Speaker 2 Pro with Front Display and 30W Output",
+    "content_en": "Xiaomi has opened pre-orders for the Xiaomi Smart Speaker 2 Pro on Xiaomi Mall, offering the device in Space Gray, Moonlight Silver, and Cherry Pink. The spherical speaker introduces a front-facing display that shows time, music visualizations, and status indicators for the Xiao Ai voice assistant.\n\nPowered by \"Super Xiao Ai,\" the speaker allows users to seamlessly control connected Mijia smart home devices via voice commands.\n\nFor audio performance, the unit features a dual-driver layout combining low-frequency and mid-to-high frequency drivers, delivering a total output of 30W. It supports wireless audio streaming from secondary devices via Apple AirPlay 2 and Xiaomi Miaobo."
   },
   {
-    "title_zh": "麦当劳中国开售 EVA 变形玩具，炸鸡桶能变成初号机",
-    "content_zh": "麦当劳中国于 12 月 2 日推出《新世纪福音战士》联动玩具。炸鸡桶、可乐杯和薯条盒分别可以变形为初号机、零号机和 2 号机。三款合计供应 50 万份。\n\n在中国内地参与活动的餐厅，通过麦当劳 App、小程序或店内自助点餐机购买餐品，可加 66 元换购一款。单笔订单最多加购三款，同款限购一件。同期还有包含真嗣、零、明日香等角色镭射徽章的联动套餐。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256401470-23.gif!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "McDonald's China Launches Evangelion Collab Featuring Transforming Fast-Food Toys",
-    "content_en": "McDonald’s China launched an official collaboration with *Neon Genesis Evangelion* on December 2, introducing a limited collection of 500,000 transforming toys. The line turns iconic fast-food packaging—a fried chicken bucket, a cola cup, and a fries box—into EVA Unit-01, Unit-00, and Unit-02, respectively.\n\nCustomers at participating locations in mainland China can purchase a toy for an additional 66 RMB with any food order placed via the McDonald's app, WeChat mini-program, or in-store kiosks. Purchases are capped at three toys per order, with a limit of one per design. McDonald's is also offering thematic meal sets that include collectible laser badges featuring characters Shinji, Rei, and Asuka."
+    "title_zh": "HTC 随身 AI 设备 VIVEE 开卖，支持触摸互动和双向翻译",
+    "content_zh": "12 月 3 日，HTC 的随身 AI 互动装置 VIVEE 在中国台湾开卖。它重 114 克，可以挂在包上，内置麦克风、扬声器和 OLED 屏幕。用户摸、拍或转动设备时，它会用屏幕表情和振动回应。台湾大哥大公布的单机早鸟价为 2990 新台币，优惠持续至 12 月 31 日。\n\nVIVEE 初次启用时会随机分配一种性格，随后根据聊天和互动逐步改变回应方式。它能用中文、英语、日语、韩语、德语、法语和西班牙语回应，开启「你说我翻」功能后可进行双向即时翻译。\n\n设备没有摄像头，带实体静音开关，可同时关闭麦克风和扬声器。部分造型配件内置 NFC 芯片，贴合机身后可以解锁相应的屏幕表情。HTC 表示，北美此前已开放预购，日本和英国也从 12 月初陆续开卖。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343656192-23.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "HTC Launches VIVEE Portable AI Companion Featuring Real-Time Translation and Interactive Touch",
+    "content_en": "HTC has officially launched VIVEE, a 114-gram portable AI companion device, debuting in Taiwan with rollouts extending to North America, Europe, and Asia. Designed to clip onto bags or clothing, the compact gadget features an OLED display, built-in microphones, speakers, and haptic feedback. It interacts with users through physical touch, responding to taps and twists with evolving screen expressions powered by an adaptive AI personality.\n\nBuilt with privacy in mind, VIVEE omits a camera and includes a physical mute switch that simultaneously cuts off the microphone and speaker. The device supports seven languages—including English, Mandarin, Japanese, and Spanish—and offers real-time two-way translation. Users can also unlock additional screen expressions via optional NFC-enabled accessories."
   },
   {
-    "title_zh": "12306 新增购票偏好，可选择避开静音车厢",
-    "content_zh": "据梨视频报道，铁路 12306 于 12 月 1 日在部分列车的购票界面新增「请不要为我分配『静音车厢』席位」选项。购票时，旅客可以在同一栏选择优先分配静音车厢，或表达避开静音车厢的意愿。\n\n铁路 12306 客服确认了上线日期。系统会根据余票安排座位，普通车厢售罄时，勾选新选项的旅客仍可能被分到静音车厢。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256409488-24.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "China Railway's 12306 App Adds Option to Opt Out of Quiet Carriages",
-    "content_en": "China Railway’s official booking platform, 12306, updated its ticketing interface on December 1 to include a new seating preference allowing passengers to opt out of quiet carriages on select train routes. Travelers can now explicitly request to avoid quiet cars or prioritize them during booking.\n\nAccording to 12306 customer service, seat assignments remain dependent on overall ticket availability. If standard carriages sell out, passengers who selected the opt-out preference may still be assigned seats in quiet carriages."
+    "title_zh": "库洛公布新作《不完全燃烧》，首支实机展示四人共斗",
+    "content_zh": "《鸣潮》开发商库洛游戏 12 月 3 日公布多人动作游戏《不完全燃烧》（Burn Nor Blaze），同时释出首支实机预告和一段交代世界观的概念短片。\n\n实机预告中，四名玩家组队挑战大型首领，配合完成破防、治疗和连携攻击。角色各有不同的动作，有的能跃到空中出招，有的能快速追上远处的敌人。预告还展示了雪原、废弃工厂等场景，游戏世界里同时存在魔法和机械。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343658837-24.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Kuro Games Unveils Co-Op Action Title 'Burn Nor Blaze' with Debut Gameplay Reveal",
+    "content_en": "Kuro Games, the developer behind *Wuthering Waves*, has announced its new multiplayer action game, *Burn Nor Blaze*. Alongside the announcement, the studio released a world-building concept short and a debut gameplay trailer highlighting the title's core combat mechanics.\n\nThe gameplay trailer showcases dynamic four-player co-op combat against a massive boss, emphasizing tactical teamwork such as shield breaks, healing, and synchronized combo attacks. Set in a universe blending magic and technology, the preview highlights diverse character mobility and varied environments, ranging from frozen snowfields to abandoned industrial factories."
   },
   {
-    "title_zh": "乐高将单卖能发声的智能积木，明年 4 月开售",
-    "content_zh": "乐高公布了两款不依附主题套装的 SMART Play 产品。其中，单块 SMART Brick 将于 2027 年 4 月在美国、英国等首发市场开售，美国售价为 29.99 美元，包装内不附充电器。\n\n先上市的是入门套装 All-in-One Activator。套装含智能积木、充电器和三个感应标签，可以拼成飞机、卡车和河马。把标签装进模型后，倾斜飞机能触发引擎声，把河马翻过来会响起鼾声。套装已开启预订，明年 1 月 1 日发售，美国售价为 39.99 美元。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796256411072-25.jpg!360",
-    "date": "2026-12-03 08:08",
-    "title_en": "LEGO Unveils Standalone Sound-Emitting 'SMART Play' Bricks",
-    "content_en": "LEGO has announced two standalone SMART Play products designed to function independently of themed sets. Among them, the individual SMART Brick is scheduled to launch in initial markets—including the U.S. and the UK—in April 2027 for $29.99 USD, sold without a charger.\n\nAhead of the standalone release, LEGO will launch an entry-level \"All-in-One Activator\" kit on January 1 for $39.99 USD. Now available for pre-order, the set includes a SMART Brick, a charger, and three interactive motion tags. Building models like a plane, truck, or hippo and inserting the tags triggers dynamic sound effects, such as engine roars when tilting the plane or snoring sounds when flipping the hippo upside down."
+    "title_zh": "徕卡推出 Q3 43 Monochrom，全画幅 43mm 相机只拍黑白",
+    "content_zh": "徕卡昨天发布 Q3 43 Monochrom。它沿用 Q3 43 的 APO-Summicron 43mm f/2 镜头，改用 6030 万像素黑白传感器，去掉记录颜色的滤镜阵列。对焦也从彩色版的混合方案改为反差检测。\n\n据 The Verge 报道，标准版美国售价 8500 美元。徕卡同步推出与艺术家丹尼尔·阿尔沙姆合作的版本，以带纹理的灰色机身和银色细节呼应他的雕塑作品，售价 9900 美元，限量 999 台，两款均已开卖。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343660599-25.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Leica Unveils Q3 43 Monochrom: A Full-Frame Dedicated Black-and-White Camera",
+    "content_en": "Leica has officially announced the Q3 43 Monochrom, a full-frame camera dedicated exclusively to black-and-white photography. Retaining the APO-Summicron 43mm f/2 lens from the standard Q3 43, this specialized model features a 60.3-megapixel monochrome sensor stripped of its color filter array for enhanced detail and clarity. The autofocus system has also transitioned to contrast-detection focusing.\n\nThe standard edition is priced at $8,500 in the US. Leica has also collaborated with artist Daniel Arsham on a limited-edition variant featuring a textured gray body and silver details, priced at $9,900 and limited to 999 units worldwide. Both models are available now."
+  },
+  {
+    "title_zh": "《异度神剑 3》Switch 2 版发售，老玩家可单买升级包",
+    "content_zh": "任天堂昨天发售《异度神剑 3》的 Switch 2 版。新版增加了带配音的剧情场景，支持在兼容电视上以 4K 分辨率游玩，在掌机模式下可达全高清，并支持 60 帧画面。已经拥有 Switch 原版的玩家可以单独购买升级包。\n\n除了新英雄 Shimmer，新版还加入了 Heroes’ Vault 模式。玩家要应付一波接一波的敌人，利用每轮战斗积攒的资源强化能力或招募队友，再迎战关底头目。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343663239-26.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Nintendo Releases Xenoblade Chronicles 3 for Switch 2 with Standalone Upgrade Option",
+    "content_en": "Nintendo has officially released the Switch 2 version of *Xenoblade Chronicles 3*. The updated edition features fully voiced story scenes, 60 fps gameplay, 4K resolution support on compatible TVs, and Full HD performance in handheld mode. Existing Switch owners can purchase a standalone upgrade pack to access the new version.\n\nIn addition to technical enhancements, the release introduces a new hero named Shimmer and a brand-new mode called \"Heroes’ Vault.\" In this horde-style survival mode, players battle waves of enemies, using resources earned after each round to upgrade abilities or recruit teammates before confronting final stage bosses."
+  },
+  {
+    "title_zh": "Google 发布 MedGemma 2，轻量版可在手机离线运行",
+    "content_zh": "Google 发布了供医疗应用开发者使用的开放权重模型 MedGemma 2。模型新增原生工具调用能力，开发者为应用接入相应系统后，可以用它查询电子病历，也能检索医学文献或院内诊疗规范，并在答案中标出引用段落，便于临床人员核查。\n\nGoogle 同时开放了开发示例，演示如何把模型和用来查询电子病历的工具接在一起。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343665752-27.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Google Releases MedGemma 2 with Native Tool-Calling Capabilities for Healthcare Developers",
+    "content_en": "Google has launched MedGemma 2, an open-weights AI model tailored for healthcare application developers. The updated model introduces native tool-calling capabilities, enabling applications to query electronic health records (EHR), search medical literature, and retrieve internal clinical guidelines. Answers generated by the model include cited passages to facilitate verification by medical staff.\n\nTo assist adoption, Google has also released code samples demonstrating how to integrate the model with EHR query systems."
+  },
+  {
+    "title_zh": "Google 推出实验性游戏创作工具，圈出画面就能让 AI 改",
+    "content_zh": "Google Labs 发布网页工具 Pillowfort，可用 Gemini 4 辅助制作 2D 和 3D 游戏。用户可以从文字想法、上传的草图或现有游戏的改编版本开始。试玩时可以暂停，直接在画面上圈选、画线或留下批注，再让 AI 修改对应内容。\n\n成品可以生成网页链接供他人试玩或改编，也能打包下载完整项目，继续在别的工具里开发。官方页面已经放出 Prism Garden、Hoard 等样例，可以先试玩，再复制一份作为改编起点。\n\nPillowfort 首批向美国、日本、印度、墨西哥、尼日利亚、巴基斯坦和菲律宾年满 18 岁的用户开放，需用个人 Google 账号登录。免费预览期间设有每周及单次会话的生成额度。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343667653-28.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Google Labs Launches Pillowfort, an AI Game Creation Tool Powered by Visual Annotations",
+    "content_en": "Google Labs has introduced Pillowfort, an experimental web-based tool powered by Gemini 4 that assists in creating 2D and 3D games. Users can start projects from text descriptions, uploaded sketches, or remixed templates. During playtesting, creators can pause the game and draw, circle, or annotate directly on the screen to request instant AI modifications.\n\nFinished projects can be shared via web links for others to play or remix, or exported as full project packages for further development in external tools. Sample games such as *Prism Garden* and *Hoard* are available on the official page as starting points.\n\nPillowfort is initially available to users aged 18 and older in the U.S., Japan, India, Mexico, Nigeria, Pakistan, and the Philippines using personal Google accounts. Usage is subject to weekly and per-session generation limits during the free preview period."
+  },
+  {
+    "title_zh": "动视组建《光环》专属团队，下一部游戏交给 Methodical Games",
+    "content_zh": "动视宣布，新加入旗下的 Methodical Games 将领衔开发下一部《光环》游戏，并作为专门负责该系列的工作室运营。团队位于美国北卡罗来纳州罗利，成员曾参与《泰坦陨落》《战争机器》《Apex 英雄》《使命召唤》等系列。\n\n工作室负责人弗兰克·吉廖蒂表示，新团队会延续玩家喜欢的《光环》玩法，同时保留系列的特色。据《综艺》报道，新作仍在开发早期。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343669835-29.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Activision Taps Newly Acquired Methodical Games to Lead Next 'Halo' Title",
+    "content_en": "Activision has announced that Methodical Games, a newly acquired studio based in Raleigh, North Carolina, will lead development on the next *Halo* installment. The studio will serve as a dedicated team for the iconic franchise, bringing together industry veterans who previously worked on high-profile series including *Titanfall*, *Gears of War*, *Apex Legends*, and *Call of Duty*.\n\nStudio head Frank Gigliotti stated that the new team aims to preserve the core gameplay and signature identity beloved by *Halo* fans. According to a report by *Variety*, the unannounced project remains in early development."
+  },
+  {
+    "title_zh": "《漫威钢铁侠》公开首支正式预告，明年登陆主机和 PC",
+    "content_zh": "EA 放出《漫威钢铁侠》的首支正式预告，宣布游戏将于 2027 年登陆 PS5、Xbox Series X|S 和 PC。由 Motive Studio 与 Marvel Games 合作开发的这款第三人称动作游戏，讲述托尼·斯塔克成为钢铁侠早期的原创故事。\n\n预告展示了斯塔克飞过芝加哥街道、进行空中战斗，以及在实验室调整装甲武器的片段。EA 将于明年 1 月 20 日在 YouTube 和 Disney+ 播出专场节目，进一步展示飞行、战斗与装甲自定义。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343671842-30.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "EA Reveals First Official Trailer for 'Marvel's Iron Man', Set for 2027 Release",
+    "content_en": "Electronic Arts has unveiled the first official trailer for *Marvel’s Iron Man*, confirming the title will launch in 2027 on PlayStation 5, Xbox Series X|S, and PC. Developed by Motive Studio in collaboration with Marvel Games, the third-person action title will feature an original storyline focusing on Tony Stark's early days as Iron Man.\n\nThe debut trailer showcases Stark soaring through the streets of Chicago, engaging in aerial combat, and fine-tuning suit weaponry in his workshop. EA plans to host a dedicated showcase on January 20 via YouTube and Disney+ to provide a deeper look at flight, combat, and armor customization mechanics."
+  },
+  {
+    "title_zh": "苹果公布 App Store 年度大奖，《明日方舟：终末地》获 iPad 年度游戏",
+    "content_zh": "苹果昨天公布 2026 年 App Store 大奖，17 款应用和游戏获奖。主打拍摄与胶片风格预设的 (Not Boring) Camera 获 iPhone 年度应用，任务管理工具 Things 3 获 Mac 年度应用。用于绘制界面草图和原型的 Mockup 获 iPad 年度应用，电影记录工具 Letterboxd 获 Apple TV 年度应用。\n\n游戏方面，BALL x PIT获 iPhone 年度游戏，《明日方舟：终末地》获 iPad 年度游戏，合作冒险游戏Big Walk获 Mac 年度游戏。文化影响力奖颁给了六款作品，包括可在设备端生成实时字幕的 Hearing Buddy，以及以经营二手书店为玩法的《小小书店》。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343673252-31.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Apple Announces 2026 App Store Award Winners: 'Arknights: Endfield' Named iPad Game of the Year",
+    "content_en": "Apple has officially announced the winners of the 2026 App Store Awards, celebrating 17 standout apps and games. Top app honors went to *(Not Boring) Camera* for iPhone App of the Year, task manager *Things 3* for Mac App of the Year, UI sketching tool *Mockup* for iPad App of the Year, and movie log app *Letterboxd* for Apple TV App of the Year.\n\nIn gaming, *BALL x PIT* won iPhone Game of the Year, *Arknights: Endfield* took iPad Game of the Year, and co-op title *Big Walk* earned Mac Game of the Year. Additionally, six titles were recognized with Cultural Impact Awards, including real-time on-device captioning app *Hearing Buddy* and secondhand bookstore simulator *Tiny Bookshop*."
+  },
+  {
+    "title_zh": "宝马和 MINI 上线原生 Apple Music，约 200 万辆车可下载",
+    "content_zh": "宝马集团昨天宣布，Apple Music 已进入 BMW ConnectedDrive Store 和 MINI Connected Store，覆盖约 200 万辆车。订阅用户可在车机登录 Apple 账户，直接播放个人歌单、推荐曲目和电台，无需连接手机或启动 CarPlay。\n\n软件下载范围为 BMW Operating System X、BMW Operating System 9 或 MINI Operating System 9。配有相应音响系统的宝马车型还可播放支持空间音频和杜比全景声的曲目。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343676111-32.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "BMW and MINI Roll Out Native Apple Music App Across 2 Million Vehicles",
+    "content_en": "BMW Group has announced that the native Apple Music app is now available on the BMW ConnectedDrive Store and MINI Connected Store, reaching approximately two million vehicles worldwide.\n\nSubscribers can log into their Apple accounts directly through the vehicle's infotainment system to access playlists, personalized recommendations, and live radio stations without needing a smartphone connection or Apple CarPlay. The app is compatible with vehicles running BMW Operating System X, BMW Operating System 9, or MINI Operating System 9.\n\nAdditionally, select BMW models equipped with compatible audio systems can now stream tracks supporting Spatial Audio with Dolby Atmos."
+  },
+  {
+    "title_zh": "Prada 集团更名为 1913 Group",
+    "content_zh": "Prada 集团 12 月 1 日在米兰宣布启用新名称「1913 Group」，即日生效。1913 年，创始人 Mario Prada 在米兰开出首家皮具店 Fratelli Prada，新名称取自这一年。\n\n集团首席营销官 Lorenzo Bertelli 在发布会上解释，Prada 过去既是集团名，也是旗下最为人熟悉的品牌。随着范思哲等品牌加入，集团需要一个能容纳不同品牌的公司形象。新名称涵盖 Prada、Miu Miu、范思哲、Church’s、Car Shoe、Marchesi 1824 及 Luna Rossa 等品牌和业务。\n\nPrada 仍以原品牌名称经营。上市主体 Prada S.p.A. 继续在香港交易所交易，股票代码沿用 1913。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343679788-33.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Prada Group Rebrands Corporate Identity to 1913 Group",
+    "content_en": "The Prada Group has officially renamed its corporate entity to \"1913 Group,\" honoring the year founder Mario Prada opened his first leather goods shop in Milan.\n\nChief Marketing Officer Lorenzo Bertelli explained that as the group expanded its portfolio—now including Prada, Miu Miu, Versace, Church’s, Car Shoe, Marchesi 1824, and Luna Rossa—it needed a distinct umbrella identity separate from its flagship brand.\n\nThe standalone Prada brand will retain its original name. The publicly listed parent company, Prada S.p.A., will continue trading on the Hong Kong Stock Exchange under its existing stock code, 1913."
+  },
+  {
+    "title_zh": "苹果推出辅助功能短片《一整天》，记录残障家长的育儿日常",
+    "content_zh": "为迎接 12 月 3 日国际残疾人日，苹果推出短片《一整天》（All Day Long）。影片跟随几位残障家长，从读家长群消息、带孩子逛超市，拍到在家收拾孩子捣蛋后的残局。\n\n片中，一位失明的爸爸用 iPhone 的「旁白」听学校群消息，确认孩子的装扮日。一位失聪的妈妈从 Apple Watch 收到 iPhone 检测到水流声的提醒，赶去关掉正在溢水的水槽。另一位妈妈抱着熟睡的孩子，用语音控制翻阅 iPhone。\n\n短片由 François Rousselet 执导、英国后朋克乐队 IDLES 重构演绎经典儿歌《The Wheels on the Bus》，延续了《最棒的》《遗失的声音》《接力赛》等系列创意作品的理念。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343682907-34.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Apple Highlights Accessibility Features in New Short Film 'All Day Long'",
+    "content_en": "Ahead of International Day of Persons with Disabilities on December 3, Apple has released a new short film titled *All Day Long*, showcasing how parents with disabilities use Apple's accessibility features to navigate daily family life.\n\nThe film highlights real-world applications of Apple technology: a blind father uses VoiceOver to listen to school chat messages, a deaf mother receives an Apple Watch alert when her iPhone detects running water, and another parent operates her iPhone using Voice Control while holding a sleeping baby.\n\nDirected by François Rousselet and featuring a reworked version of \"The Wheels on the Bus\" by British post-punk band IDLES, the short continues Apple's series of celebrated accessibility-focused campaigns."
+  },
+  {
+    "title_zh": "五月天演唱会电影分两部上映，《昨日重现》定档 12 月 31 日",
+    "content_zh": "五月天与猫眼电影于 12 月 3 日公布《五月天 5525 大电影》档期。第一部《昨日重现》将于 12 月 31 日上映，第二部《飞向未来》安排在 2027 年 3 月 27 日。两部影片各自成篇，素材来自五月天纪念出道 25 周年的《5525 回到那一天》世界巡演。\n\n《昨日重现》由魏奕旻、张天城执导，片长 106 分钟。电影采用杜比全景声制作，并提供 ScreenX 版本。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343685831-35.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "Mayday Announces Two-Part Concert Film Series, 'Yesterday Once More' Set for New Year's Eve",
+    "content_en": "Taiwanese rock band Mayday and Maoyan Entertainment have officially announced the release schedule for *Mayday 5525 Movie*, a two-part concert film project. The first installment, *Yesterday Once More*, is scheduled to premiere on December 31, while the second part, *Fly to the Future*, will follow on March 27, 2027. Both standalone feature films are compiled from footage of the band's \"5525 Back to That Day\" world tour, celebrating Mayday's 25th anniversary.\n\nDirected by Wei Yimin and Zhang Tiancheng, *Yesterday Once More* has a runtime of 106 minutes. The film features a Dolby Atmos soundtrack and will also be available in the multi-projection ScreenX format."
+  },
+  {
+    "title_zh": "《沙丘 3》在洛杉矶首映，北美 12 月 18 日上映",
+    "content_zh": "《沙丘 3》于当地时间 12 月 2 日在洛杉矶首映。导演丹尼斯·维伦纽瓦与蒂莫西·柴勒梅德、赞达亚、弗洛伦丝·皮尤等主创出席。首映原定当地时间 12 月 1 日举行，华纳兄弟因恶劣天气预警将活动推迟一天。\n\n影片改编自弗兰克·赫伯特的《沙丘救世主》，讲述保罗·厄崔迪掌权约二十年后，如何面对帝国扩张、阴谋和与契妮之间的冲突。华纳兄弟公布的院线上映安排为 12 月 16 日起陆续登陆国际市场，12 月 18 日登陆北美院线和 IMAX 影厅。\n\n首映结束后，《沙丘 3》的首批社交媒体评价也已解禁。多位影评人对影片的视听表现和大场面给予肯定，认为第三部整体风格更加黑暗，情绪也更加浓烈。\n\nVariety 影评人 Jazz Tangcay 称赞影片是一部规模宏大的科幻作品，Digital Spy 影评人 Ian Sandwell 则认为，影片虽然结尾略显仓促，但依然为三部曲带来了出色的收官。\n\n不过，也有评价对影片的叙事节奏持保留意见。影评人 David Ehrlich 认为，这是三部曲中娱乐性最强的一部，但后半段的叙事逐渐显得拖沓。部分影评人也指出，第三部在风格和叙事上与前两部有所不同。\n\n正式媒体影评预计将于 12 月 9 日解禁。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796343688619-36.jpg!360",
+    "date": "2026-12-04 08:24",
+    "title_en": "'Dune 3' Premieres in Los Angeles Ahead of December 18 North American Debut",
+    "content_en": "*Dune 3* celebrated its world premiere in Los Angeles on December 2, following a one-day delay caused by severe weather warnings. Director Denis Villeneuve attended the red carpet alongside star cast members Timothée Chalamet, Zendaya, and Florence Pugh.\n\nAdapted from Frank Herbert's novel *Dune Messiah*, the film picks up roughly two decades after Paul Atreides ascends to power, following his struggles with imperial expansion, political conspiracies, and conflicts with Chani. Warner Bros. will roll out the film internationally starting December 16, ahead of its North American theatrical and IMAX release on December 18.\n\nInitial social media reactions praise the film's visual grandeur, darker tone, and heightened emotional stakes, calling it a compelling capstone to the trilogy despite some minor critiques regarding pacing. Full press reviews are expected to drop on December 9."
   }
 ]
