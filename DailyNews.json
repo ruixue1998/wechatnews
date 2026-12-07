@@ -1,122 +1,266 @@
 [
   {
-    "title_zh": "《旅行青蛙·中国之旅》撤回停运安排，保留玩家记录",
-    "content_zh": "《旅行青蛙·中国之旅》运营团队 12 月 4 日宣布，已与版权方就新的合作方案达成一致，原定于 12 月 8 日 18 时的停运安排取消。玩家账号内的三叶草、道具、照片、图鉴和旅行记录将完整保留。\n\n运营团队称，游戏下载、新用户注册及充值功能将恢复，部分渠道会陆续重新上架。团队曾在 9 月以授权合作到期为由宣布停运，并在发布公告当天关闭下载入口、注册和充值。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430299436-4.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Travel Frog: China Journey Reverses Shutdown Decision, Preserving All Player Data",
-    "content_en": "The operations team behind *Travel Frog: China Journey* announced on December 4 that it has reached a new licensing agreement with the IP owner, officially reversing the game's shutdown previously scheduled for December 8.\n\nAll player progress and account data—including clovers, items, photos, collection logs, and travel records—will be fully preserved. Game downloads, new user registrations, and in-app purchases are set to resume as the title rolls back onto major app stores. The team had previously announced the service termination in September following the expiration of its original licensing deal."
+    "title_zh": "曝苹果考虑推出 AI 智能体版 App Store，下载 App 或自动安装配套 Agent",
+    "content_zh": "据彭博社记者 Mark Gurman 在最新一期《Power On》新闻通讯中报道，苹果已经在内部讨论为 AI 智能体建立专门的 App Store。\n\n其中一个设想是：用户从 App Store 下载一款 iPhone 应用时，系统也会自动安装与之配套的 AI 智能体，类似现在下载 App 时可以同时安装对应的 iMessage 扩展。\n\nGurman 认为，在 AI 时代，苹果真正需要重新思考的是「下一个 iOS」应该是什么样子。\n\n随着 AI 智能体逐渐具备自主执行任务的能力，延续了近 20 年的应用图标、通知和多任务切换机制，都可能面临改变。\n\n未来，当用户拿起 iPhone 时，首先看到的或许是手机已经代为完成的任务、当天需要处理的事项，以及重要邮件和消息的摘要。\n\n此前，Gurman 已经透露，苹果正在开发自己的 AI 智能体，以对标 Meta Muse、ChatGPT Dots 等产品。但目前苹果正在推进的方案，仍未涉及对 iOS 的根本性重构。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601394148-1.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Apple Weighs Dedicated App Store for AI Agents, Report Says",
+    "content_en": "Apple is internally discussing the creation of a dedicated App Store for AI agents, according to Bloomberg's Mark Gurman in his latest *Power On* newsletter. Under one proposed concept, downloading a standard iPhone app would automatically install its accompanying AI agent, similar to how iMessage extensions are currently delivered.\n\nGurman notes that the rise of autonomous AI agents may force Apple to fundamentally rethink the user interface of iOS. Traditional elements like app icons, notifications, and multitasking—mainstays for nearly two decades—could eventually give way to a proactive dashboard displaying completed tasks, daily priorities, and automated summaries.\n\nAlthough Apple is developing its own AI agents to compete with rival offerings, its current roadmap has not yet initiated a full redesign of iOS."
   },
   {
-    "title_zh": "马斯克预计特斯拉人形机器人 2027 年四季度前后量产",
-    "content_zh": "马斯克在特斯拉年度股东大会上表示，他预计 Optimus 人形机器人将在 2027 年第四季度前后实现规模化生产。弗里蒙特工厂的机器人产线已开始爬坡，他给这条产线设定的长期目标是年产 100 万台。\n\n在回答齿轮等零件如何跟上产能的问题时，马斯克说，Optimus 有许多新部件，特斯拉需要自己制造，或帮助供应商开发生产工艺。他估计，用于生产 Optimus 的机器几乎都由特斯拉自行设计。为了让灵巧手能长期使用，公司也在开发精度达到微米级的齿轮制造工艺。\n\n特斯拉正在用仿真和实际任务训练 Optimus。马斯克把下一代 AI5 芯片的量产目标定在 2027 年第二季度，这款芯片也将用于 Optimus。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430303917-5.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Musk Targets Late 2027 for Mass Production of Tesla's Optimus Robot",
-    "content_en": "Elon Musk announced at Tesla's annual shareholder meeting that the Optimus humanoid robot is expected to enter mass production around the fourth quarter of 2027. Production ramp-up has already begun at the Fremont factory, with a long-term goal of reaching an annual capacity of one million units.\n\nTo overcome supply chain hurdles for custom components, Tesla plans to manufacture many parts in-house and assist suppliers with advanced production processes. Musk noted that nearly all machines used to build Optimus were designed by Tesla itself, including micron-level precision gear manufacturing designed to enhance the durability of the robot's hands.\n\nOptimus is currently undergoing training via simulations and real-world tasks. Additionally, Musk set a Q2 2027 target for the mass production of Tesla's next-generation AI5 chip, which will serve as the computing brain for the robot."
+    "title_zh": "美国司法部：暂无证据表明英伟达及黄仁勋违法",
+    "content_zh": "据美国广播公司（ABC）等媒体报道，当地时间 12 月 6 日，美国司法部长托德·布兰奇在接受采访时表示，根据目前掌握的证据，尚无证据表明英伟达或其 CEO 黄仁勋违反美国刑事法律。\n\n布兰奇表示，目前相关调查主要聚焦 AI 服务器在下游销售环节的流通及转售问题。他同时指出，英伟达需要建立相应的合规机制，防止客户违规转售相关产品。\n\n此前，黄仁勋曾就英伟达芯片的销售渠道及出口合规等问题接受质询。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601396986-2.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "US DOJ Finds No Evidence of Wrongdoing by NVIDIA or CEO Jensen Huang",
+    "content_en": "The U.S. Department of Justice currently has no evidence indicating that NVIDIA or its CEO, Jensen Huang, have violated criminal laws, Deputy Attorney General Todd Blanche stated in a recent interview.\n\nBlanche clarified that federal inquiries are primarily focused on downstream sales channels and the secondary distribution of AI servers. He noted that NVIDIA must establish robust compliance mechanisms to prevent its clients from illicitly reselling controlled technology.\n\nThe official remarks follow prior inquiries into NVIDIA's global chip distribution channels and export compliance protocols."
   },
   {
-    "title_zh": "五月天沉浸式演出上线咪咕视频 Vision",
-    "content_zh": "12 月 4 日，专为 Apple Vision Pro 制作的沉浸式演出《五月天：摇滚区第一排》上线咪咕视频 Vision。中国大陆上线的版本长约 25 分钟，取材自五月天「5525 回到那一天」巡演。\n\n制作团队使用 Blackmagic 沉浸式摄影器材拍下演出，将镜头带到舞台附近，也收进观众挥舞荧光棒和合唱的场面。片方还将推出约 5 分钟的门店体验版，太平洋时间 12 月 15 日起陆续登陆指定 Apple Store。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430309190-6.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Immersive Mayday Concert Film Launches on Apple Vision Pro",
-    "content_en": "*Mayday: Front Row in the Rock Zone*, an immersive concert experience tailored for Apple Vision Pro, launched on the Migu Video Vision app on December 4. The 25-minute release in mainland China captures key highlights from Mayday's \"5525 Back to That Day\" tour.\n\nFilmed using Blackmagic immersive camera systems, the production places viewers directly beside the stage, capturing up-close performances along with the crowd's glowing light sticks and passionate sing-alongs.\n\nA condensed five-minute demo version will also roll out to select Apple Retail Stores globally starting December 15 (PT)."
+    "title_zh": "OpenAI 与 Anthropic 确认发现加密技术弱点，将提前迁移至抗量子密码",
+    "content_zh": "上下滑动查看更多内容\n\nOpenAI 与 Anthropic 于当地时间 12 月 5 日再度联合发文，称两家公司的研究人员在测试各自尚未发布的模型时，分别发现部分互联网加密技术所依赖的数学问题存在弱点。两家公司已将结果报告给美国政府，美国国家安全局在 12 月 2 日的公告中提到过这些发现。\n\n两家公司称，这些弱点目前没有给公众带来迫在眉睫的威胁，也不影响美国国家标准与技术研究院（NIST）的抗量子密码标准。两家原先打算用数年为自有系统完成迁移，现在把时间提前到 2027 年上半年，关键系统将更早完成。\n\n🔗 相关阅读：OpenAI和Anthropic 联合声明：AI已发现密码学弱点，但暂无公众威胁",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601398431-3.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "OpenAI and Anthropic Accelerate Post-Quantum Crypto Shift After AI Uncovers Vulnerabilities",
+    "content_en": "OpenAI and Anthropic issued a joint statement revealing that researchers testing unreleased AI models discovered mathematical weaknesses in current internet encryption protocols. The findings were reported to the U.S. government and acknowledged in a recent announcement by the National Security Agency (NSA).\n\nBoth companies emphasized that the discovered vulnerabilities pose no immediate risk to the public and do not impact post-quantum cryptography standards established by the National Institute of Standards and Technology (NIST).\n\nIn light of the findings, OpenAI and Anthropic are accelerating their transition to post-quantum encryption. The timeline for migrating internal systems has been moved up to the first half of 2027, with critical infrastructure receiving upgrades even earlier."
   },
   {
-    "title_zh": "工信部规范云服务和算力计费，账单须列明用量及费用构成",
-    "content_zh": "工信部 12 月 4 日公开互联网数据中心业务计费管理通知，要求云服务和算力服务企业提高计费准确性，并针对云上智能体、多轮对话等容易产生争议的场景，提供包含服务规格、用量明细和费用构成的账单，向用户提供计费提醒和用量预警。\n\n通知列出需重点核准的计费项。云主机要准确统计实例运行时长和公网流量，云存储要核准存储容量及读写请求次数，智能算力服务则包括卡时、核时和大模型调用的 Token 数量。资费方案须向用户清楚说明，实际扣费须与公示方案一致。\n\n通知还要求各地通信管理局通过平台监测、技术抽检或企业报送等方式发现计费异常。对计费系统不准确或实际收费与公示不符、损害用户权益的情况，可采取约谈、通报或责令限期改正等措施。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430314237-7.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "China's MIIT Standardizes Cloud and Computing Power Billing to Ensure Transparency",
-    "content_en": "China's Ministry of Industry and Information Technology (MIIT) issued new guidelines on December 4 to regulate billing practices for Internet Data Center (IDC) services, aiming to enhance billing accuracy and transparency across cloud and computing power providers.\n\nUnder the new rules, providers must issue detailed bills outlining service specifications, precise usage metrics, and fee structures—particularly for high-dispute scenarios such as AI agents and multi-turn conversations. The policy highlights specific billing items requiring strict verification, including instance runtime and public traffic for cloud hosts, storage capacity and API requests for cloud storage, as well as GPU/CPU hours and token counts for AI computing services. Providers must ensure actual charges strictly align with publicly disclosed tariff plans and offer proactive usage alerts to users.\n\nRegional communications authorities will enforce compliance through platform monitoring, technical sampling, and corporate reports. Regulators warned that companies with inaccurate billing systems or unauthorized fees will face regulatory talks, public warnings, or mandates for immediate rectification."
+    "title_zh": "曝美国考虑限制 AI 加密研究，Google 等三家公司已暂停相关工作",
+    "content_zh": "据路透社 12 月 6 日援引两名知情人士报道，美国国家安全局正与 AI 公司讨论一套针对加密研究的限制方案。\n\n其中一项拟要求从事敏感研究的人员取得政府安全许可，另一项拟要求公司将重要研究发现先交由该机构查看。知情人士称，方案还包括限制商业 AI 用户借助模型寻找加密技术的弱点。\n\n路透社称，Google、OpenAI 和 Anthropic 已应美国国家安全局要求暂停相关研究。12 月 5 日，OpenAI 和 Anthropic 联合表示，已向美国政府报告新发现，并将把自有系统迁移至抗量子密码的时间提前至 2027 年上半年。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601405028-4.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "US Considers Restrictions on AI Encryption Research; Google, OpenAI, and Anthropic Pause Projects",
+    "content_en": "The U.S. National Security Agency (NSA) is in discussions with leading AI developers regarding proposed restrictions on encryption research, according to a Reuters report citing sources familiar with the matter.\n\nProposed measures include requiring security clearances for researchers involved in sensitive projects, compelling companies to submit key findings to the agency prior to publication, and restricting commercial AI users from leveraging models to uncover cryptographic vulnerabilities.\n\nFollowing requests from the NSA, Google, OpenAI, and Anthropic have reportedly paused their related research. OpenAI and Anthropic recently disclosed that they have reported new findings to the U.S. government and plan to accelerate their transition to quantum-resistant cryptography by the first half of 2027."
   },
   {
-    "title_zh": "一汽-大众确认大众 CC 停产",
-    "content_zh": "一汽-大众 12 月 4 日向《新京报》贝壳财经确认，大众 CC 已停产。这款车以溜背车身和无框车门为设计特征，自 2010 年起由一汽-大众在国内生产。\n\n据《每日经济新闻》报道，大众 CC 今年前 10 个月累计销量为 7617 辆，其中 10 月销量为 593 辆。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430318586-8.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "FAW-Volkswagen Discontinues the Volkswagen CC in China",
-    "content_en": "FAW-Volkswagen confirmed on December 4 that it has officially discontinued production of the Volkswagen CC. First introduced to the Chinese market in 2010, the flagship sedan became iconic for its distinctive fastback silhouette and frameless doors.\n\nThe decision comes amidst a prolonged slump in sales. According to industry data, cumulative sales for the Volkswagen CC reached just 7,617 units in the first ten months of this year, with October sales dropping to a low of 593 units."
+    "title_zh": "韩媒称 SK 海力士明年拟暂停生产 24GB 手机内存",
+    "content_zh": "据韩国《每日经济新闻》12 月 6 日报道，半导体行业消息人士称，SK 海力士拟于 2027 年暂停生产用于手机的 24GB LPDDR5X 内存。SK 海力士向该报表示，移动端 24GB 封装会按客户需求供应，目前智能手机市场主流产品搭载的是 12GB 至 16GB 的 LPDDR 内存。\n\n《每日经济新闻》称，DRAM 涨价抬高了手机厂商采用大容量内存的成本。SK 海力士 2023 年宣布量产这款 24GB 芯片，当年上市的一加 Ace 2 Pro 是首批搭载机型。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601407958-5.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "SK Hynix Reportedly Planning to Phase Out 24GB Mobile DRAM Amid Rising Chip Costs",
+    "content_en": "South Korean chipmaker SK Hynix is planning to halt production of its 24GB LPDDR5X mobile DRAM by 2027, according to industry sources cited by South Korea's *Maeil Business Newspaper*. In response, SK Hynix stated that it continues to supply 24GB packages based on customer demand, though current mainstream smartphones predominantly adopt 12GB to 16GB memory configurations.\n\nThe reported shift comes as rising DRAM prices increase component costs for smartphone manufacturers, curbing adoption of ultra-high-capacity memory. SK Hynix first announced mass production of the 24GB chip in 2023, with models like the OnePlus Ace 2 Pro among the first to adopt it."
   },
   {
-    "title_zh": "腾讯叫停员工 AI 额度试点，取消外部模型的比例上限",
-    "content_zh": "据新浪科技报道，腾讯 12 月 4 日在内部平台「乐问」通知员工，暂停此前的 Token 额度试点，从 12 月 7 日起取消对外部模型额度比例的限制。此前，公司曾计划让员工自明年 1 月起默认使用自研混元模型，调用外部模型需额外申请额度。\n\n按新安排，明年 1 月起，各部门仍可在 Token 总预算内，按岗位实际需求给员工分配额度，员工可以自行选择模型。腾讯继续鼓励在内部业务中优先使用混元。\n\n主导试点的人力资源项目组在通知中向员工致歉，称前期调研论证不充分，按岗位限制模型类别也不符合目前的业务需要。项目组说，员工在乐问和企业微信里反馈的实际使用场景，促使他们重新评估了方案。",
+    "title_zh": "法拉第未来收到纳斯达克退市认定，拟申请听证",
+    "content_zh": "法拉第未来 12 月 4 日披露，公司于 11 月 30 日收到纳斯达克上市资格部门发出的退市认定函。公司股票的收盘买盘价连续 30 个交易日低于每股 1 美元，未达到持续上市要求。\n\n由于法拉第未来于今年 7 月进行过反向拆股，公司无法获得通常为期 180 天的整改宽限期。\n\n法拉第未来表示，计划在美国当地时间 12 月 7 日前按期提出听证申请，并向听证委员会提交恢复合规的方案。按期提出申请后，停牌及摘牌程序将暂停，直到听证委员会作出决定。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601408961-6.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Faraday Future Receives Nasdaq Delisting Notice, Plans to Request Appeal Hearing",
+    "content_en": "Faraday Future disclosed that it received a delisting determination letter from Nasdaq on November 30 after its stock closing bid price remained below $1.00 per share for 30 consecutive business days, failing to satisfy continued listing rules.\n\nBecause the electric vehicle manufacturer executed a reverse stock split in July, it is ineligible for the standard 180-day grace period to regain compliance.\n\nFaraday Future plans to submit a formal hearing request prior to December 7 alongside a plan to restore compliance. A timely request will automatically pause any trading suspension or delisting procedures pending a final decision by the Nasdaq Hearings Panel."
+  },
+  {
+    "title_zh": "Google Antigravity 周活达 500 万，为用户重置 Gemini 额度",
+    "content_zh": "Google AI 开发工具 Antigravity 的负责人瓦伦·莫汉 12 月 6 日表示，产品周活跃用户已达 500 万，并宣布为所有用户重置 Antigravity 内的 Gemini 使用额度。Google CEO 桑达尔·皮查伊今年 7 月在 Alphabet 财报电话会上公布的数字是超过 240 万周活跃用户。\n\n根据 Google 现行说明，Antigravity 的免费版和 Google AI Plus 用户按周刷新基础额度。Pro 用户在触及周上限前每五小时刷新一次，Ultra 用户的基础额度也每五小时刷新，周上限更高。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601412698-7.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Google Antigravity Reaches 5 Million Weekly Users, Resets Gemini AI Quotas",
+    "content_en": "Google’s AI development platform, Antigravity, has reached 5 million weekly active users, project lead Varun Mohan announced on December 6. The milestone represents significant growth since July, when Alphabet CEO Sundar Pichai reported over 2.4 million weekly users.\n\nIn tandem with the announcement, Google has reset Gemini usage limits across Antigravity for all users. Under the current tier structure, Free and Google AI Plus members receive weekly quota refreshes, while Pro users receive resets every five hours up to a weekly ceiling. Ultra tier subscribers enjoy higher weekly caps alongside five-hour base resets."
+  },
+  {
+    "title_zh": "曝美国多家科技公司提前演练国会质询",
+    "content_zh": "BBC 12 月 6 日援引一名为科技公司提供服务的政治顾问称，美国多家大型科技公司已经组织内部演练，让高管预先回答国会议员可能提出的问题。\n\n一些企业也在梳理高管公开出席过哪些白宫活动、公司向特朗普支持的项目捐了多少钱，以及这些往来可能如何受到审查。\n\n美国民主党将在明年 1 月接掌参众两院。BBC 报道称，民主党议员已要求部分公司保留与拟议调查有关的记录。此前捐助白宫宴会厅项目的企业包括苹果、Meta、微软、Google、亚马逊、英伟达和 Palantir。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601414258-8.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "US Tech Giants Conduct Mock Hearings Ahead of Anticipated Congressional Scrutiny",
+    "content_en": "Major U.S. technology companies are staging internal mock hearings to prepare executives for intense Congressional questioning, according to a BBC report citing a political consultant.\n\nFirms are scrutinizing executives' past White House engagements and corporate contributions to projects associated with Donald Trump. High-profile contributors to initiatives like the White House ballroom project include Apple, Meta, Microsoft, Google, Amazon, Nvidia, and Palantir.\n\nWith Democrats set to take control of Congress in January, lawmakers have already instructed several tech companies to preserve records pertinent to upcoming investigations."
+  },
+  {
+    "title_zh": "张雪机车重庆新工厂动工，规划年产 50 万辆",
+    "content_zh": "张雪机车的研发生产基地 12 月 5 日在重庆两江新区开工。华龙网在现场报道，项目计划投资约 9.5 亿元，全面达产后规划年产摩托车 50 万辆。\n\n项目由中建五局承建，预计 2027 年底建成。生产基地计划在 2028 年初搬迁入驻，办公和研发团队预计同年年中全部到位。开工当天，基地还举行了越野摩托车公开赛。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601415371-9.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Zhangxue Motorcycle Breaks Ground on 950 Million Yuan Factory in Chongqing",
+    "content_en": "Zhangxue Motorcycle officially broke ground on a new R&D and manufacturing base in Chongqing's Liangjiang New Area on December 5. Backed by a planned investment of approximately 950 million yuan ($130 million), the facility is projected to produce up to 500,000 motorcycles annually once running at full capacity.\n\nContracted by China Construction Fifth Engineering Division, construction is slated for completion by late 2027. Production relocation is expected in early 2028, with full R&D and office operations transitioning by mid-2028. An off-road motorcycle tournament was held on-site to mark the commencement of the project."
+  },
+  {
+    "title_zh": "天问二号首次取得小行星样品",
+    "content_zh": "国家航天局 12 月 5 日公布，天问二号探测器当天首次从近地小行星 2016HO3 取得样品。\n\n探测器从距小行星约 30 米处开始自主导航，调整姿态与小行星的转动匹配，对准采样区后下降。采样装置获取样品后，探测器顺利复飞，机载相机画面确认了采样结果。\n\n天问二号今年 7 月与这颗小行星交会，随后从不同高度拍摄影像并获取光谱等数据，供任务团队判断小行星的形状和转动特性。\n\n按国家航天局公布的计划，探测器将在 2027 年 4 月启程返回地球。在此之前，团队将在确保探测器安全的前提下继续采样和科学探测。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601416558-10.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "China's Tianwen-2 Probe Successfully Collects Samples from Near-Earth Asteroid",
+    "content_en": "China's Tianwen-2 space probe has successfully collected its first samples from the near-Earth asteroid 2016 HO3, the China National Space Administration (CNSA) announced on December 5.\n\nDuring the sampling maneuver, the spacecraft initiated autonomous navigation at an altitude of approximately 30 meters, matching the asteroid's rotation before descending to the targeted area. After securing the samples, the probe executed a smooth ascent, with onboard camera footage confirming the successful operation.\n\nSince rendezvous with 2016 HO3 in July, Tianwen-2 has been conducting remote sensing from various altitudes, gathering images and spectral data to map the asteroid's shape and rotational characteristics. According to CNSA's timeline, the spacecraft is scheduled to begin its return journey to Earth in April 2027, continuing scientific observations and potential secondary sampling in the interim."
+  },
+  {
+    "title_zh": "央视鸿蒙星光盛典用 22 个手机机位做竖屏直播",
+    "content_zh": "12 月 5 日，央视鸿蒙星光盛典在深圳举行。除了常规横屏转播，总台为晚会布置了 22 个手机机位，使用华为 Mate 90 Pro Max 提供竖屏直播。观众可在央视频、抖音、微信视频号等平台看竖屏画面。\n\n总台技术团队为这套直播方案开发了一个转接盒，用一根数据线同时为手机供电和传输信号。晚会另设 24 个横屏转播机位，覆盖主舞台、通道和访谈区等场景。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601417843-11.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "CCTV Harmony Gala Deploys 22 Smartphones for Multi-Angle Vertical Streaming",
+    "content_en": "China Media Group (CMG) hosted the Harmony Gala in Shenzhen on December 5, featuring an innovative vertical livestreaming production alongside traditional broadcasts. The event utilized 22 Huawei Mate 90 Pro Max smartphones to stream portrait-oriented video feeds across platforms such as Yangshipin, Douyin, and WeChat Channels.\n\nTo overcome technical constraints, CMG's engineering team custom-designed an adapter box capable of delivering power and transmitting high-definition video signals simultaneously through a single cable. In addition to the mobile camera setup, the production deployed 24 conventional broadcast cameras to provide full coverage of the main stage, backstage corridors, and interview zones."
+  },
+  {
+    "title_zh": "拍下 Windows XP 经典绿丘壁纸的摄影师查尔斯·奥里尔去世",
+    "content_zh": "《旧金山纪事报》援引查尔斯·奥里尔的妻子达芙妮·拉金的话报道，这位摄影师于 11 月 17 日在美国北卡罗来纳州亨德森维尔去世，享年 84 岁。\n\n1996 年 1 月，奥里尔开车途经加州索诺马县附近，见到雨后长满青草的山坡，停车拍下照片。微软后来将这张照片命名为《Bliss》，用作 2001 年推出的 Windows XP 默认壁纸。奥里尔曾为《国家地理》工作约 25 年，也参加过美国环保署记录环境与日常生活的 Documerica 摄影项目。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601419928-12.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Charles O'Rear, Photographer Behind Legendary Windows XP Wallpaper, Dies at 84",
+    "content_en": "Charles O'Rear, the photographer who captured \"Bliss\"—the world-famous default wallpaper for Windows XP—passed away on November 17 in Hendersonville, North Carolina, at the age of 84, his wife Daphne Larkin confirmed to the *San Francisco Chronicle*.\n\nIn January 1996, while driving through California's Sonoma County, O'Rear pulled over to photograph a lush green hillside freshly washed by rain. Microsoft later purchased the image, titled it \"Bliss,\" and selected it as the iconic desktop background for Windows XP upon its release in 2001.\n\nThroughout his distinguished career, O'Rear spent nearly 25 years as a photographer for *National Geographic* and participated in the U.S. Environmental Protection Agency's Documerica project, documenting everyday life and environmental changes across America."
+  },
+  {
+    "title_zh": "国家级脑机接口数据中心在上海启动筹建",
+    "content_zh": "据第一财经报道，12 月 5 日，国家级脑机接口数据中心在上海举行的浦江创新论坛脑机接口大会上启动筹建，由临港实验室牵头。按会上披露的计划，中心将汇集临床和科研机构采集的多种脑机接口数据，向研究团队提供数据管理、隐私计算协同分析和模型训练服务。\n\n闵行区政府此前公布的建设资料显示，临港实验室已搭建面向脑机接口的专用数据平台，接入了多套侵入式脑机接口数据集，并开发了用于处理不同来源信号的治理工具。",
     "image_url": "",
-    "date": "2026-12-05 08:28",
-    "title_en": "Tencent Pauses AI Quota Restrictions, Granting Staff Free Choice of LLM Models",
-    "content_en": "Tencent announced on its internal forum on December 4 that it is pausing a controversial pilot program that restricted employee access to external AI models. Effective December 7, the tech giant will lift all caps on the ratio of external models employees can use.\n\nUnder a previously planned mandate set for January, employees were expected to default to Tencent's in-house Hunyuan model, requiring special approvals to access external alternatives. Under the revised policy, individual departments will allocate token quotas based on job requirements within their total budget, allowing staff to freely choose whichever AI models best suit their workflow, though the internal use of Hunyuan remains encouraged.\n\nThe HR project team leading the pilot issued an apology to staff, acknowledging that initial research was insufficient and that restricting model categories by role failed to align with practical business needs. Feedback submitted by employees across internal communication platforms directly prompted the team to re-evaluate and reverse the initiative."
+    "date": "2026-12-07 08:00",
+    "title_en": "China Begins Preparations for National Brain-Computer Interface Data Center in Shanghai",
+    "content_en": "Preparations for China's national brain-computer interface (BCI) data center officially launched on December 5 at the Pujiang Innovation Forum's BCI Conference in Shanghai. The initiative is being led by Lingang Laboratory.\n\nUnder the disclosed plan, the center will aggregate diverse BCI datasets collected from clinical and research institutions. It aims to provide research teams with comprehensive services, including data management, privacy-preserving collaborative computing and analysis, and model training.\n\nAccording to construction documents previously released by Minhang District, Lingang Laboratory has already built a dedicated BCI data platform. The facility has integrated several invasive BCI datasets and developed signal governance tools designed to process inputs from various sources."
   },
   {
-    "title_zh": "面壁智能开源 MiniCPM5-15B-A2.5B，提供手机和电脑量化版本",
-    "content_zh": "面壁智能公开了 MiniCPM5-15B-A2.5B 的模型权重。模型采用混合专家架构，总参数量约 150 亿，每次处理一个 Token 时激活约 25 亿个非嵌入参数。\n\nOpenBMB 同时提供 GGUF、MLX 等量化版本，供用户在不同的本地设备上运行。项目还提供了离线移动端演示应用，可以在手机上下载适配的模型版本并进行文本对话。",
+    "title_zh": "小鹏将在 12 月向公众开放自动驾驶出租车服务",
+    "content_zh": "小鹏汽车 CEO 何小鹏 12 月 5 日在广州的公司周年活动上宣布，自动驾驶出租车服务「小鹏悠游」将在 12 月面向公众开放运营。当天，车队在活动中接送了部分员工及家属。\n\n小鹏集团 10 月获得广州市智能网联汽车应用示范运营资格，可在广州开展 L4 级自动驾驶出租车示范运营。小鹏当时表示，初期以邀请码逐步开放体验。小鹏悠游基于小鹏 GX 打造，搭载自研图灵 AI 芯片和第二代 VLA 模型。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601423736-13.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "XPeng to Launch Public Robotaxi Service 'XPeng Youyou' in December",
+    "content_en": "XPeng Motors CEO He Xiaopeng announced at the company’s anniversary event in Guangzhou on December 5 that its self-driving taxi service, \"XPeng Youyou,\" will open to the public later this month. A demonstration fleet transported select employees and their families during the anniversary celebration.\n\nIn October, XPeng secured approval from Guangzhou authorities for L4 autonomous driving robotaxi demonstration operations. The company plans a phased rollout, initially granting public access via an invitation code system.\n\nBuilt on the XPeng GX model, the \"XPeng Youyou\" robotaxi fleet is powered by XPeng’s proprietary Turing AI chips and integrated with its second-generation Vision-Language-Action (VLA) model."
+  },
+  {
+    "title_zh": "MiniMax 创始人复盘 M4：从一个部门做语言模型，到全公司一起做",
+    "content_zh": "12 月 6 日，MiniMax 创始人兼 CEO 闫俊杰在上海伙伴日上复盘 M3 到 M4 的研发过程。他说，做 M3 时，MiniMax 一度只有一个部门负责语言模型。他对 M3 的表现不满意，此后公司调整了组织分工，让模型、算力和基础设施团队共同推进语言模型研发。\n\n闫俊杰把高带宽内存（HBM）的容量限制列为 M4 研发中的一道难题。他举例说，团队先用稀疏注意力减少长任务里要处理的数据，再提前从 SSD 读取后续模型层所需的数据，减少一部分数据对 HBM 容量的依赖。模型的预训练基本做完后，团队又用了约两个月做强化学习。\n\n他还讲到强化学习的训练安排。团队起初考虑直接沿用线上推理系统，后来改为专门优化训练中的推理吞吐。他解释，线上接到的请求不可预测，训练团队却能事先安排题目、复杂度和对话轮数，可以据此组织任务。另一项工作是把集群、沙盒和存储系统一起重做，按他的估算，公司过去一年改造了约八成基础设施。\n\n他将这次组织调整概括为全公司围绕同一个目标投入。谈到刚发布的 M4，他表示，按照团队对模型能力的预期，内部给它的评价大约是 50 分。\n\n同场活动上，MiniMax 还披露，视频模型 H3 开放权重约四个月，累计下载超过 2.05 亿次。闫俊杰表示，最近 30 天，H3 平均每秒下载约 26 次。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601425989-14.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "MiniMax Founder Reflects on M4 Development and Company-Wide R&D Shift",
+    "content_en": "Speaking at MiniMax’s Partner Day in Shanghai on December 6, Founder and CEO Yan Junjie reflected on the development journey from the M3 to M4 models. Yan revealed that during M3's development, only a single department was responsible for language models. Dissatisfied with M3's results, he restructured the organization to align model, compute, and infrastructure teams around language model R&D, upgrading roughly 80% of the company's infrastructure over the past year.\n\nOvercoming hardware bottlenecks was a major focus during M4's development, particularly High-Bandwidth Memory (HBM) capacity limits. The team mitigated memory constraints by using sparse attention for long-context tasks and pre-fetching next-layer data from SSDs. After pre-training, the team spent about two months on reinforcement learning, optimizing inference throughput specifically for training rather than reusing online inference pipelines.\n\nDespite these advancements, Yan stated that internal evaluations rate M4 at about 50 out of 100 relative to the team's ultimate expectations. Additionally, MiniMax disclosed that its open-weights video model, H3, has surpassed 205 million downloads in four months, averaging about 26 downloads per second over the past 30 days."
+  },
+  {
+    "title_zh": "摩尔线程首次向单个智算集群交付 2 万张 GPU，集群已点亮",
+    "content_zh": "摩尔线程披露，其 MTT S5000 GPU 首次在单个智算集群实现 2 万张交付。终端客户反馈，这批 GPU 已全部上架，集群已成功点亮，接下来主要用于大模型训练，也可承担推理任务。\n\n该集群由终端客户主导建设，客户通过整机厂商和经销渠道下单，摩尔线程负责供应 GPU。这是摩尔线程迄今为单个智算集群完成的最大规模交付。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601426931-15.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Moore Threads Deploys 20,000 GPUs in Landmark AI Computing Cluster",
+    "content_en": "Chinese GPU designer Moore Threads has delivered 20,000 MTT S5000 GPUs to a single AI computing cluster, marking its largest single-cluster deployment to date.\n\nAccording to the end customer, all units are now fully racked and the cluster has been successfully powered up. The facility will primarily support large language model (LLM) training alongside inference tasks."
+  },
+  {
+    "title_zh": "国家航天局发布可重复使用火箭标准体系，公布首批 7 个商业航天试验平台",
+    "content_zh": "国家航天局 12 月 6 日印发《重复使用运载火箭标准体系（1.0 版）》。这套框架有 10 个一级板块、65 个二级分支，从设计、试验、制造和发射延伸到回收与再次使用。火箭回收后如何检测评估、维修翻新和放行复飞，也被纳入标准体系。\n\n国家航天局同日公布首批 7 个商业航天公共试验与中试验证平台。山东海阳的平台可提供 200 吨级和千吨级动力系统试车，浙江湖州由蓝箭航天牵头的平台提供发动机组件和整机试车，哈尔滨工业大学牵头的平台可开展空间辐射效应试验。企业可向属地国防科技工业管理部门查询详细信息。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601430163-16.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "China Unveils Reusable Rocket Standards and Commercial Space Test Platforms",
+    "content_en": "The China National Space Administration (CNSA) released the *Reusable Launch Vehicle Standard System (Version 1.0)* on December 6. Comprising 10 primary sectors and 65 sub-branches, the framework covers the entire rocket lifecycle, including design, manufacturing, launch, post-recovery inspection, maintenance, and re-flight clearance.\n\nOn the same day, CNSA designated the first batch of seven public test platforms for commercial space enterprises. These include engine testbeds capable of handling up to 1,000-ton thrust systems in Shandong and Zhejiang, as well as a space radiation testing center led by Harbin Institute of Technology."
+  },
+  {
+    "title_zh": "💡 钟南山谈医疗 AI：可以辅助诊断，医患沟通仍靠医生",
+    "content_zh": "12 月 5 日，中国工程院院士钟南山在广州举行的大湾区（官洲）医学人工智能大会上表示，他不认同「未来医生会失业」的说法。\n\n他认为，AI 可以提供数据供医生参考，医生还要结合患者的实际情况作出判断，理解他们的顾虑、情绪和期待，把诊断解释清楚。他建议医生主动学习和使用 AI，把它用作诊疗辅助工具。\n\n钟南山说，医疗 AI 的关注点已经从「有没有」转向「好不好用」。他建议从预防、诊疗和管理的各个环节回到临床，看实际工作有没有这个需求、医护人员是否愿意学、并检验工具在实际使用中解决问题的效果。\n\n一项技术经过充分的循证和验证后，才谈得上向基层推广。\n\n他还提出，开发医疗 AI 时应把临床、检验、医疗器械、数据、算法和成果转化接起来，让医院、科研院所、基层医疗机构和企业参与协作。对基层而言，他希望工具既易用、费用低，又能解决实际问题并保证安全。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601431291-17.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "AI Will Assist, Not Replace, Doctors: Medical Expert Zhong Nanshan",
+    "content_en": "Speaking at the Greater Bay Area Medical AI Conference, renowned academician Zhong Nanshan rejected claims that AI will render doctors obsolete. He emphasized that while AI serves as a powerful diagnostic aid, clinical judgment and empathetic doctor-patient communication remain uniquely human responsibilities.\n\nZhong noted that medical AI focus is shifting from basic availability to real-world usability. He advocated for clinical-driven development across prevention, diagnosis, and management, stressing that AI tools must undergo rigorous evidence-based validation before being expanded to primary care.\n\nHe also called for broader collaboration across clinical practice, hardware, data science, and industry to ensure grassroots healthcare receives accessible, safe, and cost-effective AI solutions."
+  },
+  {
+    "title_zh": "影石 X6 推出哈利·波特特别版，念咒语就能拍照",
+    "content_zh": "影石 Insta360 与华纳兄弟探索全球消费品部门合作，推出 X6 哈利·波特特别版全景相机。\n\n三条咒语成了相机的语音指令：喊「Geminio」开始录像，「Immobulus」拍照，「Finite」结束录像。首次激活时可以选择霍格沃茨学院，对应学院会有专属关机动画。\n\n套装配有魔杖造型的隐形自拍杆、分院帽造型的镜头盖和收纳包。包装里还藏了一封霍格沃茨录取通知书和九又四分之三站台车票。\n\n相机使用两颗 1/1.1 英寸传感器，支持拍摄最高 8K 50fps 的全景视频。联名套装已于 12 月 3 日在海外发售，美国定价 849.99 美元。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601435551-18.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Insta360 Debuts Harry Potter Edition X6 Camera That Responds to Spells",
+    "content_en": "Insta360 has partnered with Warner Bros. Discovery Global Consumer Products to release the X6 Harry Potter Special Edition action camera. The magic-themed device lets users execute voice commands using famous wizarding spells: shouting \"Geminio\" starts video recording, \"Immobulus\" captures photos, and \"Finite\" stops recording. Upon initial activation, users can pick their Hogwarts House to unlock customized shutdown animations.\n\nThe collector's bundle features a wand-style invisible selfie stick, a Sorting Hat lens cap, a protective carrying case, as well as a replica Hogwarts acceptance letter and Platform 9¾ train ticket.\n\nTechnically identical to the standard model, the camera sports dual 1/1.1-inch sensors capable of shooting 8K 50fps panoramic videos. The co-branded edition launched internationally on December 3, retailing at $849.99 in the US."
+  },
+  {
+    "title_zh": "仰望 U9X 将于 12 月 10 日加入《跑车浪漫旅 7》",
+    "content_zh": "比亚迪宣布，仰望 U9 Xtreme 将于 12 月 10 日加入 PlayStation 赛车游戏《跑车浪漫旅 7》。标准版仰望 U9 已于今年 4 月随游戏 1.69 版本加入。\n\n11 月 1 日，车手马克·巴森驾驶 U9 Xtreme 在阿布扎比一段封闭公路上跑出 503.17 km/h 的极速。这次成绩得到国际汽联认可，并获得吉尼斯量产车、量产电动车两项单向极速纪录。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601437393-19.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "500 km/h Yangwang U9 Xtreme Joins Gran Turismo 7 Roster on Dec 10",
+    "content_en": "BYD has announced that the high-performance Yangwang U9 Xtreme hypercar will be added to PlayStation's *Gran Turismo 7* on December 10. The standard Yangwang U9 model previously joined the racing simulator back in April with update 1.69.\n\nThe addition comes shortly after driver Marc Basseng pushed the U9 Xtreme to a mind-boggling top speed of 503.17 km/h on a closed track in Abu Dhabi on November 1. Officially validated by the FIA, the run earned the vehicle two Guinness World Records for the fastest one-way speed achieved by a production vehicle and a production EV."
+  },
+  {
+    "title_zh": "飞傲开售便携蓝牙耳放 BTR19，售价 1999 元",
+    "content_zh": "飞傲于 12 月 5 日开售便携蓝牙解码耳放 BTR19，售价 1999 元。新品支持蓝牙和 USB 有线输入，可在便携和桌面使用场景间切换。\n\nBTR19 搭载两颗 ESS ES9027SPRO 解码芯片。飞傲公布的平衡输出功率，在台机模式下可达每声道 1600mW，电池供电时为每声道 1250mW。机身配备 1.28 英寸触摸屏和实体旋钮，可显示专辑封面并随握持方向旋转。首发提供三种配色，均标配磁吸皮套，其中勃艮第酒红色首批限量供应。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601438886-20.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "FiiO Launches BTR19 Portable Bluetooth DAC/Amp with Dual Flagship Chips for ¥1,999",
+    "content_en": "Audio brand FiiO officially launched its new BTR19 portable Bluetooth DAC and headphone amplifier on December 5, priced at 1,999 yuan. Designed for both portable and desktop scenarios, the device supports high-resolution Bluetooth streams as well as USB wired connections.\n\nUnder the hood, the BTR19 is equipped with dual flagship ESS ES9027SPRO decoding chips. It delivers a balanced output power of up to 1,600mW per channel in desktop mode and 1,250mW per channel under battery operation.\n\nThe unit features a 1.28-inch touchscreen display alongside a physical volume knob. The screen can display album art and automatically rotates depending on how the device is held. Shipped with a standard magnetic leather case, the BTR19 launches in three color options, with the Burgundy Red variant available in limited quantities."
+  },
+  {
+    "title_zh": "CR450 动车组完成设计定型，样车已通过 60 万公里运用考核",
+    "content_zh": "国铁集团确认，目标运营时速 400 公里的 CR450 动车组已完成设计定型。新华社从国铁集团获悉，样车此前进行了 70 项整车型式试验和 60 万公里运用考核。\n\n设计定型是车辆研制中的评审环节，覆盖设计方案、技术指标及实际运用条件。样车研制涉及整车轻量化、减阻、减振和降噪等技术。接下来，国铁集团将推进技术成果应用，为商业运营做准备。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601440184-21.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "China's 400 km/h CR450 High-Speed Train Finalizes Design After 600,000 km Test Run",
+    "content_en": "China State Railway Group has officially finalized the design for the CR450 high-speed train, which boasts a targeted operational speed of 400 km/h. According to Xinhua, the prototype successfully completed 70 full-train type tests and passed a rigorous 600,000-kilometer operational evaluation.\n\nThe design finalization phase is a crucial milestone in rolling stock development, confirming design plans, technical specifications, and real-world adaptability. Prototype engineering incorporated advanced technologies in lightweight construction, drag reduction, vibration dampening, and noise control.\n\nChina State Railway Group will now focus on applying these technical achievements to prepare the train for commercial service."
+  },
+  {
+    "title_zh": "造景贴纸游戏《白日梦想屋》登陆 Steam",
+    "content_zh": "《白日梦想屋》现已在 Steam 上架，支持简体中文，提供 Windows 和 macOS 版本。玩家可以照着图纸用手绘贴纸布置房间，也可以在自由模式里重新摆放场景中的物件。\n\n游戏共有 24 个由不同画师设计的贴纸世界，包括带玻璃花房的泳池别墅、黑猫的占卜屋和山间小厨房。完成关卡收集到的贴纸还能用来布置自己的小家。Steam 页面提供免费试玩版。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601441558-22.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Cozy Decorating Game 'Daydream House' Launches on Steam",
+    "content_en": "The hand-drawn sticker decorating game *Daydream House* is now available on Steam for Windows and macOS, featuring Simplified Chinese language support. Players can follow blueprints to decorate rooms with charming stickers or arrange scene elements freely in sandbox mode.\n\nThe game showcases 24 uniquely styled sticker worlds created by various artists, ranging from a pool villa with a glass greenhouse to a black cat's fortune-telling room and a cozy mountain kitchen. Stickers collected from completing levels can also be used to customize the player's own virtual home.\n\nA free playable demo is currently available on the game's Steam page."
+  },
+  {
+    "title_zh": "咪咕发布咕得国风音乐模型",
+    "content_zh": "咪咕音乐在 12 月 5 日举行的中国人工智能大会专题论坛上发布咕得国风音乐模型 MGC Music。模型针对五声音阶、民族调式和戏曲声腔等传统音乐表达，可生成乐曲并进行精细编辑。\n\n咪咕音乐总经理朱泓在接受《成都日报》采访时说，模型会先按传统民乐的编配规则生成总谱，再分别生成三个声部。咪咕已开放独立的「国乐坊」网页，用户输入一段提示词或故事即可生成完整的古风乐曲。公司还计划向合作伙伴开放 API，并把 AI 写歌功能带到咪咕音乐 App。",
     "image_url": "",
-    "date": "2026-12-05 08:28",
-    "title_en": "ModelBest Open-Sources MiniCPM5-15B-A2.5B MoE Model for Mobile and PC",
-    "content_en": "ModelBest has open-sourced the weights for its latest language model, MiniCPM5-15B-A2.5B. Utilizing a Mixture-of-Experts (MoE) architecture, the model boasts a total of 15 billion parameters while activating roughly 2.5 billion non-embedding parameters per token.\n\nTo support edge deployment, OpenBMB is providing quantized versions—including GGUF and MLX formats—allowing the model to run locally on various devices. Additionally, an offline mobile demo app is available, enabling users to download optimized model versions directly to their smartphones for on-device text generation."
+    "date": "2026-12-07 08:00",
+    "title_en": "Migu Music Launches 'MGC Music' AI Model for Traditional Chinese Compositions",
+    "content_en": "Migu Music officially unveiled its traditional Chinese music AI model, MGC Music, at a forum during the China Artificial Intelligence Conference on December 5. Tailored to pentatonic scales, ethnic modes, and traditional opera vocal styles, the model can generate complete musical compositions while offering precise editing controls.\n\nAccording to Zhu Hong, General Manager of Migu Music, the model first creates a master score based on traditional orchestration rules before generating three individual tracks.\n\nMigu has launched a dedicated web portal, \"Guoyue Fang,\" allowing users to generate full traditional-style songs simply by entering text prompts or stories. Moving forward, the company plans to open APIs for business partners and integrate AI song creation directly into the main Migu Music app."
   },
   {
-    "title_zh": "Google 搜索的 AI 模式加入 Gemini 4 Neon，付费用户可手动切换",
-    "content_zh": "Google 搜索开始向 Google AI Pro 和 Ultra 用户提供 Gemini 4 Neon。用户可以在手机或电脑浏览器的搜索框里点「+」选择模型，搜索会随即转入 AI 模式。\n\n据 9to5Google 报道，搜索的 AI 模式仍默认使用 Gemini 4 Hydrogen，付费用户也能切换到 Gemini 4 Carbon。Google 搜索副总裁罗比·斯坦表示，Neon 面向需要分多步处理的搜索问题，回答会带上网页链接。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430340688-15.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Google Search Integrates Gemini 4 Neon for Paid Subscribers",
-    "content_en": "Google has begun rolling out Gemini 4 Neon within Google Search for its Google AI Pro and Ultra subscribers. Paid users can manually switch to the new model via a \"+\" icon in the search bar on mobile or desktop browsers, seamlessly transitioning their queries into AI mode.\n\nWhile Google Search defaults to Gemini 4 Hydrogen, premium users also have the option to toggle to Gemini 4 Carbon or Neon. According to Robbie Stein, Vice President of Google Search, the Gemini 4 Neon model is specifically designed to tackle complex, multi-step queries while providing relevant web links alongside its answers."
+    "title_zh": "MagicPath 推出界面设计模型 Juice-1，开放网页试用",
+    "content_zh": "MagicPath 创始人彼得罗·斯基拉诺发布了界面设计模型 Juice-1，并开放网页端研究预览。用户可以用文字描述生成网页或应用的界面、复制代码，也可以从社区作品出发继续修改。MagicPath 还提供接口，让其他 AI 工具在生成界面时调用 Juice-1。\n\n在 MagicPath 公布的 Slop Off 自测中，Juice-1 与 Claude Opus 5.5、Gemini 4 Carbon 等模型使用同样的设计题，每题只生成一次。另一套模型再检查生成页面中的设计缺陷。这项比较集中在网页和应用的界面设计。",
+    "image_url": "",
+    "date": "2026-12-07 08:00",
+    "title_en": "MagicPath Unveils Juice-1: A Specialized AI Model for Interface Design",
+    "content_en": "MagicPath founder Pietro Schirano has officially launched Juice-1, a specialized AI model for user interface design, now available as a web-based research preview. The tool enables creators to generate web and application interfaces via text prompts, export clean code, and remix community-created designs. MagicPath is also offering APIs to allow external AI platforms to leverage Juice-1's UI generation capabilities.\n\nAccording to internal benchmark testing released by MagicPath, Juice-1 was evaluated against leading models such as Claude Opus 5.5 and Gemini 4 Carbon on identical design prompts. The evaluation focused specifically on identifying design flaws and measuring overall UI quality across web and mobile layouts."
   },
   {
-    "title_zh": "腾讯混元公开 Hy4 解答 52 道数学开放问题的推理轨迹",
-    "content_zh": "腾讯混元发布了 Hy4 在 52 道数学开放问题上的原始推理记录，同一道题里成功和失败的尝试都可查阅。团队从论文中选出 140 道尚无已知答案的问题，涉及几何、数论和图论等领域，用模型评分并辅以专家复核。\n\n混元团队称，Hy4 在一道几何断层学问题上找到了反例。研究者此前已证明，两个 X 射线点源的连线穿过平面凸体时，两次观测足以确定形状。对于连线完全避开凸体的情况，Hy4 一共尝试了 8 次，其中一次构造出了两个无法用这两次观测区分的凸体。\n\n团队还开放了数学证明系统 HyProver。接入 Hy4 后，该系统在同一评测集上额外解出了 13 道题。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430342462-16.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Tencent Hunyuan Releases Hy4 Reasoning Traces for 52 Open Math Problems",
-    "content_en": "Tencent Hunyuan has made public the raw reasoning traces of its Hy4 model as it tackled 52 unsolved mathematical open problems. The published logs detail both successful and failed attempts across 140 open questions sourced from academic literature, spanning geometry, number theory, and graph theory.\n\nNotably, the Hunyuan team reported that Hy4 successfully identified a counterexample in geometric tomography. In a scenario where two X-ray point sources' connecting line completely misses a planar convex body, Hy4 generated a pair of indistinguishable convex bodies on its eighth attempt, disproving a prior hypothesis.\n\nAlongside these findings, Tencent open-sourced HyProver, a specialized mathematical proof system. Powered by Hy4, HyProver successfully solved an additional 13 open problems from the evaluation dataset."
+    "title_zh": "MiniMax Code 上线 Bunny，一个对话可安排多项并行任务",
+    "content_zh": "MiniMax 12 月 6 日为 MiniMax Code 推出 AI 助手 Bunny。用户可以在一个对话中交代多项任务，Bunny 将它们拆到独立会话中并行处理，右侧工作台集中显示每项任务的进度、待确认的问题和交付文件。\n\n在官方演示中，Bunny 同时对比竞品调价、整理 64 条客户反馈，并设置每天上午 9 点半发送的定时汇报。整理反馈时，Bunny 会请用户选择整合成一张表或按类别拆分，收到确认后再继续。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601444423-23.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "MiniMax Introduces Bunny: An AI Assistant Built for Parallel Multi-Tasking",
+    "content_en": "MiniMax has launched Bunny, a new AI assistant integrated into MiniMax Code. Designed to streamline workflow automation, Bunny allows users to assign multiple complex tasks within a single conversation. The assistant automatically breaks requests down into independent parallel sessions, utilizing a centralized right-hand workspace where users can track progress, resolve pending queries, and review deliverables.\n\nIn official product demonstrations, Bunny simultaneously executed competitive price comparisons, organized customer feedback, and scheduled automated daily reporting tasks. The assistant also incorporates interactive checkpoints, seeking user confirmation—such as preferred data layout options—before finalizing outputs."
   },
   {
-    "title_zh": "多美卡在东京展出能让模型车跑起来的展示盒",
-    "content_zh": "多美卡车主聚会于 12 月 4 日在东京池袋开幕。Tomytec 带来一款可让 1:64 模型车在盒内「行驶」的展示盒原型。把车放上履带，旋钮可调速度，白色顶灯也会随车速改变光带移动的快慢，模拟汽车驶过隧道的效果。\n\n展示盒支持切换行驶方向，使用 USB-C 供电，模型车单独购买。Tomytec 计划于 12 月 10 日在日本开放预订，2027 年 8 月发售，含税建议零售价 10780 日元。原型还会在 12 月 25 日至 27 日的大阪场展出。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430344147-17.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Tomytec Unveils Dynamic Display Case for 1:64 Scale Die-Cast Cars",
-    "content_en": "At the Tomica Fan Meeting in Ikebukuro, Tokyo, Tomytec showcased a prototype display case designed to bring 1:64 scale die-cast cars to life. The innovative case features an internal conveyor belt that allows model cars to \"drive\" inside the display. Users can adjust the speed using a physical knob, which also synchronizes dynamic overhead lighting to simulate the visual effect of driving through a tunnel.\n\nPowered via USB-C, the display box supports reversible driving directions. Tomytec plans to open pre-orders in Japan on December 10, with an official release scheduled for August 2027 at a retail price of 10,780 yen (tax included). Model cars are sold separately."
+    "title_zh": "吉利星越 L PLUS 上市，限时 14.77 万元起",
+    "content_zh": "吉利 12 月 6 日发布五座混动 SUV 星越 L PLUS，共推出五款车型。12 月 31 日前正式下订可享限时购车权益，先享价 14.77 万元起。\n\n星越 L PLUS 轴距为 2900mm，采用 2.0TD 混动专用发动机和三挡电驱，发动机最大功率 160kW。座舱配有 30 英寸一体式中控屏，运行 Flyme Auto。揽晖至尊版和大师典藏版配备激光雷达，车系也提供双腔空气悬架和后轮转向配置。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601446469-24.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Geely Launches Xingyue L PLUS Hybrid SUV with Promotional Pricing from 147,700 Yuan",
+    "content_en": "Geely Auto officially launched the Xingyue L PLUS five-seater hybrid SUV across five distinct trim levels. Customers placing orders before December 31 can take advantage of limited-time introductory pricing starting at 147,700 yuan.\n\nBuilt on a 2,900mm wheelbase, the SUV is powered by a 2.0TD hybrid engine delivering a peak output of 160 kW, paired with a 3-speed electric drive transmission. Inside, the cabin features a seamless 30-inch integrated display running the Flyme Auto system. High-end variants are equipped with advanced hardware including LiDAR sensors, dual-chamber air suspension, and rear-wheel steering."
   },
   {
-    "title_zh": "米哈游生活模拟游戏《星布谷地》开服",
-    "content_zh": "米哈游的生活模拟游戏《星布谷地》于 12 月 4 日上午 9 点开启公测，登陆 PC、安卓和 iOS。玩家可以在自己的一颗小星球上种植、钓鱼、赶海，改变地形并布置房屋。\n\n游戏也把社交放在星球之外。玩家可以外出结识不同的动物邻居，还能到星空街市和其他玩家见面，还可以自己设计家具，再带回星球布置。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430349723-18.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "HoYoverse Launches Life-Simulation Game 'Starry Sky Valley'",
-    "content_en": "HoYoverse has officially launched the public open beta for its new life-simulation title, *Starry Sky Valley*, now available across PC, Android, and iOS platforms. The game invites players to inhabit their own mini-planet, offering cozy activities such as farming, fishing, beachcombing, terraforming, and home decoration.\n\nBeyond individual planet management, the game places a strong emphasis on social elements. Players can explore outer areas to meet diverse animal neighbors, gather with other players in a bustling cosmic marketplace, and craft custom furniture to personalize their planetary homes."
+    "title_zh": "Google DeepMind 开源 Formal Papers，让电脑检查论文里的数学证明",
+    "content_zh": "Google DeepMind 在 GitHub 公开了 Formal Papers。项目用 AI 将数学与计算机科学论文中的定义、定理和证明写成 Lean 4 代码，使研究者可以用 Lean 的内核检查形式化后的推导。\n\n项目把每份形式化成果做成独立的 Lean 工程，按论文的发表年代存放。团队还公开了共享库 PaperLib，把多篇论文需要的定义、结构和定理放在一起，减少后来者重复编写基础材料的工作。\n\n部分论文援引的定理依赖尚未补齐的基础理论。项目用标签标出这些定理，并在每个工程的配置文件里列出它们所依赖的公理，供读者检查推导的前提。",
+    "image_url": "",
+    "date": "2026-12-07 08:00",
+    "title_en": "Google DeepMind Open-Sources 'Formal Papers' to Automate Mathematical Proof Verification",
+    "content_en": "Google DeepMind has open-sourced \"Formal Papers\" on GitHub, a project that leverages AI to translate definitions, theorems, and proofs from mathematics and computer science papers into Lean 4 code. This enables researchers to automatically verify mathematical derivations using the Lean kernel.\n\nOrganized chronologically by publication year, each formalized paper functions as an independent Lean project. To streamline future work and avoid redundant coding, the team also released \"PaperLib,\" a shared repository consolidating common definitions, structures, and theorems used across multiple papers.\n\nAdditionally, for papers relying on incomplete foundational theories, the project tags unverified theorems and explicitly lists their dependent axioms in configuration files, allowing readers to easily assess the underlying premises."
   },
   {
-    "title_zh": "小米官宣与《原神》联动，商城列出定制款小米手环 11",
-    "content_zh": "小米与《原神》12 月 4 日公布新一轮联动，小米商城已在可穿戴设备分类页把「小米 × 原神」列在小米手环 11 名下。《原神》周边官方账号「派蒙的工作笔记」同步发布预告，后续还会公开联动细节。\n\n双方上一次合作推出的是达达利亚主题的小米手环 8 Pro。定制版曾配有角色充电底座和专属表盘。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430360822-19.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Xiaomi Teases New 'Genshin Impact' Collaboration Featuring Smart Band 11",
-    "content_en": "Xiaomi and *Genshin Impact* have officially announced a new crossover collaboration. A dedicated listing labeled \"Xiaomi × Genshin Impact\" has appeared under the Xiaomi Smart Band 11 section on Xiaomi Mall, while official *Genshin Impact* social media channels confirmed the upcoming project, with full details to be revealed soon.\n\nThis marks the latest joint effort between the tech giant and the popular game, following their previous collaboration on a Tartaglia (Childe)-themed Xiaomi Smart Band 8 Pro, which included a custom character charging dock and exclusive watch faces."
+    "title_zh": "中国科研团队发布 11000 阶地球重力场模型，分辨率约 1.85 公里",
+    "content_zh": "据新华社报道，中国测绘科学研究院与武汉大学联合研制的 11000 阶地球重力场模型已公开发布。研究人员综合使用全球重力和地形资料，将模型的空间分辨率做到约 1.85 公里。\n\n团队负责人蒋涛说，在中国、美国和欧洲部分地形复杂的地区，与此前的 5540 阶模型相比，新模型的局部精度最多提升约 37%。该模型可用于建立数字高程基准，把卫星定位测得的大地高转换为海拔高度，减少跨长距离实地传递高程的工作量。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601448908-25.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Chinese Researchers Release Ultra-High-Resolution Earth Gravity Field Model",
+    "content_en": "Chinese researchers from the Chinese Academy of Surveying and Mapping and Wuhan University have officially released an 11,000-degree Earth gravity field model. By combining global gravity and topographical datasets, the team achieved a fine spatial resolution of approximately 1.85 kilometers.\n\nAccording to project lead Jiang Tao, local precision in complex terrain across parts of China, the U.S., and Europe has improved by up to 37% compared to the previous 5,540-degree model.\n\nThe model plays a crucial role in establishing digital elevation benchmarks, converting satellite positioning height into true altitude above sea level, and significantly reducing the need for long-distance physical surveying."
   },
   {
-    "title_zh": "One Fun Thing｜在上海看宝可梦卡牌插画，做一枚自己的沙画挂饰",
-    "content_zh": "宝可梦把集换式卡牌上的插画搬进了上海的拉法耶文化艺术中心。看过展览，还可以到指定场次的筑梦工坊，拿一份材料包，自己动手做一枚宝可梦沙画挂饰。展内另设玻璃银光刻体验课，图案做在玻璃背面，从正面看会透出一层银色。\n\n插画展免费，需提前预约，展期持续到 12 月 27 日。沙画挂饰体验持续到 12 月 18 日。通过「宝可梦卡牌会员」小程序预约展览时，可以在设有活动的场次勾选工坊或非遗小课堂。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430367875-20.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "One Fun Thing: Create Sand Art Pendants at Shanghai’s Pokémon Card Illustration Exhibition",
-    "content_en": "Pokémon has brought its iconic Trading Card Game (TCG) artwork to life at the Lafayette Art & Design Center in Shanghai. Beyond admiring the original illustrations, visitors can participate in hands-on workshops during select sessions to craft their own Pokémon sand art pendants. The event also offers a silver-backed glass engraving class, where detailed reverse-side carving creates a shimmering effect from the front.\n\nThe exhibition is free to the public and runs through December 27, though advance reservations are required via the \"Pokémon TCG Member\" WeChat mini-program. The sand art craft sessions are available until December 18, and attendees can opt into the workshops or traditional craft classes when booking their entry."
+    "title_zh": "《仙剑奇侠传四：重制》明年 5 月 28 日发售",
+    "content_zh": "方块游戏在 12 月 5 日举行的「寻仙之夜」仙剑嘉年华上宣布，《仙剑奇侠传四：重制》PC 国区中文版将于 2027 年 5 月 28 日发售。数字标准版与实体精装版均为 198 元，实体豪华版为 560 元，内含韩菱纱手办、美术精选集和音乐精选集等。\n\n本作由 UP Software 开发，用虚幻引擎 5 重制 2007 年的原版。故事仍从云天河的寻仙之旅展开。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601451020-26.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "'Chinese Paladin 4 Remake' Officially Set for May 2027 Release",
+    "content_en": "CubeGame announced at the \"Xianjian Carnival\" event on December 5 that *Chinese Paladin 4 Remake* will launch for PC in Mainland China on May 28, 2027. Both the digital standard edition and the physical collector's edition will be priced at 198 RMB, while a physical deluxe edition—featuring a Han Lingsha figurine, an art book, and a soundtrack collection—will be available for 560 RMB.\n\nDeveloped by UP Software using Unreal Engine 5, the game remakes the classic 2007 RPG original, bringing Yun Tianhe's legendary journey in search of immortality back to modern gaming platforms."
   },
   {
-    "title_zh": "周末看什么｜《峡湾》",
-    "content_zh": "2026 年第 79 届戛纳电影节金棕榈奖得主《峡湾》（Fjord）由克里斯蒂安·蒙吉执导并编剧，塞巴斯蒂安·斯坦与雷娜特·赖因斯夫主演。\n\n影片取材自真实涉外儿童福利争议事件，讲述格奥尔基一家从罗马尼亚迁居挪威偏远村庄后，因养育方式差异意外卷入儿童保护指控，在社区监视与法庭程序中生活逐步失序。\n\n全片以冷静写实的笔触，聚焦东欧宗教家庭传统与北欧福利体系之间的深层碰撞。\n\n截至目前，该片在豆瓣维持 8.0 分评价（16,061 人打分），位列「一周口碑电影榜」第 2 名。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430372181-21.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Weekend Watch: Cannes Winner 'Fjord' Explores Cultural Clashes in Nordic Child Welfare",
-    "content_en": "Directed and written by Cristian Mungiu, *Fjord* stars Sebastian Stan and Renate Reinsve. Winner of the Palme d'Or at the 79th Cannes Film Festival, the film draws inspiration from real-life international child welfare disputes.\n\nThe story follows a Romanian family after they relocate to a remote village in Norway. Differences in parenting styles unexpectedly embroil them in child protection allegations, throwing their lives into chaos under community surveillance and legal scrutiny. With a sober, realistic approach, the film delves into the friction between Eastern European religious traditions and the Nordic welfare model.\n\n*Fjord* currently holds an 8.0 score on Douban based on over 16,000 reviews, ranking second on the platform's weekly top-rated movie list."
+    "title_zh": "卡普空国内首家官方店下周停业",
+    "content_zh": "上海卡普空中心发布闭店通知，称因门店运营安排调整，将于 12 月 14 日停止营业。\n\n这家店于 2023 年 6 月在南京西路新世界城四楼开业，是卡普空在中国内地开设的首家官方周边店。店内销售《怪物猎人》《街头霸王》《生化危机》等系列的周边，开业时还公布过《逆转裁判》法庭主题拍照区的设计。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601453912-27.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Capcom to Close Mainland China’s First Official Store in Shanghai",
+    "content_en": "The Capcom Center Shanghai, the Japanese gaming giant's first official merchandise store in mainland China, announced it will permanently close on December 14 due to operational adjustments.\n\nLocated on the fourth floor of New World City on West Nanjing Road, the store opened in June 2023. It featured merchandise from popular franchises such as *Monster Hunter*, *Street Fighter*, and *Resident Evil*, as well as interactive photo areas, including an *Ace Attorney*-themed courtroom setup."
   },
   {
-    "title_zh": "买书不读指南｜《反思现代工作》",
-    "content_zh": "《反思现代工作》由学者王行坤著、中国人民大学出版社于 2026 年 10 月出版，衍生自「看理想」同名音频节目讲稿。\n\n全书以政治经济学与社会学、心理学等多学科视角剖析现代工作制度，重点拆解「996」工作制、不稳定就业及自我提升文化背后的绩效逻辑，同时从个体与政策层面探讨全民基本收入、家务劳动社会化及「后工作」生活等重构方案。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796430380506-22.jpg!360",
-    "date": "2026-12-05 08:28",
-    "title_en": "Book Spotlight: 'Rethinking Modern Work' Deconstructs Burnout and Hustle Culture",
-    "content_en": "Authored by scholar Wang Xingkun and published by Renmin University of China Press, *Rethinking Modern Work* offers a critical examination of contemporary labor practices. Adapted from a popular audio lecture series, the book integrates political economy, sociology, and psychology to analyze the modern workplace.\n\nThe text dissects the performance logic behind intense work schedules like the \"996\" system, precarious employment, and the self-improvement hustle culture. It also explores systemic alternatives on both individual and policy levels, discussing proposals such as Universal Basic Income (UBI), the socialization of domestic labor, and the concept of a \"post-work\" society."
+    "title_zh": "粤港澳推出共享充电宝服务标准，5 个品牌试点跨境借还",
+    "content_zh": "广州市消费者委员会 12 月 5 日介绍，《共享充电宝服务规范》已纳入「湾区标准」清单，覆盖香港、澳门及广东省内 12 个城市。目前已有 5 个品牌试点三地通借通还，互通设备超过 1 万台。\n\n规范同时涉及收费封顶、跨境结算、多语种服务和跨区域维权。已有 10 家企业启动对标，超过 108 万台存量机柜正在升级。",
+    "image_url": "",
+    "date": "2026-12-07 08:00",
+    "title_en": "Greater Bay Area Unveils Shared Power Bank Standards with Cross-Border Rentals",
+    "content_en": "Authorities across Guangdong, Hong Kong, and Macao have integrated a new unified service standard for shared power banks into the \"Bay Area Standards\" framework, covering Hong Kong, Macao, and 12 cities in Guangdong Province.\n\nUnder a new pilot scheme, five major brands now allow users to rent and return power banks across borders, supported by over 10,000 cross-region compatible devices. The new guidelines establish standardized rules for price caps, cross-border payment settlements, multilingual support, and cross-border consumer dispute resolution. Ten companies have already begun compliance efforts, with over 1.08 million power bank cabinets currently being upgraded."
+  },
+  {
+    "title_zh": "红果短剧撤下「重生」「穿越」等分类标签",
+    "content_zh": "据《北京日报》报道，红果短剧 12 月 5 日的热播榜搜索导航已撤下「重生」「穿越」「现言甜宠」等题材标签。记者对比 12 月 2 日和 5 日的页面发现，「穿书」「悬疑推理」等筛选项仍在，手动搜索「重生」等关键词仍能找到部分剧集。\n\n国家广播电视总局 12 月 1 日召开微短剧专项治理推进会，要求降低同质化题材的内容占比，限制这类作品在榜单上的数量，并要求平台调整搜索、推荐和分类入口。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796601455380-28.jpg!360",
+    "date": "2026-12-07 08:00",
+    "title_en": "Short-Drama App Hongguo Removes Popular Genre Tags Amid Regulatory Push",
+    "content_en": "Popular Chinese micro-drama platform Hongguo Short Drama removed several major genre tags—including \"Rebirth,\" \"Time Travel,\" and \"Modern Sweet Romance\"—from its top-chart navigation on December 5. While these category filters have been stripped, manual searches for these keywords still return results, and certain secondary genres like \"Book Transmigration\" remain.\n\nThe removal comes after a December 1 meeting by the National Radio and Television Administration (NRTA) targeting micro-drama content. Regulators urged platforms to curb repetitive, homogenized themes, limit their presence on ranking lists, and restructure search, recommendation, and categorization portals to foster a more diverse content ecosystem."
   }
 ]
