@@ -1,354 +1,98 @@
 [
   {
-    "title_zh": "Google 发布 Nano Banana 3，可局部改图、拆图层",
-    "content_zh": "Google 发布图像模型 Nano Banana 3。用户可以圈选画面中的单个物体或区域，再用文字、草图或标注修改它。通过 API 指定遮罩，可以把改动限制在遮罩内。\n\n新模型可以把已有图片拆成背景、物体和文字等独立图层，并补全原本被遮住的背景。它也能生成带透明背景的图片，或从现有图片中抠出主体。通过 API 输出分层 SVG 时，文件中的文字可直接编辑。\n\n同日，Gemini 应用开始推出新的图片编辑器和灵感图库。Google Flow 则新增图层分解等工具，新编辑器和这批工具先在网页版提供。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774788334-1.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Google Unveils Nano Banana 3 Featuring Localized Image Editing and Layer Decomposition",
-    "content_en": "Google has announced Nano Banana 3, its latest image generation and editing AI model. The new model allows users to select specific objects or areas within an image and modify them using text prompts, sketches, or annotations. Through API integration, developers can apply precise masks to strictly confine edits to designated zones.\n\nA key highlight of Nano Banana 3 is its ability to decompose existing flat images into separate layers—such as background, foreground objects, and text—while automatically inpainting hidden background elements. It also supports background removal, transparent image generation, and editable text outputs when exporting layered SVGs via API.\n\nAlongside the model rollout, Google is introducing a revamped image editor and inspiration gallery in the Gemini app, as well as layer decomposition tools in Google Flow, initially available on the web."
+    "title_zh": "惠州强流重离子加速器通过国家验收，将向全球开放机时",
+    "content_zh": "12 月 9 日，位于广东惠州的强流重离子加速器装置（HIAF）通过国家验收，正式投入运行。据央视新闻报道，这是目前世界上脉冲流强最高的大型全离子加速器。装置从 2018 年底开建，去年 10 月实现束流全线贯通，今年 7 月通过工艺验收并进入试运行。\n\n装置能够加速从氢到铀的所有种类离子，可用于探索原子核能够稳定存在的边界，以及宇宙中重元素的起源。中国科学院近代物理研究所表示，装置将向全球科研团队开放机时申请。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861181366-12.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "World's Most Powerful Pulsed Heavy Ion Accelerator Passes National Acceptance in China",
+    "content_en": "China's High Intensity Heavy Ion Accelerator Facility (HIAF), located in Huizhou, Guangdong Province, officially passed national acceptance on December 9 and is now fully operational. According to CCTV News, HIAF is currently the world’s most powerful pulsed all-ion accelerator. Construction of the facility began in late 2018, achieving full beam throughput in October 2023 before entering trial operation this July.\n\nThe state-of-the-art facility is capable of accelerating all types of ions, ranging from hydrogen to uranium. It will allow researchers to explore the stability boundaries of atomic nuclei and investigate the origins of heavy elements in the universe. The Institute of Modern Physics at the Chinese Academy of Sciences announced that HIAF will be open to beam time applications from research teams worldwide."
   },
   {
-    "title_zh": "曝苹果计划明年推出机械臂版 HomeView，最快 WWDC 亮相",
-    "content_zh": "据彭博社报道，苹果正计划在 2027 年底前推出一款搭载机械臂的 HomeView 智能家居设备，最早可能于明年 6 月的 WWDC 亮相。\n\n新设备内部代号为 J595，配备约 9 英寸屏幕，可通过机械臂上下、左右移动，底座支持 360 度旋转。苹果希望它成为 AI 家庭伴侣，能够主动提供信息、参与对话和播放媒体。\n\n目前，苹果已解决机械臂运行噪声问题，正在完善操作系统和 AI 功能，测试系统基于 iOS 28 的一个变体。\n\n价格方面，苹果考虑过数百美元至 1000 美元的定价区间，尚未确定最终售价。现款 HomeView 售价为 299 美元。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774794064-2.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Apple Reportedly Developing Robotic Arm HomeView Device for Potential WWDC Teaser",
-    "content_en": "Apple is planning to launch an upgraded HomeView smart home device featuring a robotic arm by late 2027, with an official preview potentially occurring as early as WWDC next June, according to Bloomberg.\n\nCodenamed J595, the device features an estimated 9-inch screen mounted on a motorized arm capable of moving up, down, side-to-side, and rotating 360 degrees. Envisioned as an interactive AI home companion, it is designed to proactively present information, conduct conversations, and manage media playback.\n\nEngineers have reportedly resolved mechanical noise issues and are currently refining the software, which runs on a specialized variant of iOS 28. While pricing has not been finalized, Apple has considered a broad range between several hundred dollars up to $1,000, compared to the current model's $299 price tag."
+    "title_zh": "💡 纳德拉谈团队的心理安全感：管理者可以先承认自己也会犯错",
+    "content_zh": "据《商业内幕》12 月 8 日刊发的文章，微软 CEO 萨蒂亚·纳德拉（Satya Nadella）曾在 2022 年沃顿商学院未来工作大会上谈到，管理者越资深，越需要营造心理安全感，让团队成员可以提出问题、表达顾虑和承认错误，无须担心因此受罚。\n\n纳德拉提出的一个做法，是领导者主动承认自己也可能犯错。他认为，管理者愿意说出自己的不足，团队成员也会更有信心开口。\n\n他在与沃顿商学院教授亚当·格兰特的对谈中举例，自己收到一封明显有错误的邮件时，也会有严厉回信的冲动。但那样只会让对方更紧张。他会提醒自己先找出导致出错的流程或制度问题，再协助对方纠正。他主张把这种处理方式变成团队的日常做法，让员工第一次承认失误时就能得到支持。\n\n《商业内幕》另外援引了一项 2024 年发表的医护人员研究。自评心理安全感较高的受访者报告的职业倦怠程度较低，在高压时期也更愿意留在原单位。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861183828-13.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Satya Nadella on Psychological Safety: Leaders Should Normalize Admitting Mistakes",
+    "content_en": "In a discussion featured in a recent Business Insider report, Microsoft CEO Satya Nadella emphasized that senior leaders play a critical role in fostering psychological safety. He urged managers to create an environment where team members feel comfortable raising questions, voicing concerns, and admitting mistakes without fear of retaliation.\n\nNadella suggested that leaders take the initiative by publicly acknowledging their own fallibility. By being open about their shortcomings, managers give employees the confidence to speak up. During a conversation with Wharton professor Adam Grant, Nadella shared that when he receives an email containing a clear error, his initial impulse might be to send a harsh reply. However, recognizing that such a reaction only increases stress, he focuses instead on identifying systemic process issues and helping the employee resolve them.\n\nResearch reinforces the impact of this approach. A 2024 study on healthcare professionals cited by Business Insider found that individuals reporting higher psychological safety experienced significantly lower burnout levels and showed greater workplace retention during high-stress periods."
   },
   {
-    "title_zh": "卢伟冰回应小米 18 定价：做不到 4999 元起",
-    "content_zh": "小米集团总裁卢伟冰 12 月 8 日发布视频，回应小米 18 标准版的定价问题。他表示，最终售价仍在讨论，网友猜测的 4999 元起「确实做不到」。\n\n卢伟冰把新机定位为「标准版 Pro」，确认它将搭载 2nm 旗舰芯片、两颗采用大底传感器的 2 亿像素摄像头，并配备超级像素屏和大容量电池。小米 18 标准版将于 12 月 10 日 19:00 发布。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774798476-3-scaled.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Xiaomi President Addresses Xiaomi 18 Pricing, Rules Out Rumored 4,999 Yuan Base Price",
-    "content_en": "Xiaomi Group President Lu Weibing addressed pricing rumors surrounding the standard Xiaomi 18 in a video response on December 8. While final pricing remains under discussion, Lu confirmed that the rumored starting price of 4,999 yuan is impossible to achieve given the upgraded hardware.\n\nDescribing the base model as a \"Standard Pro,\" Lu confirmed high-end specifications including a cutting-edge 2nm flagship chipset, dual 200MP main cameras with large sensors, a high-density screen, and a large-capacity battery.\n\nThe Xiaomi 18 series is set to officially debut on December 10 at 19:00 local time."
+    "title_zh": "大疆推出 Osmo Pocket 4P 增距镜，装上后可实现 5 倍光学变焦",
+    "content_zh": "大疆昨日发布 Osmo Pocket 4P 增距镜，售价 299 元，已在大疆官方商城、京东、天猫、抖音及线下授权体验店开售。\n\n增距镜重 11.75 克，以卡扣固定在远摄镜头前。它提供 1.7 倍光学增距，搭配 Osmo Pocket 4P 可实现 5 倍光学变焦和 10 倍无损变焦，叠加数字变焦最高可放大至 30 倍。增距镜装上后不会挡住广角镜头，拍摄时可以直接在广角和远摄之间切换。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861190232-14.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "DJI Launches 1.7x Teleconverter for Osmo Pocket 4P, Boosting Optical Zoom to 5x",
+    "content_en": "DJI has officially released a new teleconverter lens for the Osmo Pocket 4P, priced at 299 RMB. The accessory is now available across major retail platforms—including DJI's official store, JD.com, Tmall, and Douyin—as well as authorized offline stores.\n\nWeighing just 11.75 grams, the teleconverter clips directly onto the camera's telephoto module. It provides a 1.7x optical magnification, extending the Osmo Pocket 4P's reach to 5x optical zoom and 10x lossless zoom, with maximum digital zoom reaching up to 30x. Designed for seamless operation, the attachment leaves the wide-angle lens completely unobstructed, allowing creators to toggle effortlessly between wide and telephoto views while shooting."
   },
   {
-    "title_zh": "腾讯 WorkBuddy 接入苹果办公三件套，可直接编辑已打开的文稿",
-    "content_zh": "腾讯 WorkBuddy 宣布接入苹果的 Keynote 讲演、Pages 文稿和 Numbers 表格。Mac 用户授权后，可以在 WorkBuddy 对话中读取和编辑这些 App 里已经打开的文稿，改动会显示在原 App 窗口中。\n\n例如，用户可以让 WorkBuddy 从 Numbers 筛出进行中的事项和负责人，或修改 Keynote 里某张幻灯片的标题。功能入口可在 WorkBuddy 的「连接器」里搜索。新建、打开、保存和导出文件仍需在对应 App 中操作。\n\n据介绍，功能目前处于测试阶段。使用时需要搭载 Apple 芯片、运行 macOS 27 或更新版本的 Mac，相关 App 须更新至 16.0 或更高版本，用户还须订阅 Apple 创作坊。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774809085-4.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Tencent WorkBuddy Integrates Apple iWork Suite for Direct In-App Editing",
-    "content_en": "Tencent WorkBuddy has announced integration with Apple's iWork suite—Keynote, Pages, and Numbers. Mac users can authorize WorkBuddy to read and edit active documents directly within the chat interface, with real-time updates reflected in the original application windows.\n\nThrough this feature, users can ask WorkBuddy to perform tasks such as filtering active project items in Numbers or editing slide titles in Keynote. While WorkBuddy handles in-session edits via its 'Connectors' hub, file operations like creating, saving, and exporting remain in the native Apple apps.\n\nCurrently in beta, the integration requires an Apple Silicon Mac running macOS 27 or higher, iWork apps updated to version 16.0 or above, and an active Apple Creator Studio subscription."
-  },
-  {
-    "title_zh": "MiniMax 发布 Agent 效率技术报告，成本降低超一半",
-    "content_zh": "MiniMax 今日发布 MiniMax Code 技术报告，并宣布将核心代码以 MIT 协议开源。\n\n官方表示，在覆盖软件工程、终端、浏览器、桌面操作和深度检索的 230 个任务盲测中，MiniMax Code 得分为 57.59%，与 Claude Code 的 58.18% 没有显著差异，但单任务 Token 消耗降低了 57.1%，加权成本降低了 55.1%。\n\n为减少 Agent 多轮执行产生的「上下文税」，MiniMax Code 引入 Window Freeze、Compact History、Tool Search 和 Multi-step Programs 等机制，减少重复加载工具定义和历史记录。在 Browser 和 Computer Use 场景中，Token 消耗最高从 129.7M 降至 16.9M。\n\n此外，MiniMax 还采用 Coordinator + Worker 架构，让不同模型分别负责任务拆解与执行，并将成熟工作流沉淀为 Skill、Plugin 和 Mini App。目前，相关技术报告和核心代码已开放。\n\n📚 技术报告：https://github.com/MiniMax-AI/minimax-code/blob/main/docs/MiniMax_Code_Technical_Report.pdf\n\n💻 GitHub：https://github.com/MiniMax-AI/minimax-code",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774816093-5.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "MiniMax Open-Sources 'MiniMax Code,' Slashing AI Agent Costs by Over 50%",
-    "content_en": "MiniMax has released the technical report for MiniMax Code and open-sourced its core codebase under the MIT license. In blind benchmark testing across 230 tasks—spanning software engineering, terminal operations, web browsing, and deep retrieval—MiniMax Code achieved a 57.59% success rate, closely matching Claude Code's 58.18%.\n\nDespite the comparable performance, MiniMax Code reduced single-task token consumption by 57.1% and cut weighted operating costs by 55.1%. To minimize the context overhead in multi-turn execution, the framework incorporates mechanisms such as Window Freeze, Compact History, Tool Search, and Multi-step Programs. In web browser and desktop control scenarios, token usage dropped significantly from 129.7 million to 16.9 million.\n\nUnderneath, MiniMax Code employs a Coordinator-Worker architecture that separates task decomposition from execution while standardizing mature workflows into reusable Skills, Plugins, and Mini Apps."
-  },
-  {
-    "title_zh": "马斯克、赵长鹏声援遇难华人，家属募款已达 840 万美元",
-    "content_zh": "纽约布鲁克林地铁袭击案遇难者梁杰财的家属发起的 GoFundMe 募捐持续增加。\n\n截至发稿，募捐已筹得 841.2 万美元（约合人民币 5940 万元），累计收到约 11.59 万笔捐款，达到 950 万美元目标的 89%。其中，当天新增捐款超过 2.8 万笔，近期捐款数量达到 4.85 万笔。\n\n此前，币安创始人赵长鹏（CZ）在社交平台 X 发文表示，将以梁杰财的名义捐款，帮助他的妻子、11 岁的儿子和 75 岁的母亲。\n\n随后，特斯拉 CEO 埃隆·马斯克回复「我也会捐款的」。据币安官方账号披露，CZ 已通过律师完成 2 万美元捐款，马斯克尚未公布具体金额。\n\n案件本身也迎来新的司法进展。据美联社报道，一名 17 岁男性嫌疑人已被大陪审团以谋杀罪名起诉，将作为成年人接受审判。\n\n另一名案发时 12 岁、现已 13 岁的男性嫌疑人也面临谋杀等指控，但案件由家庭法院处理，最高可能面临 18 个月的安置期限。第三名 15 岁女性嫌疑人则面临袭击和威胁相关指控。\n\n梁杰财今年 42 岁，来自中国广东江门恩平，生前是一名在纽约布鲁克林工作的中餐厨师。他于 11 月 25 日在地铁遭袭，12 月 4 日因伤势过重去世。\n\n其妻子、11 岁儿子和 75 岁母亲均受到这场悲剧影响。家属表示，募捐资金将用于家庭日常开支、亲属赴美行程、医疗费用及后续照护。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774824384-6.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Fundraiser for Slain NYC Subway Victim Tops $8.4M as Elon Musk and CZ Pledge Support",
-    "content_en": "A GoFundMe campaign for the family of Jiecai Liang, a Chinese chef who succumbed to injuries following a brutal attack in the New York City subway, has raised over $8.41 million from more than 115,000 donors. The funds will help cover living expenses, medical bills, and care for Liang’s wife, 11-year-old son, and 75-year-old mother.\n\nHigh-profile figures have rallied behind the cause: Binance founder Changpeng Zhao (CZ) completed a $20,000 donation through his legal team, while Tesla CEO Elon Musk also publicly announced his intent to contribute. Liang, a 42-year-old native of Guangdong, China, was attacked on November 25 and passed away on December 4.\n\nLegal proceedings against the suspects are advancing. A 17-year-old male suspect has been indicted by a grand jury for murder and will be tried as an adult. A 13-year-old male suspect faces murder charges in family court, while a 15-year-old female suspect faces assault and menacing charges."
-  },
-  {
-    "title_zh": "多家车企回应智驾收费",
-    "content_zh": "第一财经报道，在多家车企讨论如何为辅助驾驶定价之际，理想汽车昨日回应称，L2 阶段的高阶辅助驾驶软件不会额外收费。用户购车后，车辆已经配备的高阶辅助驾驶功能无需再开通订阅。上汽大众也表示，目前提供的辅助驾驶服务随整车交付，并将继续提供 OTA 升级。\n\n小鹏走的是订阅路线。公司计划明年第二季度向新购车用户推出图灵 AI 智驾付费订阅，服务上线前已购车或下订的用户保留原有权益。何小鹏在科技日谈到，高阶功能需要在用车周期内持续投入研发、数据和算力。\n\n蔚来已有按月收费的方案。中新经纬向蔚来客服核实，ES6 的 NOP+ 全域领航辅助目前按月订阅，收费 380 元，基础辅助驾驶功能继续免费。",
+    "title_zh": "微信详解统一训练框架 GCore，已用于搜一搜、小微和小程序",
+    "content_zh": "微信 AI 发文介绍其内部统一大模型训练框架 GCore。搜一搜 AI 问答的混排主模型通过这套框架完成后训练，小微用它训练语音识别等能力，小程序小工具也用它迭代强化学习算法。\n\nGCore 把算法编排、模型计算和硬件适配拆成独立层。业务团队接入新模型时可以保留原有训练循环，图像生成业务也已用同一套训练脚本支持不同设备。发生机器故障时，框架会与微信算力平台联动诊断和换机，再从最近保存的训练状态继续运行。\n\n这套框架还用于协调训练和在线服务的资源。在线推理需求上升时，训练作业先保存状态，让出部分算力，需求回落后再扩容续训。微信此前已将其中支持强化学习和多模态训练的项目以 WeChat-YATT 名义开源。",
     "image_url": "",
-    "date": "2026-12-09 08:13",
-    "title_en": "Chinese Automakers Split on Subscription Pricing for Smart Driving Features",
-    "content_en": "As Chinese automakers weigh monetization strategies for advanced driver assistance systems (ADAS), major players are taking distinctly different approaches to software pricing.\n\nLi Auto confirmed that its advanced L2 driver-assistance features will remain free of extra charges, with no subscription required after vehicle purchase. SAIC Volkswagen similarly noted that its assistance features come bundled with the vehicle alongside ongoing OTA updates.\n\nIn contrast, XPeng and Nio are pursuing subscription models. XPeng plans to introduce a paid subscription for its Turing AI smart driving system for new buyers in Q2 next year, while existing owners will retain free access. Meanwhile, Nio currently charges a monthly fee of 380 yuan ($52) for its NOP+ advanced navigation system on models like the ES6, though basic assistance features remain free."
+    "date": "2026-12-10 08:09",
+    "title_en": "Tencent Details GCore: WeChat's Unified AI Training Framework",
+    "content_en": "WeChat AI has unveiled details about GCore, its internal unified training framework designed for large language models. The platform is already powering several key services, including post-training for WeChat Search’s AI Q&A model, speech recognition capabilities for Xiaowei, and reinforcement learning algorithms for Mini Program tools.\n\nGCore adopts a modular architecture that decouples algorithm orchestration, model computation, and hardware adaptation into independent layers. This setup enables business teams to integrate new models without altering existing training loops. For high availability, GCore works closely with WeChat's infrastructure to automatically diagnose hardware failures, reallocate nodes, and resume execution from the most recent checkpoint.\n\nFurthermore, the framework dynamically coordinates resources between offline training and live online services. When online inference traffic surges, GCore temporarily pauses training jobs to yield computing capacity, expanding and resuming once traffic normalizes. A portion of this framework supporting reinforcement learning and multimodal training has been open-sourced under the project WeChat-YATT."
   },
   {
-    "title_zh": "消息称英伟达部分董事希望再次推迟提交季报",
-    "content_zh": "据 Semafor 报道，英伟达部分董事担心为赶上 12 月 9 日的期限仓促提交季报，希望留出更多时间厘清财务报告和内控问题。知情人士称，公司财务团队仍预计在当天完成文件。\n\n英伟达上周五向美国证券交易委员会提交延期通知，涉及截至 10 月 25 日的季度报告。公司在监管文件中披露，已发现财务报告内部控制存在重大缺陷。\n\n按现行规则，公司可就季度报告使用一次为期五天的延期，逾期仍未提交将不符合申报要求。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774827549-7.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Nvidia Board Members Seek Further Delay for Quarterly SEC Filing Over Internal Control Issues",
-    "content_en": "Some members of Nvidia's board of directors are seeking additional time to resolve financial reporting and internal control issues, raising concerns about rushing to meet the December 9 filing deadline, according to a report by Semafor. However, sources familiar with the matter indicated that the company's finance team still expects to complete the paperwork on time.\n\nThe chipmaker filed a formal extension notice with the U.S. Securities and Exchange Commission (SEC) last Friday regarding its quarterly report for the period ending October 25. In the regulatory filing, Nvidia disclosed that it had identified a material weakness in its internal control over financial reporting.\n\nUnder SEC rules, companies are allowed a single five-day extension for quarterly filings. Missing the revised deadline would result in non-compliance with regulatory reporting requirements."
+    "title_zh": "银河通用揭晓新一代全尺寸人形机器人",
+    "content_zh": "银河通用在 12 月 9 日的全球生态大会上首次展示新一代全尺寸人形机器人，并公开银河星仔 Galbot ET1 的技术进展。公司同场推出新一代银河太空舱，发布面向智慧零售、具身医疗、安防巡检和教育科研的解决方案。\n\n银河通用在会上披露，其工业机器人已落地 500 个工业场景，累计全自主作业时长达 100 万小时。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861198082-17.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Galbot Unveils Next-Generation Full-Size Humanoid Robot",
+    "content_en": "At its Global Ecosystem Conference on December 9, Galbot showcased its next-generation full-size humanoid robot for the first time while sharing technical milestones for the Galbot ET1. The company also debuted its next-generation Galaxy Capsule alongside tailored solutions spanning smart retail, embodied healthcare, security patrol, and academic research.\n\nGalbot revealed significant operational progress during the event, disclosing that its industrial robots have been deployed across 500 industrial scenarios, accumulating over 1 million hours of fully autonomous operation."
   },
   {
-    "title_zh": "比特币开发者提出抗量子签名方案，贝莱德等机构承诺支持测试",
-    "content_zh": "北京时间 12 月 8 日，一组比特币开发者在 Delving Bitcoin 公开签名升级设计，拟为网络增加一种交易输出类型，把基于哈希的 SHRINCS 签名作为长期方案，同时保留基于椭圆曲线的 P-521 签名选项，让钱包和托管机构更容易迁移。团队正准备撰写比特币改进提案草案和相关代码。\n\n据 The Block 报道，由贝莱德、富达数字资产、Coinbase 和 Strategy 等组成的比特币安全联盟已承诺支持抗量子签名的研究。联盟将资助、审阅和测试相关提案，提前让成员机构的系统做好兼容准备，并为获得社区共识的改动提供工程支持。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774832481-8.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Bitcoin Developers Unveil Quantum-Resistant Upgrade Proposal with Backing from BlackRock and Fidelity",
-    "content_en": "Bitcoin developers have proposed a new signature upgrade designed to shield the network against potential quantum computing threats. Published on Delving Bitcoin on December 8, the proposal introduces a new transaction output type that incorporates hash-based SHRINCS signatures as a long-term defense, alongside an elliptic-curve P-521 option to simplify migration for wallet providers and custodians. The development team is currently drafting a formal Bitcoin Improvement Proposal (BIP) and accompanying code.\n\nThe initiative has gained backing from the Bitcoin Security Alliance, a coalition that includes industry giants such as BlackRock, Fidelity Digital Assets, Coinbase, and Strategy, according to The Block.\n\nThe alliance has committed to funding, reviewing, and testing quantum-resistant proposals to ensure system compatibility across institutional infrastructures and provide engineering support once community consensus is reached."
+    "title_zh": "柯达恢复生产缩微胶片，称按档案标准保存可达 500 年",
+    "content_zh": "柯达于当地时间 12 月 8 日宣布恢复生产缩微胶片，主要面向图书馆、大学和政府机构。首批 8 款产品涵盖拍摄底片、复制胶片和文档归档胶片，提供 16mm 和 35mm 规格，明年起由英国档案设备商 Genus 在全球独家经销。\n\n新胶片采用明胶银乳剂和聚酯片基。柯达称，按档案标准冲洗和储存，胶片可保存 500 年。机构可用数字副本做日常检索，把重要文档另存一份离线胶片。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861200932-18.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Kodak Resumes Microfilm Production with 500-Year Archival Lifespan",
+    "content_en": "Kodak announced on December 8 that it is resuming the production of microfilm, targeting libraries, universities, and government agencies. The initial lineup comprises eight products in 16mm and 35mm formats, covering camera originals, duplicating films, and document archiving films. UK-based equipment provider Genus will serve as the exclusive global distributor starting next year.\n\nFeaturing a gelatin silver emulsion on a polyester base, the new media offers long-term durability. Kodak states that when processed and stored according to archival standards, the film can preserve data for up to 500 years—allowing institutions to maintain secure offline backups while utilizing digital copies for everyday access."
   },
   {
-    "title_zh": "Suno 拟给有人类创作贡献的 AI 音乐加标",
-    "content_zh": "如果一首歌由创作者作曲、编曲并录制，只在最后用 AI 做母带，创作者该如何说明自己做了哪些工作？AI 音乐平台 Suno 宣布，未来几周将推出一项可选标签。创作过程达到最低可核验人类创作门槛的歌曲，可由创作者自行标记为「人类创作」。\n\nSuno 同期还将推出 Liner Notes。创作者可生成私密的只读链接，向发行商、平台或合作者说明自己在歌曲里做了哪些工作，并自行决定是否分享。\n\n这项计划紧随 YouTube 等平台限制全 AI 生成音乐变现的动作。Suno 联合创始人兼 CEO 米基·舒尔曼在公告里举了两个例子。一端是用一条简单提示词生成整首歌，他主张这类作品应披露 AI 的参与。另一端是先在其他软件里作曲、编曲和录音，最后才用 Suno 处理母带，他希望平台评估整条创作流程里的人类投入。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774837901-9.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Suno to Introduce 'Human-Made' Labels and Credit Breakdown for AI-Assisted Music",
-    "content_en": "AI music platform Suno is set to launch an optional tagging system in the coming weeks, allowing creators to label songs that meet a minimum threshold of verifiable human involvement as \"Human-Made.\"\n\nAlongside the labeling feature, Suno will introduce \"Liner Notes,\" enabling creators to generate private, read-only links detailing their exact creative contributions for publishers, platforms, or collaborators.\n\nThe initiative follows recent actions by platforms like YouTube to restrict the monetization of fully AI-generated content. Suno CEO Mikey Shulman highlighted the distinction between prompt-only track generation and workflows where human artistry leads and AI is merely used for finishing tasks like mastering."
+    "title_zh": "《Pokémon Pokopia》第二弹扩展内容上线，可给宝可梦搭配饰品",
+    "content_zh": "《Pokémon Pokopia》扩展票的第二弹内容于 12 月 9 日登陆 Switch 2。这次更新加入墨镜、领结和仙子伊布风格的缎带等饰品，玩家可以给百变怪和其他宝可梦搭配造型，再布置房间、拍照给爱好时尚的霜奶仙看。\n\n新内容还加入了家具和可结识的宝可梦，沿用本篇游戏的存档。玩家要先完成枯萎荒地的环境升级、宝可梦中心重建，以及飘飘球的找玩偶任务，才能开始玩第二弹扩展内容。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861211448-19.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Pokémon Pokopia Launches Wave 2 DLC Featuring Accessories and New Content",
+    "content_en": "The second wave of the expansion pass for *Pokémon Pokopia* officially launched on Nintendo Switch 2 on December 9. This latest update introduces a variety of new accessories—including sunglasses, bowties, and Sylveon-inspired ribbons—allowing players to style Ditto and other Pokémon, decorate rooms, and snap photos for fashion-loving Alcremie.\n\nIn addition to new furniture and collectible Pokémon, the expansion seamlessly integrates with main game save data. To access the new Wave 2 content, players must first complete prerequisite tasks from the main story, including the Withered Wasteland environmental upgrade, the Pokémon Center restoration, and Drifloon's doll-hunting quest."
   },
   {
-    "title_zh": "曝原淘宝公关总监曹筠武加盟字节跳动",
-    "content_zh": "据鞭牛士 12 月 8 日报道，原淘宝公关总监曹筠武近日加入字节跳动公关部，向抖音集团公关副总裁李亮汇报。鞭牛士称，加盟消息已获内部系统确认。\n\n曹筠武转入互联网公关前曾任《南方周末》记者和头版编辑，报道过网游《征途》的付费机制。国际记者中心的历届获奖名单显示，他于 2009 年获骑士国际新闻奖。此后他先后担任聚美优品和淘宝的公关总监。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774842965-10.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Former Taobao PR Director Cao Yunwu Joins ByteDance",
-    "content_en": "Former Taobao Public Relations Director Cao Yunwu has joined ByteDance's PR team, reporting to Li Liang, Vice President of PR at Douyin Group, according to media outlet Bianniushi.\n\nBefore entering corporate PR, Cao was an award-winning investigative journalist and front-page editor at *Southern Weekly*, receiving the Knight International Journalism Award in 2009. He later served as PR Director for cosmetics e-commerce platform Jumei before taking on his role at Alibaba's Taobao."
+    "title_zh": "Rivian 公布无人出租车 D2，计划 2028 年接入 Uber",
+    "content_zh": "据 TechCrunch 报道，Rivian 昨日公布了基于 R2 SUV 开发的无人出租车 D2，计划在 2028 年通过 Uber 提供服务。旧金山和迈阿密是首批目标城市。\n\nRivian 还计划从下周开始，向部分受邀用户开放点到点辅助驾驶。驾驶员输入目的地后，车辆可在导航途中处理转弯、红绿灯和路口，驾驶员仍需全程留意路况并随时接管。Rivian 称，这套功能在美国多个城市完成测试，公司由此达成与 Uber 合作的第二个里程碑。按此前披露的安排，这对应 Uber 的下一笔 2.5 亿美元投资。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861216522-20.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Rivian Unveils 'D2' Robotaxi Concept, Targeting 2028 Uber Launch",
+    "content_en": "Rivian has officially revealed the D2, a robotaxi based on its upcoming R2 SUV platform, with plans to launch on the Uber network by 2028. According to TechCrunch, San Francisco and Miami have been selected as the first target cities for the autonomous ride-hailing service.\n\nAhead of full autonomy, Rivian will begin rolling out point-to-point assisted driving to select invited users starting next week. The feature navigates turns, traffic lights, and intersections while still requiring driver supervision. This deployment marks Rivian's second major milestone under its partnership with Uber, unlocking a previously announced $250 million investment from the ride-hailing giant."
   },
   {
-    "title_zh": "鸿蒙智行公布 11 月用车报告，辅助驾驶里程达 9.32 亿公里",
-    "content_zh": "鸿蒙智行 12 月 8 日公开 11 月用车报告，公布当月辅助驾驶里程为 9.32 亿公里，其中高速领航辅助里程为 5.26 亿公里。\n\n品牌公布的辅助驾驶活跃用户占比为 95.13%。报告将当月用过华为乾崑智驾 ADS 的用户计为活跃用户，分母是当月车辆行驶里程大于零的用户。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774845094-11.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "HIMA Logs 932 Million Kilometers of Assisted Driving in November",
-    "content_en": "Harmony Intelligent Mobility Alliance (HIMA) released its November vehicle usage report on December 8, revealing that its smart driving systems logged 932 million kilometers during the month. Highway navigation assist accounted for 526 million kilometers of the total.\n\nAccording to the report, 95.13% of active drivers utilized Huawei's Qiankun ADS smart driving features during November, demonstrating high user adoption across HIMA-partnered vehicles."
+    "title_zh": "Claude 上线 Explore，可直接复用同事制作的小工具",
+    "content_zh": "Anthropic 12 月 9 日为 Claude 推出 Explore。Team 和 Enterprise 用户可从侧栏找到同事向组织分享的 Artifacts，例如排班表和任务追踪器，直接使用，或复制一份再交给 Claude 修改。\n\nAnthropic 还开设了独立的公开页面，首批展示员工及受邀创作者的作品，包括团队联署卡片和把 Slack 表扬变成花园的小工具。访客无需登录即可浏览，制作自己的版本需要 Claude 账号。\n\n组织内的 Explore 对 Team 默认开启，Enterprise 须由所有者启用。工具的作者可以将作品移出 Explore，管理员也可以下架不适合在组织内展示的工具。公开页面和公开个人主页暂未在欧盟及英国开放。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861220720-21.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Anthropic Launches 'Explore' Feature in Claude for Sharing and Remixing Tools",
+    "content_en": "Anthropic introduced a new feature called Explore for Claude on December 9. Designed for Team and Enterprise users, Explore allows team members to discover, use, and remix custom Artifacts shared by colleagues—such as work schedules and project trackers—directly from the sidebar.\n\nAlongside workplace sharing, Anthropic launched a dedicated public gallery highlighting interactive tools created by employees and featured creators. Anyone can browse the public gallery without logging in, though a Claude account is required to build or remix tools. The public gallery and public profiles are currently unavailable in the European Union and the United Kingdom.\n\nWithin organizations, Explore is enabled by default for Team plans, whereas Enterprise owners must activate it manually. Authors and administrators retain full control to manage or remove shared tools from their organization's feed."
   },
   {
-    "title_zh": "《CLANNAD》编剧、作曲家麻枝准逝世",
-    "content_zh": "日本游戏公司 Visual Arts 昨天发布公告，旗下 Key 创作者麻枝准已于 11 月 28 日去世，终年 51 岁。家属已举行私人葬礼，公司将另行公布告别会安排。\n\n麻枝准曾参与《AIR》《CLANNAD》《Little Busters!》的剧本及音乐创作，并为动画《Angel Beats!》创作原案和剧本。他确诊前参与的新项目仍有未公开的乐曲，Visual Arts 此前表示将陆续在 YouTube 发布。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774856245-12.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Jun Maeda, Legendary Creator of 'CLANNAD' and 'Angel Beats!', Dies at 51",
-    "content_en": "Japanese game studio Visual Arts has announced that Jun Maeda, the celebrated writer and composer behind studio Key, passed away on November 28 at the age of 51. His family has held a private funeral, and details regarding a public memorial service will be disclosed at a later date.\n\nMaeda was renowned for his profound contributions to iconic visual novels and anime series, including *AIR*, *CLANNAD*, *Little Busters!*, and *Angel Beats!*. Visual Arts confirmed that unreleased music composed by Maeda for recent projects prior to his diagnosis will be gradually published on YouTube."
+    "title_zh": "《雷顿教授与蒸汽新世界》发售，雷顿和卢克重聚破解蒸汽小镇谜题",
+    "content_zh": "LEVEL5 的解谜冒险游戏《雷顿教授与蒸汽新世界》于 12 月 10 日发售，发行平台包括 Switch、Switch 2、PS5 和 Steam。故事发生在《雷顿教授与最后的时间旅行》一年后。卢克搬到美国的蒸汽小镇，当地因蒸汽技术兴盛，他也成了小有名气的侦探。雷顿收到卢克的信后前往小镇，两人一起调查当地的怪事。\n\n新作的谜题由日本益智内容团队 QuizKnock 参与制作，主题曲由久石让作曲、幾田莉拉演唱。游戏支持简体中文配音。开发商计划在发售后每天追加谜题，持续一年以上。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861225543-22.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Professor Layton Returns: 'The New World of Steam' Reunites Iconic Duo",
+    "content_en": "LEVEL-5 has officially launched its latest puzzle-adventure game, *Professor Layton and the New World of Steam*, available across Nintendo Switch, Switch 2, PlayStation 5, and PC via Steam. Set one year after the events of *Professor Layton and the Unwound Future*, the story follows Luke, who has moved to a thriving American steam town and established himself as a local detective. After receiving a letter from Luke, Professor Layton travels to America to help his former apprentice solve a series of mysterious events.\n\nThe game's puzzles were developed in collaboration with the renowned Japanese quiz group QuizKnock. The title also features a theme song composed by legendary maestro Joe Hisaishi and performed by Lilas Ikuta (ikura). To keep players engaged, LEVEL-5 plans to release daily post-launch puzzles for over a year."
   },
   {
-    "title_zh": "OpenRouter 年度报告：11 月智能体用量约占平台 Token 的八成",
-    "content_zh": "OpenRouter 公布年度用量报告，统计了 2025 年 12 月至 2026 年 11 月经该平台处理的约 3130 万亿个 Token 与 2090 亿次请求。\n\n按报告对 API 密钥使用行为的分类，智能体相关用量占平台 Token 的比例，从去年 12 月的 19% 升至今年 11 月的 79%。\n\n智能体多次调用模型处理同一个任务，也会反复读取已有上下文。10 月，平台归为智能体的一类请求，单次平均消耗 8.62 万个 Token，约是另一类请求的 24 倍。\n\n用量还在向新模型集中。10 月，平台 82% 的 Token 用在上线不足三个月的模型上，高于一年前的 52%。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774859024-13.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "AI Agents Drive Nearly 80% of OpenRouter's Token Volume in Annual Report",
-    "content_en": "OpenRouter has released its annual usage report covering December 2025 through November 2026, during which the platform processed approximately 3.13 quadrillion tokens across 209 billion requests. The data highlights a dramatic shift toward AI agents, which accounted for 79% of total token usage in November, up from just 19% a year prior.\n\nThe surge is driven by the token-intensive nature of AI agents, which frequently execute multi-step calls and re-read context for complex workflows. In October, agent-classified requests averaged 86,200 tokens each—roughly 24 times the consumption of standard API requests.\n\nAdditionally, demand is rapidly shifting toward newer models. By October, models released within the preceding three months accounted for 82% of total platform token consumption, up significantly from 52% recorded the previous year."
+    "title_zh": "Google 向全球企业分批开放 Gemini 智能体，可把重复工作交给「数字同事」",
+    "content_zh": "Google 昨日开始在全球分批推出企业版 Gemini 智能体，先覆盖网页端和移动端，原生桌面应用也在计划中。新自助注册的 Google Workspace 客户将逐步获得访问权限，现有客户会在未来数周陆续收到更新。\n\n在 Gmail 的 AI Inbox 中，员工可以让 Gemini 草拟回复、汇总数据到 Sheets，或在授权后协调日程。智能体还可连接 Jira、Microsoft 365、Salesforce 和 Slack 等外部工具。在可用模型上，管理员可选用 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型计划下周以预览形式接入。\n\nGoogle 也开始预览名为「minis」的专用智能体，可设定它定期整理销售报告或跟进新员工入职。团队版率先开放预览，拥有独立的 Workspace 账号，可沿用企业配置的权限。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861236948-23.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "Google Rolls Out Enterprise Gemini Agents to Automate Repetitive Workplace Tasks",
+    "content_en": "Google has begun rolling out enterprise Gemini AI agents globally across web and mobile platforms, with a native desktop application planned for a future release. Access is being granted in phases to new self-serve Google Workspace subscribers, while existing corporate clients will receive updates in the coming weeks.\n\nDesigned to act as autonomous digital coworkers, these AI agents integrate directly into Gmail's AI Inbox to draft replies, summarize data into Google Sheets, and coordinate schedules. They also feature cross-platform connectivity with enterprise tools such as Salesforce, Slack, Jira, and Microsoft 365. Furthermore, Google is giving administrators model flexibility by integrating Anthropic's Claude 3.5 models, with OpenAI models scheduled to enter preview next week.\n\nGoogle also showcased a preview of \"minis\"—specialized AI agents designed to automate recurring operational tasks, such as compiling regular sales reports or managing employee onboarding. Available first in a team preview, these mini-agents operate under dedicated Workspace accounts while complying with established organizational permissions."
   },
   {
-    "title_zh": "曝蚂蚁合并灵光与阿宝团队，加码个人智能体",
-    "content_zh": "据《科创板日报》报道，蚂蚁集团近日整合了灵光与阿宝的产品和研发团队，成立新的灵光团队，由原灵光负责人蔡伟带队。报道指，新团队将集中投入个人智能体产品。\n\n灵光 2.0 主打事务托管，可接手需要持续跟进的任务。阿宝则是支付宝内的 AI 助手，直接接入支付宝生态。",
-    "image_url": "",
-    "date": "2026-12-09 08:13",
-    "title_en": "Ant Group Consolidates AI Teams to Accelerate Personal Agent Strategy",
-    "content_en": "Ant Group has merged the product and R&D teams behind its AI initiatives Lingguang and Abao into a unified unit, according to *Kechuangban Daily*. Led by former Lingguang head Cai Wei, the newly consolidated team will focus on developing consumer-facing personal AI agents.\n\nLingguang 2.0 centers on task delegation and managing ongoing multi-step processes, while Abao operates as the AI assistant embedded within the Alipay ecosystem. The strategic reorganization reflects Ant Group’s commitment to expanding its AI agent presence across its core services."
-  },
-  {
-    "title_zh": "字节跳动调整组织架构，梁汝波兼任大模型部门负责人",
-    "content_zh": "据凤凰网科技报道，字节跳动 CEO 梁汝波在全员信中宣布兼任大模型部门 Seed Model 负责人。负责企业侧 AI 服务的「创造力服务平台」由谭待继续带队，改向梁汝波汇报。\n\n抖音、TikTok、今日头条、番茄小说和红果短剧等信息平台业务的共用能力也将重新整合。支颖统筹产品战略，梁宇明负责工程研发，刘作涛牵头算法。抖音与 TikTok 产品团队保留原有直接汇报关系，同时向支颖虚线汇报。\n\n梁汝波在邮件中说，推荐、对话、编程和办公等业务可以共用算力调度、模型训练与推理等基础能力。集中建设这些能力，可以减少多条业务线各自重复投入。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774861306-14.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "ByteDance Restructures AI and Content Teams as CEO Takes Helm of Seed Model Division",
-    "content_en": "ByteDance CEO Liang Rubo has announced a major organizational restructuring in an all-hands email, taking direct leadership of Seed Model, the company's large model team. Additionally, the Creativity Service Platform—which manages enterprise-facing AI services under Tan Dai—will now report directly to Liang.\n\nThe restructuring also consolidates technical and product capabilities across ByteDance's core content applications, including Douyin, TikTok, Toutiao, Fanqie Novel, and Hongguo Short Drama. Under the new lineup, Zhi Ying will oversee product strategy, Liang Yuming will lead engineering R&D, and Liu Zuotao will head algorithm development. While product teams at Douyin and TikTok maintain their current direct reporting structures, they will also have a dotted-line reporting relationship to Zhi Ying.\n\nIn his email, Liang emphasized that centralizing foundational capabilities—such as compute scheduling, model training, and inference—will allow business lines across recommendation, chat, coding, and office productivity to share resources efficiently and eliminate duplicate investments across teams."
-  },
-  {
-    "title_zh": "苹果在柏林开设欧洲首家开发者中心",
-    "content_zh": "苹果昨天在柏林启用欧洲首家 Apple Developer Center。开发团队可在这里参加工作坊、实验室活动和 App 审核咨询，与苹果工程师交流应用设计和性能优化。首轮活动设有创新日和社区庆祝日，面向欧洲各地开发者。\n\n苹果同时宣布，位于慕尼黑塞德尔街的新研发设施已动工，规划超过 4.2 万平方米的实验室和办公空间。另一个慕尼黑办公点将于明年 1 月迎来逾 250 名员工，并设有专门研发和验证无线技术的实验室。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774863802-15.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Apple Opens First European Developer Center in Berlin, Expands Munich R&D Hub",
-    "content_en": "Apple has officially launched its first European Developer Center in Berlin, giving developers across the region access to workshops, lab sessions, and app review consultations. The facility enables engineering teams to collaborate directly with Apple experts to optimize app design and performance, launching with a series of Innovation Day and community events.\n\nAlongside the Berlin opening, Apple announced an expansion of its R&D footprint in Munich. Construction is underway on a new 42,000-square-meter facility on Seidlstraße, designed to house state-of-the-art laboratory and office spaces.\n\nAdditionally, another Munich location will welcome more than 250 employees next January, featuring dedicated labs for developing and validating wireless technologies."
-  },
-  {
-    "title_zh": "马斯克称星舰拟于 1 月首次从佛罗里达州发射",
-    "content_zh": "12 月 8 日，马斯克表示，SpaceX 的星舰计划于 2027 年 1 月首次从佛罗里达州卡纳维拉尔角发射。此前星舰的历次飞行都从得克萨斯州的星舰基地起飞。\n\nSpaceX 此前确认，用于这次任务的「超重型」助推器正在准备从得州布朗斯维尔港出发，搭船运往肯尼迪航天中心。据 Tesla North 援引 SpaceX 的任务更新，星舰上面级将在得州完成飞行前测试，再单独运往佛州。此次任务计划搭载第三代星链卫星，从肯尼迪航天中心 39A 发射台升空。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774868832-16.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "SpaceX Targets January 2027 for First Starship Launch from Florida, Musk Says",
-    "content_en": "Elon Musk has announced that SpaceX is targeting January 2027 for the first Starship launch from Cape Canaveral, Florida. All previous Starship orbital test flights have departed from the company's Starbase facility in Boca Chica, Texas.\n\nSpaceX confirmed that the Super Heavy booster designated for the mission is currently being prepared at Port Brownsville, Texas, for transport by ship to NASA's Kennedy Space Center. \n\nMeanwhile, the Starship upper stage will undergo pre-flight testing in Texas before being shipped separately to Florida. The upcoming mission is planned to lift off from Launch Complex 39A, carrying next-generation Starlink V3 satellites into orbit."
-  },
-  {
-    "title_zh": "雷鸟创新完成 C 轮融资，眼镜集团德礼高入股",
-    "content_zh": "12 月 8 日，AR 眼镜厂商雷鸟创新宣布完成数亿元 C 轮融资。意大利眼镜集团德礼高、广发信德、香江智景等参与投资，长飞基金、联通创新、TCL 等既有股东追加投资。德礼高旗下拥有 Police 等眼镜品牌，并在欧洲多国经营眼镜零售业务。\n\n德礼高执行副董事长表示，集团希望将眼镜设计、全球分销能力与雷鸟创新的技术结合。雷鸟创新同日预告，将于 12 月 11 日发布第四代全彩 AR 显示技术，并介绍搭载新一代光引擎的雷鸟 iO+。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774873191-17.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "AR Eyewear Maker Rayneo Secures Series C Funding with Investment from De Rigo",
-    "content_en": "Chinese AR eyewear manufacturer Rayneo announced on December 8 that it has completed a Series C funding round worth hundreds of millions of yuan.\n\nThe round attracted strategic investment from new backers, including Italian eyewear conglomerate De Rigo, GF Xinde Investment, and Xiangjiang Zhijing. Existing shareholders, such as YOFC Fund, China Unicom Innovation Fund, and TCL, also increased their stakes. De Rigo, which owns prominent brands like Police and operates retail networks across Europe, aims to combine its global distribution and eyewear design expertise with Rayneo's advanced display technology.\n\nCoinciding with the funding announcement, Rayneo teased that it will officially unveil its fourth-generation full-color AR display technology on December 11, alongside the debut of the Rayneo iO+ featuring a next-generation optical engine."
-  },
-  {
-    "title_zh": "AI 办公助手 Viktor 融资 1 亿美元，估值达 20 亿美元",
-    "content_zh": "AI 办公助手公司 Viktor 宣布完成 1 亿美元 B 轮融资，估值为 20 亿美元。DST Global 领投，Accel、Balderton 和 Miro 联合创始人 Andrey Khusid 等参投。联合创始人 Fryd Wiatrowski 称，产品上线十个月，已有超过 8 万支团队注册。\n\nViktor 可在 Slack 或 Microsoft Teams 里接收任务，也能连接团队正在使用的软件。公司随融资消息推出 Viktor Jobs，希望让团队交给助手一项持续性的工作，例如定期监测广告数据和整理报告。按公司介绍，对外发消息和花钱等操作会先请求确认。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774879840-18.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "AI Workplace Assistant Viktor Hits $2B Valuation Following $100M Series B",
-    "content_en": "AI workplace assistant developer Viktor has raised $100 million in a Series B funding round, bringing its valuation to $2 billion. The round was led by DST Global, with participation from Accel, Balderton, and Miro co-founder Andrey Khusid.\n\nSince launching ten months ago, the platform has registered more than 80,000 teams, according to co-founder Fryd Wiatrowski. Viktor integrates directly into team communication platforms like Slack and Microsoft Teams, connecting with existing workplace software to handle tasks seamlessly.\n\nAlongside the funding, the company launched \"Viktor Jobs,\" a feature designed to delegate continuous, recurring workflows to the AI assistant—such as monitoring advertising metrics and compiling routine reports. To ensure security, operations involving external messaging or financial expenditures will require explicit user confirmation."
-  },
-  {
-    "title_zh": "《纽约时报》起诉 SpaceXSI，指控 Grok 侵权",
-    "content_zh": "据路透社报道，《纽约时报》12 月 7 日向美国旧金山联邦法院起诉 SpaceX 旗下的 AI 公司 SpaceXSI，指控对方未经许可使用数百万篇报道训练聊天机器人 Grok，并向法院请求判赔。\n\n《纽约时报》在诉状中称，SpaceXSI 将 Grok 推广为获取新闻的渠道，Grok 会逐字复述或近似概括该报文章，也会模仿其写作风格。该报称，这些回答让用户留在 Grok，减少了原报道获得的访问量。SpaceXSI 当时未回应路透社的置评请求。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774891400-19.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "The New York Times Sues SpaceX AI Arm Over Alleged Copyright Infringement by Grok",
-    "content_en": "The New York Times filed a copyright infringement lawsuit on December 7 in a San Francisco federal court against SpaceXSI, the artificial intelligence unit of SpaceX. The publisher accuses the company of using millions of its news articles without permission to train the Grok chatbot and is seeking monetary damages.\n\nAccording to the complaint, SpaceXSI has marketed Grok as a primary source for news. The publisher alleges that Grok routinely recites or closely paraphrases articles verbatim while mimicking the newspaper's distinct writing style. The lawsuit contends that these generated responses keep users on the Grok platform, directly depriving the original news outlet of web traffic.\n\nSpaceXSI did not immediately respond to requests for comment regarding the lawsuit."
-  },
-  {
-    "title_zh": "英国拟于明年 5 月将社媒账号年龄门槛提至 16 岁",
-    "content_zh": "英国政府向议会提交社交媒体年龄限制规定，拟从明年 5 月 26 日起，要求适用平台查验用户年龄，阻止未满 16 岁的用户使用社媒账号。英国政府预计 TikTok、YouTube、Instagram 等平台将被纳入，并点名将 Discord 和 Pinterest 列入适用范围。监管机构 Ofcom 将于明年 5 月发布名单。\n\n主要用于即时通信、在线游戏、教育、健康或音频串流的服务可获豁免。英国政府还计划另行提交规定，限制未满 16 岁的用户直播或与陌生人通信，并为 16 至 17 岁用户默认启用夜间限制、关闭自动播放。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774897546-20.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "UK Proposes 16-Year Age Limit for Social Media Accounts Starting Next May",
-    "content_en": "The UK government has submitted new regulations to parliament aimed at raising the minimum age for social media accounts to 16, starting May 26 next year. Under the proposed rules, covered platforms will be required to verify user ages and restrict access for anyone under 16.\n\nMajor platforms such as TikTok, YouTube, Instagram, Discord, and Pinterest are expected to be included in the mandate, with regulator Ofcom set to publish the official list next May. Exemptions will apply to services primarily focused on instant messaging, online gaming, education, healthcare, or audio streaming.\n\nAdditionally, the government plans to introduce separate measures restricting under-16 users from live-streaming or messaging strangers. For users aged 16 to 17, platforms will be required to enable nighttime usage limits and disable video autoplay by default."
-  },
-  {
-    "title_zh": "大众集团拟再削减约 7500 个岗位，预计产生 35 亿欧元重组费用",
-    "content_zh": "大众集团 12 月 8 日宣布加快人员调整，计划短期内削减约 7500 个岗位，主要涉及德国的间接业务部门。公司同时将部分退休方案开放给 1970 年和 1971 年出生的员工，覆盖德国约 8000 人。\n\n两项方案主要在大众汽车和奥迪实施，离职和部分退休协议均须劳资双方自愿达成。大众预计，相关措施将产生约 35 亿欧元重组费用，计入 2026 财年，现金支出主要发生在 2027 财年。\n\n大众同日称，随着审批取得进展，预计能在年底前完成向贝恩资本出售 Everllence 过半股权。该交易预计会给汽车业务带来现金流入。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774907174-21.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Volkswagen to Cut 7,500 Jobs in Restructuring Plan Costing €3.5 Billion",
-    "content_en": "Volkswagen Group announced plans on December 8 to accelerate workforce restructuring, aiming to cut approximately 7,500 jobs in the short term, primarily targeting indirect business units in Germany. The automaker is also offering partial retirement options to employees born in 1970 and 1971, covering roughly 8,000 workers.\n\nThe voluntary severance and partial retirement programs will mainly be implemented across the Volkswagen and Audi brands. Volkswagen expects these measures to incur around €3.5 billion in restructuring costs, which will be booked in fiscal year 2026, with primary cash outflows anticipated in 2027.\n\nSeparately, Volkswagen expects to complete the sale of its majority stake in Everllence to Bain Capital by the end of the year as regulatory approvals progress. The transaction is projected to generate cash inflows for its automotive business."
-  },
-  {
-    "title_zh": "💡 OpenAI 首席科学家：AI 实验室应共同设定「停止点」",
-    "content_zh": "OpenAI 首席科学家 Jakub Pachocki 在《麻省理工科技评论》12 月 7 日刊出的采访中提出，前沿 AI 实验室应该约定未来模型能力的上限。他担心，任何一家公司单独减速，都可能把技术发展的主导权交给继续加速的竞争对手，因此这个「停止点」需要行业乃至国际协调。\n\nPachocki 还谈到 AI 已开始帮助研究人员把想法做成可用的方案。他担心，预训练可能在几个月内迎来更快的进展，届时让模型协助开发本身，也会使各家更难单方面减速。\n\n他建议先用统一指标比较各家模型的进展，并提出可参考「困惑度」，也就是模型预测下一个文本单元时有多不确定。他认为，通行的基准测试可能很快被做满，分数也容易受到测试设计和针对性训练影响。各方可以据此商定能力门槛，在安全手段达到约定要求前先停在门槛内。\n\nPachocki 此前在 OpenAI 官网举过一个具体例子：在跨过下一道能力门槛前，先找到能够接替现有思维链监控的方法，用来观察模型行为。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774911054-22.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "OpenAI Chief Scientist Urges AI Labs to Collectively Set Capability Limits",
-    "content_en": "In an interview published by *MIT Technology Review* on December 7, OpenAI Chief Scientist Jakub Pachocki called on frontier AI laboratories to establish shared upper limits on future model capabilities. He warned that any single company slowing down unilaterally risks ceding technological leadership to competitors, highlighting the need for industry-wide and international coordination.\n\nPachocki raised concerns that rapid progress in pre-training could soon allow AI models to assist in their own development, making unilateral deceleration even harder. To monitor progress fairly, he suggested using standardized metrics such as \"perplexity\"—which measures a model's uncertainty in predicting text—arguing that standard benchmarks are easily saturated or gamed.\n\nUnder his proposed framework, developers would establish clear capability thresholds and halt progression until agreed-upon safety mechanisms are implemented. For example, he previously suggested finding alternative methods to monitor model \"chain of thought\" processes before advancing to the next capability level."
-  },
-  {
-    "title_zh": "魅蓝 30 首发 899 元起，店铺客服确认未搭载 Flyme",
-    "content_zh": "魅族科技昨日公布魅蓝 30，首发 899 元起，将于 12 月 12 日在京东魅族自营旗舰店开启全款预售。该店客服确认，魅蓝 30 搭载 Android 16，未搭载魅族自家的 Flyme。\n\n新机配备联发科 Helio G99 处理器、6.56 英寸高刷屏和 4900mAh 电池，提供 8GB 运存，可选 128GB 或 256GB 存储。今年 2 月，魅族宣布暂停国内手机新产品的自研硬件项目，转向以 Flyme 开放生态为基础的软件业务。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774921266-23.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Meizu Unveils Budget Meilan 30, Swapping Proprietary Flyme for Android 16",
-    "content_en": "Meizu Technology has officially announced the Meilan 30, an entry-level smartphone starting at 899 yuan. Full pre-orders will open on December 12 through Meizu's official flagship store on JD.com. Store customer service confirmed that the device runs Android 16 rather than Meizu's custom Flyme OS.\n\nThe smartphone is powered by a MediaTek Helio G99 processor, paired with a 6.56-inch high-refresh-rate display and a 4,900 mAh battery. It comes equipped with 8GB of RAM and choices of 128GB or 256GB of internal storage.\n\nThis shift aligns with Meizu's strategy announced in February, when the company paused self-developed hardware projects for domestic smartphones to pivot toward software services and its Flyme open ecosystem."
-  },
-  {
-    "title_zh": "阶跃手机接入微信，可让手机助手发消息、打电话",
-    "content_zh": "阶跃终端宣布，STEPX Neo 已支持微信的 A2A 能力。经用户授权和确认，手机里的阶跃 Amoo 可按一句话指令，向指定微信联系人发送消息，或发起微信语音、视频通话。\n\n本次更新也扩展了与支付宝的联动。用户可以在 Amoo 里提出点单需求，再通过支付宝接续用券和付款。开发工具 Step Studio 则已上线移动端，支持换设备接着做同一个项目。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774928826-24.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "STEPX Neo Integrates WeChat and Alipay for Voice-Activated Messaging and Payments",
-    "content_en": "Step Terminal has announced that its STEPX Neo smartphone now supports WeChat's A2A (Agent-to-Agent) capabilities. With user authorization, the built-in AI assistant \"Amoo\" can execute single voice commands to send messages or launch voice and video calls to designated WeChat contacts.\n\nThe latest update also expands integration with Alipay. Users can instruct Amoo to handle product orders before seamlessly applying coupons and making payments through Alipay.\n\nAdditionally, the developer platform Step Studio has officially launched on mobile devices, enabling users to seamlessly switch devices while continuing work on the same project."
-  },
-  {
-    "title_zh": "任天堂音乐上线年度回顾，可以重听今年最常播放的游戏原声",
-    "content_zh": "任天堂 12 月 8 日在日本官网公布 Nintendo Music 的 2026 年度回顾。用户可回看今年在应用里的游戏音乐收听记录，也能在手机、平板或电脑上打开回顾。\n\n按任天堂美国站说明，本次统计覆盖 2026 年 1 月 1 日至 11 月 30 日，年度回顾开放至美国太平洋时间 2027 年 1 月 6 日。Nintendo Music 面向 Nintendo Switch Online 会员，曲库包括《超级马力欧》《塞尔达传说》和《斯普拉遁》等系列。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774934174-25.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Nintendo Music Rolls Out 'Year in Review' Feature for Switch Online Subscribers",
-    "content_en": "Nintendo has launched a \"Year in Review\" feature for its Nintendo Music app, allowing users to revisit their most-played video game soundtracks from the past year. The personalized recaps can be accessed across smartphones, tablets, and web browsers.\n\nAccording to Nintendo, the review tracks listening habits from January 1 through November 30 and will remain available until January 6, 2027 (PST).\n\nExclusive to Nintendo Switch Online subscribers, Nintendo Music features iconic game soundtracks from legendary franchises such as *Super Mario*, *The Legend of Zelda*, and *Splatoon*."
-  },
-  {
-    "title_zh": "蚂蚁数科开源轻量模型，帮智能体选工具、提取订单号",
-    "content_zh": "蚂蚁数科开源了基于百灵 Ling-3.0-tiny 训练的决策与信息抽取模型 LingDT-Decision-Fast-1.0，模型权重和任务代码已在 Hugging Face 提供。模型能做二元判断、单项选择、候选项评分，也能按指定字段从原文里截取信息。\n\n比如收到「帮我查一下订单 A123456 的物流」后，模型可先从候选工具里选出物流查询，再从原句提取订单号，交给后续程序执行。模型通过专门的任务头直接选答案或定位文字片段，省去了逐字生成回答再解析的步骤。\n\n开发者可以在 OpenRouter 或蚂蚁数科 DTMaaS 上试用。蚂蚁数科在公告中给出了两个接口，Decisions API 对应判断、选项和评分，Extractions API 对应字段提取。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774941283-26.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Ant Digital Open-Sources LingDT-Decision-Fast-1.0 to Power AI Agent Workflows",
-    "content_en": "Ant Digital Technologies has open-sourced **LingDT-Decision-Fast-1.0**, a lightweight decision-making and information extraction model trained on Bailing Ling-3.0-tiny. The model weights and task code are currently available on Hugging Face, with live trial access provided via OpenRouter and Ant Digital's DTMaaS platform.\n\nEngineered specifically to enhance AI agent workflows, the model excels at binary judgment, single-choice selection, candidate scoring, and targeted field extraction. Rather than generating text word-by-word and relying on downstream parsing, it utilizes specialized task heads to directly output selections or pinpoint exact text spans—such as selecting a logistics tool and extracting an order ID from a user prompt.\n\nDevelopers can easily integrate the model using two dedicated endpoints: the **Decisions API** for classification and scoring tasks, and the **Extractions API** for precise field parsing."
-  },
-  {
-    "title_zh": "LG 公布更小巧的家庭影院条形音箱和低音炮",
-    "content_zh": "LG 为 Sound Suite 家庭影院系列公布两款尺寸更小的设备，分别是 H5 条形音箱和 W5 无线低音炮。两款新品将于 1 月 6 日至 9 日在 CES 2027 展出，计划于 2027 年陆续在全球上市。\n\nH5 沿用旗舰 H7 的 Alpha11 音频处理器，可通过 Dolby Atmos FlexConnect 搭配 M5、M7 无线音箱。LG 给出的一套小空间组合是 H5、两台 M5 加一台 W5，组成 5.1.5 声道系统。\n\nW5 配有两个 6.5 英寸低音单元，可横放或竖放，适合摆在家具旁或较窄的位置。LG 还会在 2027 年推出 Media Connect Hub，为游戏机等外接设备提供两个 HDMI 输入和一个光纤输入。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774944403-27.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "LG Unveils Compact H5 Soundbar and W5 Wireless Subwoofer Ahead of CES 2027",
-    "content_en": "LG has announced two new compact additions to its Sound Suite home theater series: the **H5 soundbar** and the **W5 wireless subwoofer**. Both products will be showcased at CES 2027 from January 6 to 9, followed by a global rollout throughout 2027.\n\nPowered by the flagship Alpha11 audio processor featured in the H7 model, the H5 soundbar supports Dolby Atmos FlexConnect to pair with M5 and M7 wireless speakers. For smaller spaces, LG suggests pairing the H5 soundbar with two M5 speakers and a W5 subwoofer to create a complete 5.1.5-channel setup.\n\nThe versatile W5 subwoofer features dual 6.5-inch drivers and supports both horizontal and vertical placement for tight spaces. Additionally, LG announced the Media Connect Hub for 2027, offering dual HDMI inputs and an optical port for external devices such as gaming consoles."
-  },
-  {
-    "title_zh": "《鬼武者 Way of the Sword》全球销量突破 200 万份",
-    "content_zh": "卡普空宣布，《鬼武者 Way of the Sword》全球销量已突破 200 万份。这款动作游戏于 9 月 4 日发售，首日售出超过 100 万份，约三个月后销量达到新里程碑。\n\n游戏是《鬼武者》系列时隔约 20 年推出的正传新作。故事设定在江户时代初期的京都，玩家将扮演宫本武藏，对抗入侵的幻魔。游戏已登陆 PS5、Xbox Series X|S、Nintendo Switch 2 和 Steam。官方也公开了一张宫本武藏与佐佐木小次郎同框的纪念插画。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774948882-28.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Onimusha: Way of the Sword Surpasses 2 Million Units Sold Worldwide",
-    "content_en": "Capcom has announced that **Onimusha: Way of the Sword** has officially crossed 2 million copies sold globally. The action title got off to a strong start following its September 4 release, selling over 1 million units on day one before reaching this milestone roughly three months later.\n\nServing as the franchise's first mainline entry in nearly two decades, the game transports players to early Edo-period Kyoto. Players take on the role of legendary swordsman Miyamoto Musashi as he fights against invading Genma demons.\n\n*Onimusha: Way of the Sword* is available on PlayStation 5, Xbox Series X|S, Nintendo Switch 2, and PC via Steam. To celebrate the achievement, Capcom released a special commemorative artwork featuring Miyamoto Musashi alongside his legendary rival, Sasaki Kojiro."
-  },
-  {
-    "title_zh": "峰飞「天际龙」载人版亮相，客舱能站直，还有洗手间",
-    "content_zh": "峰飞航空在珠海航展展示了 V5000 天际龙载人版实机，座舱可容纳 1 名飞行员和 9 名乘客。公司介绍，过道高约 1.85 米，成年乘客可以在舱内直立走动。载人方案配有洗手间，前后行李舱合计约 1200 升。\n\n天际龙采用电动垂直起降设计。峰飞公布的纯电版最大航程为 250 公里，混动版为 1500 公里。峰飞向《证券时报》表示，载人机型已完成在垂直起降与固定翼飞行之间切换的试飞，目前处于适航符合性验证阶段，计划 2027 年取证。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774964794-29.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "AutoFlight Unveils Passenger-Grade 'Tianji Dragon' eVTOL Featuring Walk-In Cabin and Lavatory",
-    "content_en": "AutoFlight has debuted the passenger version of its V5000 \"Tianji Dragon\" electric vertical takeoff and landing (eVTOL) aircraft at the Zhuhai Airshow. Designed to accommodate one pilot and up to nine passengers, the aircraft features a spacious cabin with an aisle height of 1.85 meters, allowing adult passengers to stand upright comfortably. The layout also includes an onboard lavatory and a total luggage capacity of roughly 1,200 liters across front and rear compartments.\n\nThe Tianji Dragon will offer two powertrain options: an all-electric version with a maximum range of 250 kilometers and a hybrid variant capable of reaching up to 1,500 kilometers.\n\nAccording to the company, the passenger aircraft has successfully completed flight tests transitioning between vertical takeoff and fixed-wing cruising mode. It is currently undergoing airworthiness compliance verification, with type certification targeted for 2027."
-  },
-  {
-    "title_zh": "生数科技开放 Vidu S3 权重，可实时驱动数字人和编辑视频",
-    "content_zh": "生数科技发布实时视频模型 Vidu S3，并在 GitHub 与 Hugging Face 开放推理代码和可下载权重。其中，数字人模型可根据语音、文字和参考图持续生成角色画面，让角色边说话边做动作。视频编辑模型可接收摄像头或上传的视频，按文字和参考图实时更换服装、背景或画面中的物体。\n\n官方提供了在线体验和可自部署的浏览器界面。按项目文档，自部署实时界面的预置配置需要 8 张英伟达 GPU，推荐每张显存至少 32GB。离线命令行可用 4 张 GPU 将输入素材生成 MP4。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774971991-30.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Shengshu Tech Open-Sources Vidu S3 Weights for Real-Time Digital Humans and Video Editing",
-    "content_en": "Shengshu Tech has released Vidu S3, a real-time AI video model, open-sourcing its inference code and downloadable model weights on GitHub and Hugging Face. The model includes a digital human engine capable of generating continuous character animations driven by speech, text prompts, and reference images. It also features a video editing module that enables real-time modifications—such as swapping outfits, altering backgrounds, or replacing objects—via live camera feeds or uploaded video files.\n\nUsers can test the technology online or self-host a web interface. According to the project documentation, self-hosting the real-time interface requires a setup with eight Nvidia GPUs (ideally with at least 32GB of VRAM per card). An offline command-line interface is also available, allowing video generation using four GPUs."
-  },
-  {
-    "title_zh": "影石 Snap 自拍屏推出新套装，保护套可展开当支架",
-    "content_zh": "影石昨日上线 Snap 灵感玩拍遥控套装。这次换上了硬质折叠保护套，合起时可以当磁吸卡包，随套装附带的卡片式自拍遥控器也能收进去。展开后，保护套可作为支持横竖屏切换的桌面支架，完全展开还能当短柄自拍杆。\n\n自拍屏依旧通过 USB-C 短线镜像手机画面，可以在屏上触控对焦、变焦和调整曝光。屏幕周围的环形补光灯提供三档色温和五档亮度。配合支架和遥控器，独自拍全身照时也能用手机后置镜头取景。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774976866-31.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Insta360 Launches New Snap Selfie Screen Kit with Versatile Foldable Stand Case",
-    "content_en": "Insta360 has released the new Snap Inspiration Remote Kit, featuring a hard foldable protective case that doubles as a magnetic card wallet. When closed, the case securely stores the included card-style selfie remote control. Unfolded, it transforms into a versatile desktop stand supporting both portrait and landscape orientations, or expands fully to act as a short selfie grip.\n\nThe Snap selfie screen connects via a short USB-C cable to mirror the phone's display, enabling touch-to-focus, zoom, and exposure adjustments directly on the accessory screen. It also features a built-in ring light with three color temperatures and five brightness levels. Combined with the stand and remote control, users can easily frame full-body shots using their smartphone's high-quality rear cameras."
-  },
-  {
-    "title_zh": "李飞飞联合创办的 World Labs 拟于明年初开放 Atlas 权重",
-    "content_zh": "World Labs 于 12 月 8 日发布世界模型 Atlas 的技术报告，计划于 2027 年初开放代码和模型权重。该模型今年 9 月首次亮相，11 月已通过网页应用及开发者 API 提供。\n\nAtlas 可以根据文字、图片或视频生成新视角，也能根据已有画面重建场景。团队在同一个模型中实现了生成和重建，从已有视角出发，逐步合成不同相机位置的图像。\n\nWorld Labs 在报告中确认已成为 AMD 的一部分。报告还给出了 Atlas-3D：团队用深度数据在 Atlas 基础上继续训练，使它能从图像预测深度图和可渲染的三维表示。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774983993-32.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Fei-Fei Li’s World Labs to Open-Source Its \"Atlas\" World Model",
-    "content_en": "World Labs, the spatial intelligence startup co-founded by Fei-Fei Li, has published a technical report detailing its flagship world model, Atlas. The company announced plans to open-source the model's code and weights by early 2027. Originally unveiled in September, Atlas was previously made accessible through a web application and developer API in November.\n\nAtlas integrates scene generation and 3D reconstruction within a single unified model. It synthesizes new camera perspectives and reconstructs complete 3D environments from text, image, or video prompts. The report also highlights Atlas-3D, a derivative model fine-tuned on depth data to predict renderable 3D representations directly from 2D images. Additionally, the technical paper confirms that World Labs has become part of AMD."
-  },
-  {
-    "title_zh": "Canva 推出设计助手 Cora，可用对话生成可编辑的网页和幻灯片",
-    "content_zh": "Canva 开始在美国、加拿大、英国、澳大利亚和新西兰向免费及付费用户分批开放 Cora，取代原有 Canva AI。用户可以从首页或编辑器左上角打开对话窗口，输入需求生成网站、幻灯片、文档及社媒素材，再让 Cora 修改指定元素。\n\n生成内容以 Canva 原生设计保存，文字、图片等元素可以在编辑器内继续调整。输入需求时，Cora 会推荐可参考的现有模板，用户也可以选用品牌素材维持不同设计的视觉一致性。\n\nCora 提供 Standard、Premium 和 Ultra 三档，Ultra 仅向付费用户开放。旧版 Canva AI 的对话可以在首次打开 Cora 时通过链接找回。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774991065-33.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Canva Debuts Cora, an AI Assistant for Generating Editable Websites and Slides",
-    "content_en": "Canva has begun rolling out Cora, a conversational AI design assistant that replaces the platform's legacy AI tools. Currently launching in phases for both free and paid users across the US, Canada, UK, Australia, and New Zealand, Cora enables users to generate and edit websites, slide decks, documents, and social media assets via simple text prompts.\n\nAll content generated by Cora is saved as native Canva files, leaving text, images, and visual elements fully editable in the editor. The assistant can suggest relevant templates and apply brand kits to maintain visual consistency across projects. Cora is available in Standard, Premium, and Ultra tiers, with Ultra reserved exclusively for paid subscribers."
-  },
-  {
-    "title_zh": "《吸血鬼幸存者》登陆 Netflix 电视端，手机可当手柄",
-    "content_zh": "据 The Verge 报道，《吸血鬼幸存者》推出 Netflix 版。支持 Netflix 游戏的电视等设备可串流运行，玩家用手机当手柄，最多四人同玩。\n\n开发商 Poncle 表示，Netflix 版包含Legacy of the Moonspell、Tides of Foscari 和 Legacy of the Bloodmoon三个扩展。\n\n游戏中，玩家在一波波怪物的围攻中捡取经验、升级武器。Netflix 版随订阅提供，多人模式支持在同一块屏幕上合作。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796774994541-34.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Vampire Survivors Launches on Netflix TV with Smartphone Controller Support",
-    "content_en": "Hit indie game *Vampire Survivors* has officially arrived on Netflix Games for TV streaming. Included with a standard Netflix subscription, the new release allows up to four players to engage in local co-op action on a shared screen, using their smartphones as controllers.\n\nDeveloper Poncle confirmed that the Netflix edition includes three major expansions: *Legacy of the Moonspell*, *Tides of Foscari*, and *Legacy of the Bloodmoon*. Players can team up to fight off endless waves of monsters while upgrading weapons and earning experience in real time."
-  },
-  {
-    "title_zh": "小米蓝牙音箱 Max 开售，可多台同步播放",
-    "content_zh": "小米蓝牙音箱 Max 于 12 月 8 日正式开售。它是一款面向户外和聚会场景的便携音箱，内置两个高音单元和一个低音单元，标称总功率 150W，支持 IP68 防尘防水。\n\n音箱侧面的灯光可随音乐节奏变化，也能用背部触控条调整颜色。两台可以组成左右声道，兼容的音箱也可通过 Auracast 多台互联。小米标称，在音量设为 50%、关闭灯效和低音增强的条件下，续航约 28 小时。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775002338-35.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Xiaomi Launches Bluetooth Speaker Max featuring 150W Output and Auracast Support",
-    "content_en": "Xiaomi officially released its Bluetooth Speaker Max on December 8, targeted at outdoor gatherings and party environments. The portable speaker features a robust acoustic configuration with two tweeters and one woofer, delivering a rated output of 150W alongside an IP68 dust and water resistance rating.\n\nDesigned for visual ambiance, the speaker incorporates dynamic side lighting that syncs to music rhythms, adjustable via a rear touch strip. For versatile sound setups, two units can pair for stereo playback, while Auracast technology enables multi-speaker synchronization across compatible devices. Xiaomi rates the battery life at up to 28 hours under standard playback conditions."
-  },
-  {
-    "title_zh": "Roblox 在美国开放 Build，玩家可以在手机上用文字做游戏",
-    "content_zh": "据 The Verge 报道，Roblox 昨日在美国开始推出游戏创作工具 Build，已完成年龄验证的 9 岁及以上玩家可以使用。玩家在 Roblox 应用里用文字描述玩法，AI 会生成可试玩的游戏，之后可以继续用提示词调整玩法并发布。\n\nBuild 今年先在新西兰开启测试，随后扩展到加拿大、新加坡等市场。据 Roblox 向 The Verge 提供的数据，已有超过 130 万名玩家使用 Build，并发布了逾 30 万个游戏。Roblox 计划明年继续向全球推出该工具。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775006276-36.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Roblox Rolls Out AI-Powered Game Creation Tool 'Build' in the US",
-    "content_en": "Roblox has officially launched its AI creation tool, Build, in the United States, according to a report by *The Verge*. Available to age-verified users aged 9 and older, the feature allows players to generate and publish playable games directly within the mobile app using simple text prompts.\n\nFirst tested in New Zealand before expanding to Canada and Singapore, Build has already engaged over 1.3 million creators who have published more than 300,000 games. Roblox plans to expand the tool globally next year."
-  },
-  {
-    "title_zh": "广州塔旅游区获评国家 5A 级景区",
-    "content_zh": "文化和旅游部 12 月 7 日公布新一批国家 5A 级旅游景区名单，广州塔旅游区入选。这是继长隆旅游度假区和白云山风景名胜区后，广州第三家国家 5A 级景区。\n\n景区以广州塔为核心，串联珠江夜游和滨江观光等项目。创建 5A 级景区期间，景区对游船和码头、交通导览标识、游客咨询设施等进行了升级。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775012885-37.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Canton Tower Scenic Area Earns China’s Highest 5A Tourist Rating",
-    "content_en": "China's Ministry of Culture and Tourism officially named the Canton Tower Scenic Area a National 5A Tourist Attraction on December 7. This recognition makes it Guangzhou's third destination to achieve the country's highest tourism rating, joining Chimelong Tourist Resort and Baiyun Mountain.\n\nCentered around the iconic tower, the scenic area integrates popular experiences such as Pearl River night cruises and riverside sightseeing. Ahead of the designation, the area underwent comprehensive infrastructure upgrades, including modernized cruise ships, enhanced docks, refined navigation signage, and upgraded visitor support facilities."
-  },
-  {
-    "title_zh": "11 月乘用车零售同比降 22.9%，新能源零售环比增 11.8%",
-    "content_zh": "乘联分会 12 月 8 日公布的月报显示，11 月全国狭义乘用车零售 171.7 万辆，同比下降 22.9%，环比增长 4.2%。这一口径包括轿车、MPV 和 SUV。计入微客后，广义乘用车零售为 172.5 万辆，同比下降 23.1%。\n\n11 月新能源乘用车零售 124.6 万辆，同比下降 5.8%，环比增长 11.8%。其中，纯电零售 89.9 万辆，同比增长 8.2%，插混零售 21.9 万辆，同比下降 41.1%，增程零售 12.8 万辆，同比增长 6.3%。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775016841-38.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "China's November Passenger Car Sales Drop 22.9% YoY as NEVs See MoM Growth",
-    "content_en": "China's narrow passenger car retail sales reached 1.717 million units in November, down 22.9% year-on-year despite a 4.2% month-on-month uptick, according to data released by the China Passenger Car Association (CPCA) on December 8. Broad passenger car retail sales, which include microvans, fell 23.1% year-on-year to 1.725 million units.\n\nMeanwhile, the new energy vehicle (NEV) sector demonstrated sequential recovery. NEV retail sales reached 1.246 million units in November, growing 11.8% month-on-month despite a 5.8% year-on-year decline.\n\nWithin the NEV segment, battery electric vehicle (BEV) sales rose 8.2% year-on-year to 899,000 units, while extended-range electric vehicles (EREVs) grew 6.3% to 128,000 units. Conversely, plug-in hybrid electric vehicles (PHEVs) experienced a sharp drop, falling 41.1% year-on-year to 219,000 units."
-  },
-  {
-    "title_zh": "北京试点智能驾驶专属车险，首批覆盖八家车企 372 款 L2 车型",
-    "content_zh": "据《财经》报道，智能网联新能源汽车专属商业保险已在北京试点上线。首批纳入保障的 L2 级家用车型共 372 款，涉及北汽、理想、小米、赛力斯、蔚来、吉利、一汽和小鹏。北汽的 L3 级车辆，以及卓越远方在北京高级别自动驾驶示范区运营的 L4 级车辆，也在试点保障范围内。\n\n试点初期，消费者在北京购买智能网联新能源新车，车型列入北京保险行业协会公布的名录即可投保。搭载辅助驾驶的燃油车不适用，已经上路的新能源汽车续保仍可选用现行新能源车险。",
-    "image_url": "",
-    "date": "2026-12-09 08:13",
-    "title_en": "Beijing Launches Pilot Insurance for Smart Vehicles Covering 372 L2 Models",
-    "content_en": "Beijing has officially launched a pilot program offering specialized commercial auto insurance for intelligent connected new energy vehicles (ICNEVs), according to a report by *Caijing*. The initial scheme covers 372 L2-level passenger models across eight major automakers, including BAIC, Li Auto, Xiaomi, Seres, NIO, Geely, FAW, and XPeng.\n\nThe insurance pilot extends beyond L2 models to include L3 vehicles from BAIC and L4 autonomous vehicles operated by Joyous Journey within Beijing's High-Level Autonomous Driving Demonstration Zone.\n\nDuring the initial phase, consumers purchasing new ICNEVs listed in the official catalog published by the Beijing Insurance Industry Association can enroll in the plan. The policy excludes gas-powered vehicles equipped with driver-assist systems, while existing NEV owners renewing their policies can continue using standard NEV insurance options."
-  },
-  {
-    "title_zh": "《狂怒追缉》第二季已开始选角，预计几周内开拍",
-    "content_zh": "Hulu 犯罪剧《狂怒追缉》的主演兼执行制片人艾米·罗森在接受 Deadline 采访时透露，第二季已开始选角，预计几周内开拍。剧组已在安排演员搭档试戏，罗森也将在受访当天着手处理第二季的首集剧本。\n\n《狂怒追缉》由《杰茜驾到》主创伊丽莎白·梅里韦瑟打造。第一季讲述联邦调查局探员爱丽丝·布莱克追捕一名连环女杀手的故事，罗森凭这一角色获得本届金球奖剧情类剧集最佳女主角提名。Disney+ 已于 8 月宣布续订第二季，第一季在美国由 Hulu 播出，并在美国以外的多个市场登陆 Disney+。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775020264-39.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Crime Series 'Furious Pursuit' Begins Season 2 Casting Ahead of Upcoming Shoot",
-    "content_en": "Casting for Season 2 of the Hulu crime drama *Furious Pursuit* is officially underway, with principal photography expected to begin in a few weeks, according to star and executive producer Emmy Rossum in an interview with *Deadline*. Chemistry reads are currently being arranged, and Rossum confirmed she is already working on the script for the Season 2 premiere.\n\nCreated by *New Girl* creator Elizabeth Meriwether, the series' debut season follows FBI Agent Alice Black as she tracks a female serial killer. Rossum earned a Golden Globe nomination for Best Actress in a Drama Series for her leading performance.\n\nDisney+ officially renewed the show for a second season in August. The series streams on Hulu in the United States and on Disney+ in international markets."
-  },
-  {
-    "title_zh": "《精灵旅社》衍生动画定档，德古拉一家搬去加州",
-    "content_zh": "Netflix 公布，《精灵旅社》的动画衍生剧《Motel Transylvania》将于 2027 年 4 月 20 日上线，并放出了首张剧照。《精灵旅社》系列中的德古拉和女儿梅菲丝继续担任主角，一连串倒霉事让这一家吸血鬼收拾行李，搬到阳光明媚的加州重新开始。\n\n索尼影视动画负责制作，Brandon Sawyer 和 Brian Morante 担任剧集统筹和执行制片人。德古拉父女在加州小镇接手一家汽车旅馆，打算让人类和怪物都能入住。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775040276-40.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "Hotel Transylvania Animated Spin-off 'Motel Transylvania' Sets 2027 Netflix Premiere",
-    "content_en": "Netflix has announced that *Motel Transylvania*, an animated spin-off series derived from the hit *Hotel Transylvania* franchise, will premiere on April 20, 2027. The streaming platform also shared a first-look image alongside the announcement. The series brings back Dracula and his daughter Mavis as central characters, who move to sunny California for a fresh start after a streak of bad luck.\n\nProduced by Sony Pictures Animation, the show is helmed by Brandon Sawyer and Brian Morante as showrunners and executive producers. In this new chapter, the father-daughter duo takes over a small-town California motel, opening its doors to both humans and monsters."
-  },
-  {
-    "title_zh": "NewJeans 将由 Haerin 和 Hyein 发行新专辑",
-    "content_zh": "韩国经纪公司 ADOR 12 月 8 日在 Weverse 公布 NewJeans 成员的活动安排。Haerin 和 Hyein 将于 2027 年上半年以 NewJeans 名义发行新专辑，两人已参与前期制作，并曾到海外参加歌曲创作营。\n\nMinji 接下来将尝试演戏，正与经纪公司一起挑选项目。Hanni 则会继续以个人身份做音乐，正在与 ADOR 筹备新作品。ADOR 表示，四位成员仍对未来以 NewJeans 名义共同活动持开放态度。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796775044003-41.jpg!360",
-    "date": "2026-12-09 08:13",
-    "title_en": "NewJeans' Haerin and Hyein to Launch New Album in Early 2027",
-    "content_en": "South Korean agency ADOR announced upcoming activities for NewJeans members via Weverse on December 8. Members Haerin and Hyein are slated to release a new album under the NewJeans name in the first half of 2027. Both have already engaged in early production, including attending international songwriting camps.\n\nMeanwhile, other group members are exploring individual endeavors. Minji is preparing to venture into acting and is currently selecting projects with the agency, while Hanni is focusing on her solo music career with ADOR. ADOR stated that all four members remain open to future full-group activities under the NewJeans banner."
+    "title_zh": "无印良品叫停本轮门店服务检查，将重评迎宾等考核标准",
+    "content_zh": "据界面新闻报道，无印良品公关团队昨日确认，已叫停本轮顾客满意度服务检查，并将重新评估检查内容和标准。此前，有顾客反映在部分门店短时间内被多次问候，也有店员提到，检查涉及主动递购物篮和试衣间话术。\n\n无印良品此前向中国新闻网回应称，个别门店执行中出现偏差，网上反馈集中的服务行为已取消。对于网传「不喊欢迎光临会被罚款、辞退」，品牌称内部核查后确认相关说法不实，并表示后续会核查个别门店是否采取了不合理措施。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861240053-24.jpg!360",
+    "date": "2026-12-10 08:09",
+    "title_en": "MUJI Suspends Store Service Audits Following Complaints Over Overly Enthusiastic Staff",
+    "content_en": "MUJI's PR team has confirmed the suspension of its latest round of store service quality audits in China, announcing plans to re-evaluate its customer satisfaction assessment criteria. The move follows customer complaints regarding overly intrusive staff behavior, including repeated greetings within short timeframes, mandatory shopping basket hand-outs, and rigid fitting room scripts.\n\nAddressing the backlash, MUJI stated that operational execution had deviated at certain store locations and confirmed that the criticized service requirements have been canceled. The retailer also debunked viral rumors claiming employees face fines or termination for failing to shout welcome greetings, though it pledged to investigate whether individual stores implemented unauthorized or unreasonable disciplinary measures."
   }
 ]
