@@ -2,659 +2,554 @@
 <rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Daily News</title>
-    <lastBuildDate>Thu, 10 Dec 2026 17:55:39 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 19:15:38 +0000</lastBuildDate>
     <item>
-      <title>黄仁勋年薪降至 1 美元，英伟达补交季度财报</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">黄仁勋年薪降至-1-美元，英伟达补交季度财报</guid>
+      <title>Anthropic CEO Dario Amodei 当选《时代》2026 年度人物</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Anthropic-CEO-Dario-Amodei-当选《时代》2026-年度人物</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861118716-1.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947045309-1.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            今天清晨，英伟达向美国证券交易委员会（SEC）补交截至 2026 年 10 月 25 日的第三季度 10-Q 财报。财报显示，公司当季营收达到 1158.44 亿美元，同比增长 103%；净利润 652.87 亿美元，同比增长 105%；毛利率为 74.8%。
+            《时代》杂志 12 月 10 日将 2026 年度人物授予 Anthropic 联合创始人兼 CEO 达里奥·阿莫代伊。上一年度，《时代》将这一称号授予包括他在内的一组「AI 架构师」。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            与此同时，英伟达披露，公司在财务报告内部控制方面存在重大缺陷，涉及高管未按规定申报可能产生利益冲突的个人关系，以及内部举报信息未能及时上报等问题。不过，公司表示，这些缺陷并未导致此前或本季度公布的财务报表出现错报。
+            今年的专题采访了 40 多名共事者、投资人、研究人员和政府官员，回顾了阿莫代伊从参与 OpenAI 的早期研究，到联合创立 Anthropic 并带领公司上市的经历。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            英伟达还在另一份公告中披露，董事会薪酬委员会已批准调整 CEO 黄仁勋的薪酬。黄仁勋此前于 11 月 11 日因违反公司《行为准则》和《利益冲突政策》辞职，并于 11 月 22 日复任 CEO。辞职期间，他放弃了全部尚未归属的股权奖励，按最高业绩目标计算，价值约 1.89 亿美元。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;strong&gt;
-            复任后，黄仁勋同意将年度基本工资降至 1 美元
-           &lt;/strong&gt;
-&lt;span&gt;
-            ，在英伟达 2028 财年结束前不参与现金激励计划，也不会在下一轮年度薪酬评定中获得新的股权奖励。
+            《时代》将阿莫代伊对 AI 的两种判断写进了封面报道：他相信更强的模型能加速医学研究，也主张限制模型参与研发下一代模型的速度。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            此外，英伟达向 CFO Colette Kress 等 4 名高管分别授予目标价值 1500 万美元的限制性股票单位（RSU），分两年按季度归属。Kress 还将额外获得 25 万美元现金津贴及目标价值 2000 万美元的 RSU。
+            他在采访中说，Anthropic 已将下一轮训练推迟至少六周，腾出时间加强模型对齐研究和安保工作。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>阿里巴巴成立企业 AI 事业部，整合钉钉、千问办公等团队</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">阿里巴巴成立企业-AI-事业部，整合钉钉、千问办公等团队</guid>
+      <title>三家音乐出版商重提侵权指控，称 Anthropic CEO 参与下载盗版书</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">三家音乐出版商重提侵权指控，称-Anthropic-CEO-参与下载盗版书</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            12 月 9 日，阿里巴巴在 ATH 成立企业 AI 事业部。据《科创板日报》报道，新事业部整合钉钉、千问办公、AI 编程工具 Qoder 和企业数据服务平台瓴羊的团队及相关软件，由陈宇森统筹。
+            环球音乐出版集团、Concord 和 ABKCO 向美国加州北区联邦法院提交第三次修正诉状，重新对 Anthropic CEO 达里奥·阿莫代伊提出直接侵犯版权的指控。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            具体分工上，丁宇负责千问办公和 Qoder 的产品研发，技术线向阿里巴巴集团 CTO 吴泽明汇报。朋新宇在原有职责基础上组建新的技术服务团队。阿里巴巴计划把此前分布在办公、编程和数据服务中的能力整合到一套面向企业客户的方案里。
+            12 月 9 日公开报道的诉状援引新解封的材料，指称阿莫代伊与联合创始人本杰明·曼恩在 2021 年参与从 LibGen 获取盗版书籍。原告还补充了实例，称 Claude 曾按用户要求生成接近逐字复现的受版权保护歌词。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            法官在 11 月驳回了针对阿莫代伊个人的直接侵权指控，并允许原告修改后重提。他的律师当时表示，旧版诉状没有列出阿莫代伊本人非法复制作品的事实。按本案日程，Anthropic、阿莫代伊和曼恩须在明年 1 月 11 日前答复新版诉状。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>苹果 App Store 等五项服务崩了，现已全部恢复</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">苹果-App-Store-等五项服务崩了，现已全部恢复</guid>
+      <title>靠 MacBook Neo，苹果升至美国 PC 出货榜首位</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">靠-MacBook-Neo，苹果升至美国-PC-出货榜首位</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947056447-2.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            苹果以 22.6% 的出货份额升至美国 PC 市场首位，超过戴尔的 22.4% 和惠普的 21.1%。Omdia 公布的数据显示，2026 年第三季度，美国 PC 出货量（不含平板）同比下降 13.6%，苹果同期增长 8.9%。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            苹果的增长全部来自 700 美元以下的机型。受 MacBook Neo 带动，苹果在这个价位的出货量超过去年同期的 3 倍，700 美元及以上的机型则同比减少 19.9%。整个美国市场的 700 美元以下 PC 出货量同比下滑 28.7%。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Omdia 分析师指出，入门电脑的内存成本占整机成本的比例较高。内存涨价后，厂商倾向把有限的供应分配给售价更高的机型，低价机型的供应随之收缩。Omdia 预计，美国 PC 年出货量将在 2027 年低于 6000 万台，2028 年恢复增长。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>小米 18 标准版发布，双 2 亿影像下放，电池比 Pro 更大</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">小米-18-标准版发布，双-2-亿影像下放，电池比-Pro-更大</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947058522-3.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            小米 12 月 10 日发布小米 18 标准版，将 2 亿像素主摄和 2 亿像素潜望长焦装进一台 6.4 英寸手机。新机搭载第六代骁龙 8 至尊版，7250mAh 电池比小米 18 Pro 还多 250mAh，支持 100W 有线和 50W 无线充电。标准版采用 M11 超级像素 OLED 直屏，机背取消了 Pro 的副屏。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            小米 18 的 12GB + 256GB 版售价 5499 元，符合条件的国补到手价为 4999 元。12GB + 512GB 和 16GB + 512GB 版的首销价分别为 5799 元和 6299 元，16GB + 1TB 版售价 7499 元。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            同场发布的穿戴和家居新品包括：
+           &lt;/span&gt;
+&lt;/p&gt;&lt;ul&gt;
+&lt;li style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; line-height: 1.6rem;&quot;&gt;
+&lt;span&gt;
+             小米 AI 眼镜 Pro 售价 2799 元，支持 4K 视频录制和眼动追踪。佩戴者可以看向物体，再让小爱同学识别，也能通过虹膜验证完成支付宝付款。
+            &lt;/span&gt;
+&lt;/li&gt;
+&lt;/ul&gt;&lt;ul&gt;
+&lt;li style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; line-height: 1.6rem;&quot;&gt;
+&lt;span&gt;
+             小米 Watch 6 采用钛金属机身和蓝宝石玻璃，支持连续捏合、搓动手指操作，新增网球模式。标准版售价 2499 元，eSIM 版售价 2799 元。小米还推出了以《原神》角色「魈」为主题的小米手环 11 定制版。
+            &lt;/span&gt;
+&lt;/li&gt;
+&lt;/ul&gt;&lt;ul&gt;
+&lt;li style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; line-height: 1.6rem;&quot;&gt;
+&lt;span&gt;
+             小米智能音箱 2 Pro 增加圆形屏幕，支持超级小爱和 AirPlay 2。米家扫旋电动牙刷 Max 结合扫振和旋转两种清洁方式，支持过压与漏刷提醒。发布会同时介绍了米家洗烘一体机和全效空气净化器 2 Ultra。
+            &lt;/span&gt;
+&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
+    <item>
+      <title>Omdia 预计明年全球智能手机出货量将跌破 10 亿部</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Omdia-预计明年全球智能手机出货量将跌破-10-亿部</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947062054-4.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Omdia 预计，2027 年全球智能手机出货量将同比下降 8.4%，至 9.825 亿部。这将是 2013 年突破 10 亿部以来首次低于这一水平。同一份预测显示，全球智能手机平均售价将上涨 6.7%，达到 636 美元。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            研究团队将入门机型承受的压力指向存储成本。 Omdia 预计，200 美元以下机型占全球出货量的比重，将从 2025 年的 40.6% 降至 2027 年的 25.1%。Omdia 预计，明年上半年，常见手机配置的存储成本仍将比 2026 年平均水平高出 18% 至 25%。随着厂商提高入门机型售价，机构预计消费者会延长换机周期，更多人将转向二手设备。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            按操作系统看，Omdia 预计安卓机型的平均售价涨幅将大于 iOS 机型。机构预计，2028 年全球出货量将恢复增长。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>曝 DeepSeek 拟于明年 2 月初前递交科创板上市申请</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">曝-DeepSeek-拟于明年-2-月初前递交科创板上市申请</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            12 月 9 日早间，苹果确认 App Store、Apple Music、Apple TV、iTunes Store 和播客服务出现故障，部分用户遇到间歇性访问问题。苹果系统状态数据显示，这批故障从北京时间当日 08:37 开始。
+            据路透社报道，两名知情人士称，DeepSeek 正筹备在上海科创板上市，计划在明年 2 月初前递交申请，寻求约 2500 亿美元的 IPO 估值。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            据 9to5Mac 报道，苹果的开发者状态页同日还一度列出 App Store Connect、TestFlight 和应用内购买等服务异常。这批开发者端故障随后标记为已解决。苹果随后将五项消费者服务全部标记为已恢复，状态页记录的故障结束时间为北京时间 13:55。
+            其中一名知情人士和另外两名了解情况的人士称，DeepSeek 在今年 10 月完成新一轮融资，融资后估值超过 6000 亿元人民币。路透社称，若达到本次目标，估值将接近上一轮的三倍。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>中国科大「词元计划」用量突破 10 万亿，师生每天可领 1 亿 Token</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">中国科大「词元计划」用量突破-10-万亿，师生每天可领-1-亿-Token</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861122150-2.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            据安徽日报报道，中国科学技术大学的「词元计划」累计处理词元于 12 月 8 日晚突破 10 万亿。学校今年启动这项计划，为师生提供人均每天 1 亿 Token 的免费额度，用于调用校内平台接入的大模型。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            中国科大为此提供了可用统一身份认证登录的「词元工坊」。师生可在桌面客户端使用模型对话和文档处理等功能。手机版处于内部测试阶段，调用学校模型需接入校园网。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>华为否认余承东不再负责 AI 大模型业务传闻</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">华为否认余承东不再负责-AI-大模型业务传闻</guid>
+      <title>Kimi 被曝将推出首款 Flash 模型，可在国产芯片上推理</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Kimi-被曝将推出首款-Flash-模型，可在国产芯片上推理</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            针对余承东不再直接负责华为 AI 大模型业务的传闻，华为相关人士 12 月 9 日向澎湃新闻回应称，说法不实，并无所谓「调整」。此前的传闻称，这项调整发生在今年 10 月前后，盘古大模型已重新划归华为 2012 实验室。
+            据晚点 AI 报道，多名独立消息人士称，月之暗面近期将发布首款 Flash 模型，已有体验版，并支持在国产芯片上运行推理。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            余承东曾在今年 6 月的华为开发者大会上公开表示，自己已再度负责大模型业务。同场活动上，华为发布开源盘古模型 openPangu 2.0，推出 Pro 和 Flash 两个版本，均针对昇腾算力进行优化。
+            报道提到，Kimi 团队今年 8 月已讨论调整模型架构、降低推理成本。一名接近团队的人士称，月之暗面希望新模型的速度和成本接近 DeepSeek 同类模型，同时尽可能保留 K3 的能力。Kimi 此前在 10 月发布 K3.1 Pro，将其定位为 K3.1 系列的首款模型。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>AMD 公布管理层调整，首席科学家李飞飞将领导研究部门</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">AMD-公布管理层调整，首席科学家李飞飞将领导研究部门</guid>
+      <title>玛莎拉蒂与江淮、鸿蒙智行和引望签约，新一代 Levante 计划 2028 年推出</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">玛莎拉蒂与江淮、鸿蒙智行和引望签约，新一代-Levante-计划-2028-年推出</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861125207-3.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947063813-5.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            AMD 于当地时间 12 月 8 日公布管理层调整，确认执行副总裁兼首席科学家李飞飞将领导 AMD Research，把前沿技术研究和 AI 模型研究纳入同一团队。李飞飞已于 11 月随 World Labs 收购完成加入 AMD，直接向 CEO 苏姿丰汇报。
+            Stellantis 昨天在意大利摩德纳举行的玛莎拉蒂品牌日宣布，已与江淮汽车、鸿蒙智行和引望签署长期战略合作协议。江淮将参与电动车开发和制造，引望预计提供智能汽车零部件，鸿蒙智行预计提供软件、智能汽车技术及零售方面的支持。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            同一轮调整中，首席技术官马克·皮珀马斯特升任总裁并继续兼任 CTO，负责长期技术方向及各产品路线图的协调。AMD 还将 GPU 业务、架构、芯片设计、平台和系统工程纳入扩大的 AI 部门，由瓦姆西·博帕纳领导。
+            玛莎拉蒂计划在 2028 年推出新一代 Levante SUV，2030 年再推出一款设计灵感源于 Quattroporte 的跨界车。两款车均由玛莎拉蒂设计车身，按市场配置不同动力架构，包括玛莎拉蒂开发的混动 V6，以及计划与三家合作方开发的纯电和增程方案。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            AMD GPU 技术与工程高级副总裁王启尚计划于明年 3 月退休。他参与了多代 Radeon 显卡和 Instinct 加速器的研发。
+            中国内地的纯电及增程车型计划采用尊界品牌，由玛莎拉蒂主导设计和底盘调校。玛莎拉蒂还将探索使用尊界的销售网络，现有玛莎拉蒂车型继续以原品牌销售。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>部分 NAND 闪存晶圆现货价一周下跌约两成</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">部分-NAND-闪存晶圆现货价一周下跌约两成</guid>
+      <title>铠侠超越美光，升至全球 NAND 闪存营收第三</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">铠侠超越美光，升至全球-NAND-闪存营收第三</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861130031-4.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947069069-6.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            集邦咨询 12 月 9 日公布现货行情。以 12 月 7 日报价计，512Gb TLC NAND 晶圆现货均价一周下跌 20.46%，降至 10.069 美元。
+            Counterpoint 公布了 2026 年第三季度全球 NAND 闪存的营收份额。三星以 28% 居首，SK 海力士以 19% 排第二。受苹果季节性需求带动，铠侠的份额由上一季度的 14% 升至 15%，超过了从 15% 降至 14% 的美光。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            集邦称，部分交易商面临流动性压力，需要出售库存回笼资金。模组厂和分销商也在去库存，而终端需求偏弱，买家放缓了采购。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            内存颗粒也在回调。截至 12 月 8 日，主流 DDR4 1Gx8 3200MT/s 颗粒现货均价从前一周的 41.57 美元降至 40.80 美元，下跌 1.85%。此前相对坚挺的 DDR5 现货价也出现小幅回落，集邦称年末盘点期间，买家倾向于先消化已有的内存库存。
+            长江存储以 13% 排第五，比上一季度低 1 个百分点。Counterpoint 将下滑归因于出货受限，以及企业级 SSD 在其产品组合中的占比较低。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Spotify 裁员约 400 人，拟关闭荷兰办公室</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Spotify-裁员约-400-人，拟关闭荷兰办公室</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Spotify 两位联席 CEO 在 12 月 9 日发给员工的信中宣布，公司将裁减约 400 人，约占员工总数的 5%。另有部分国家的调整提案仍需与职工委员会协商，可能在 2027 年影响约 250 个岗位。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Spotify 计划把研发团队集中到更少的地点，提议关闭荷兰办公室并缩减德国的工程团队。两地的区域团队将继续为当地听众和创作者提供服务。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Spotify 将向离职员工支付至年底的正常薪资，此后按当地要求等因素发放遣散费，公司给出的平均补偿为七个月。另外，从明年 1 月开始，两位联席 CEO 将主持新设的领导团队，负责长期战略和人才等问题，原有高管团队转向日常运营与跨部门协调。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>三星官宣史上最大收购，拟斥资 145 亿美元收购数据中心冷却商 Modexus</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">三星官宣史上最大收购，拟斥资-145-亿美元收购数据中心冷却商-Modexus</guid>
+      <title>蔚来在全国建成 1 万座充换电站</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">蔚来在全国建成-1-万座充换电站</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861133156-5.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947071542-7.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            三星电子 12 月 9 日宣布签署协议，拟以约 145 亿美元的股权对价收购 Modexus Solutions 全部股份。若交易完成，规模将超过三星此前收购哈曼国际的交易，
-           &lt;/span&gt;
-&lt;strong&gt;
-            创下公司并购纪录
-           &lt;/strong&gt;
-&lt;span&gt;
-            。
+            蔚来能源 12 月 10 日发布的网络图显示，蔚来已在国内建成 1 万座充换电站，其中包括 4346 座换电站和 5654 座充电站。换电站里有 1093 座位于高速公路沿线，充电站共配备 33053 根充电桩。蔚来累计已提供超过 1.3 亿次换电服务。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            这家美国公司提供冷水机组、风冷和液冷系统，客户包括北美大型云服务商和数据中心运营商。 按 Modexus 披露的协议，三星将以每股 267.35 美元的现金价格收购。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            三星计划让 Modexus 作为独立运营的全资子公司。三星称，Modexus 在北美的制造能力、冷却产品和数据中心客户，可与集团在欧洲的 FläktGroup 形成互补。三星电子将商用暖通空调和数据中心制冷作为消费设备部门拓展的业务。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            交易已获双方董事会批准，预计在 2027 年年中完成，仍需取得监管批准，并须获得代表至少三分之二有表决权流通普通股的股东批准。
+            两天前，蔚来宣布打通第 98 条加电风景线 G317 川藏北线。这条线路从成都到拉萨，全长 2422 公里，沿途布有 22 座充换电站。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>三季度全球人形机器人出货超 1.6 万台，服务场景贡献主要增量</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">三季度全球人形机器人出货超-1.6-万台，服务场景贡献主要增量</guid>
+      <title>本田任命四竈真人为下一任 CEO，曾负责软件定义汽车研发</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">本田任命四竈真人为下一任-CEO，曾负责软件定义汽车研发</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861137411-6.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947080768-8.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Counterpoint Research 于 12 月 3 日发布的报告估算，2026 年第三季度全球人形机器人出货超过 1.6 万台，前三季度累计超过 3.8 万台。智元、宇树和优必选位列三季度前三，份额分别为 28.8%、26.1% 和 19.8%。
+            本田昨日宣布，现任董事兼首席转型官四竈真人将于 2027 年 4 月 1 日接任社长兼全球 CEO。自 2021 年起担任社长的三部敏宏同日转任会长。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            报告称，主题乐园、零售门店和公共场所的服务、接待及导览应用贡献了当季大部分出货增量。优必选的新系列主要用于接待、展览和导览，与面向汽车及电子制造的 Walker S 系列分工。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            各公司的落地场景有所不同。宇树的 G1 仍是其出货主力，多用于科研、教育与娱乐。银河通用与美团合作的智慧药房项目已从试点转入门店常态运营。
+            四竈真人于 2002 年加入本田，从发动机研发转入自动驾驶业务，参与推动本田的 L3 级自动驾驶技术于 2021 年实现商用，之后负责软件定义汽车研发。他在今年 6 月出任董事兼首席转型官，目前还主管企业战略。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>抖音整治 AI 仿冒带货，今年处置超 277 万条 AI 侵权内容</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">抖音整治-AI-仿冒带货，今年处置超-277-万条-AI-侵权内容</guid>
+      <title>百度首次现金分红，总额约 1.5 亿美元</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">百度首次现金分红，总额约-1.5-亿美元</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861141460-7.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947082322-9.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            抖音发布 AI 仿冒侵权治理公告，称今年累计处置各类 AI 侵权违规短视频和图集超 277 万条，受理第三方举报 12.5 万条。专项治理针对用 AI 伪造公众人物肖像、假冒家属和虚构人物关系带货等行为。
+            百度公告显示，公司董事会 12 月 10 日批准派发公司首笔现金股息，资金来自资产负债表上的盈余现金。公司表示，将继续按股息政策评估分派安排，目标是定期回报股东。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            抖音披露，在一起假冒已故音乐人家属的案例中，平台在家属辟谣后持续排查，累计处置超 1 万条相关视频，永久关闭 418 个违规账号的电商权限。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            符合条件的创作者可以在抖音安全中心开通「肖像保护」，授权平台主动处理冒用本人肖像的带货短视频，也可以将合作商家或达人加入授权名单。
+            普通股每股派息 0.055 美元，美国存托股每股派息 0.440 美元。每股美国存托股代表八股 A 类普通股。股息将以美元支付给 12 月 31 日当地营业时间结束时登记在册的普通股及美国存托股持有人。普通股预计于明年 1 月 29 日派息，美国存托股预计于明年 2 月 3 日前后派息。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google 将首次在自家实验室之外部署量子计算机</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Google-将首次在自家实验室之外部署量子计算机</guid>
+      <title>腾讯拟追加投资育碧 4.48 亿欧元，增持旗下核心工作室</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">腾讯拟追加投资育碧-4.48-亿欧元，增持旗下核心工作室</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861146972-8.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947090371-10.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Google Quantum AI 12 月 9 日宣布与麻省理工学院（MIT）达成首份量子计算机商业现场部署协议。Google 将在 MIT 位于马萨诸塞州剑桥市的新量子系统实验室安装、运营和维护一套专用系统。实验室计划于 2028 年开放。
+            育碧宣布已与腾讯签署有约束力的投资协议。协议同时涉及育碧母公司和 Vantage Studios，后者负责《刺客信条》《孤岛惊魂》和《彩虹六号》等系列。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            机器将搭载交付时 Google 可提供的最新超导量子处理器，后续可升级硬件。MIT 研究人员可在校内直接使用设备，研究量子纠错、测试新算法，以及模拟量子材料和分子动力学。实验室也将向波士顿地区符合条件的研究人员开放使用机会。
+            腾讯将以 1.75 亿欧元认购 Vantage Studios 新股，并认购其同等金额的可转债，另外还将认购育碧母公司发行的 9800 万欧元可转债。交易完成后，腾讯持有 Vantage Studios 的股权及投票权将升至 29.56%，工作室可转债全部转换后将达 32.53%。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            三笔投资计划在同一天交割，仍需完成相关监管审查。育碧将这笔投资用于增强流动性，并应对即将到期的债务。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenAI 披露推理能耗，7 月单次请求耗电中位数为 0.33 瓦时</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">OpenAI-披露推理能耗，7-月单次请求耗电中位数为-0.33-瓦时</guid>
+      <title>AI 公司 Magic 转向安全研究，裁员约三分之一</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">AI-公司-Magic-转向安全研究，裁员约三分之一</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861153094-9.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947098462-11.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            OpenAI 公布了对 ChatGPT 和 Codex 推理资源消耗的测算。以今年 7 月的请求为样本，单次请求耗电量的中位数为 0.33 瓦时，数据中心现场耗水量的中位数为 0.002 毫升。一次简单的文本问答可能只调用一次模型，生成图片、处理音频或调用工具的请求则可能涉及多次推理。
+            AI 公司 Magic 宣布停止追赶最前沿的模型能力，将研究重点转向 AI 对齐与技术安全，并发起名为 Longrun 的研究计划。据 Business Insider 对联合创始人埃里克·斯坦伯格的采访，Magic 已裁减约三分之一的员工，部分员工也选择自愿离职。公司为离职者提供六个月的补偿和医疗保障，并为留任的机器学习研究人员开设转岗计划。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            研究团队抽取了当月 0.1% 的 ChatGPT 和 Codex 请求，将每小时的 GPU 耗电数据与三家云服务商的数据中心记录结合。这些云服务商的数据覆盖了 OpenAI 超过四分之一的推理算力。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            单次请求平均耗电为 2.9 瓦时，高于中位数。报告指出，处理时间较长、消耗更多 Token 的请求拉高了平均值。研究团队另按美国电网估算发电环节的用水，单次请求对应的中位数为 0.91 毫升。
+            Longrun 打算组织多个小团队共享算力和研究基础设施。团队希望改进模型的训练方法，减少模型为拿高分而钻评分规则空子的情况，并计划与 Apollo Research 合作。Magic 则将向企业非独家授权部分技术，并把原来用于自家模型训练的 GPU 集群管理工具对外提供，以支持后续研究。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenAI 与马自达公布汽车设计试验，用 AI 模拟碰撞和气流</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">OpenAI-与马自达公布汽车设计试验，用-AI-模拟碰撞和气流</guid>
+      <title>💡 萤火虫总裁金舸：提前进入中国市场救了品牌</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">💡-萤火虫总裁金舸：提前进入中国市场救了品牌</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861170826-10.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947103884-12.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            OpenAI 12 月 9 日披露了与马自达的两项设计试验。双方让 AI 模型 Astra 反复调整保险杠后方吸能盒的形状，并模拟部件在碰撞中的变形。OpenAI 称，在峰值传力相同的模拟条件下，新设计比作为起点的长方盒更轻，吸收的能量接近后者两倍。
+            蔚来旗下萤火虫总裁金舸在《晚点 Auto》12 月 10 日刊发的采访中说，团队最关键的决定是在 2023 年推动萤火虫提前进入中国市场。中国原本不在首发清单里。他预计中欧贸易摩擦会削弱小车的出口竞争力，后来欧盟加征关税也改变了这款车在欧洲原定的价格定位。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            另一组试验调整了连接进气格栅与发动机盖的面板。Astra 在约 24 小时内测试了几十种方案，找到一个能把车头局部总压亏损降低 12.8% 的形状。马自达随后做了精度更高的整车模拟，发现改变后的气流绕到车尾，令整车阻力反而上升。
+            金舸说，转向中国市场也改变了车本身：欧版原先没有电动尾门和大天窗，中国版都加上了。团队还加装了四颗摄像头，用于补齐行车记录和守卫模式等功能。欧洲市场则保留了当地实际需要的交流充电口。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            团队随后以 2017 款马自达 CX-5 为基础，将车身不同区域分给多个智能体，并通过共享看板交换试验结果。一组方案把修改后的尾翼和后角设计与车头、车轮改动结合。经更长时间的模拟，该方案的整车阻力估计比基准车型低 9.3%。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>腾讯签约再投育碧 4.48 亿欧元，将增持《刺客信条》所在工作室</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">腾讯签约再投育碧-4.48-亿欧元，将增持《刺客信条》所在工作室</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861175793-11.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            育碧 12 月 9 日宣布，已与腾讯签署一项有约束力的投资协议，金额为 4.48 亿欧元。资金将通过增资和可转换债券注入，其中两部分投向管理《刺客信条》《孤岛惊魂》和《彩虹六号》的 Vantage Studios，另一部分是育碧发行的可转换债券。
+            在销售和服务上，金舸说，萤火虫放弃单独建站，与蔚来共用门店、售后和换电网络，团队也保持精简。他把租电方案看作销量爬坡的加速器，称方案推出后，一批积压订单很快转为锁单。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            按协议，增资完成后，腾讯在 Vantage Studios 的持股将升至 29.56%。若该工作室发行的可转债全部转股，腾讯的持股比例可升至 32.53%。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            育碧将继续控制 Vantage Studios，并拟用这笔融资偿债。双方还将修改股东协议，把育碧须保持多数股权及表决权的期限从上次交易完成后两年延长至四年。公司称，这项交易是再融资计划的第一部分，仍需经过适用的监管审查。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>惠州强流重离子加速器通过国家验收，将向全球开放机时</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">惠州强流重离子加速器通过国家验收，将向全球开放机时</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861181366-12.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            12 月 9 日，位于广东惠州的强流重离子加速器装置（HIAF）通过国家验收，正式投入运行。据央视新闻报道，这是目前世界上脉冲流强最高的大型全离子加速器。装置从 2018 年底开建，去年 10 月实现束流全线贯通，今年 7 月通过工艺验收并进入试运行。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            装置能够加速从氢到铀的所有种类离子，可用于探索原子核能够稳定存在的边界，以及宇宙中重元素的起源。中国科学院近代物理研究所表示，装置将向全球科研团队开放机时申请。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>💡 纳德拉谈团队的心理安全感：管理者可以先承认自己也会犯错</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">💡-纳德拉谈团队的心理安全感：管理者可以先承认自己也会犯错</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861183828-13.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            据《商业内幕》12 月 8 日刊发的文章，微软 CEO 萨蒂亚·纳德拉（Satya Nadella）曾在 2022 年沃顿商学院未来工作大会上谈到，管理者越资深，越需要营造心理安全感，让团队成员可以提出问题、表达顾虑和承认错误，无须担心因此受罚。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            纳德拉提出的一个做法，是领导者主动承认自己也可能犯错。他认为，管理者愿意说出自己的不足，团队成员也会更有信心开口。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            他在与沃顿商学院教授亚当·格兰特的对谈中举例，自己收到一封明显有错误的邮件时，也会有严厉回信的冲动。但那样只会让对方更紧张。他会提醒自己先找出导致出错的流程或制度问题，再协助对方纠正。他主张把这种处理方式变成团队的日常做法，让员工第一次承认失误时就能得到支持。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            《商业内幕》另外援引了一项 2024 年发表的医护人员研究。自评心理安全感较高的受访者报告的职业倦怠程度较低，在高压时期也更愿意留在原单位。
+            金舸认为，月销过万属于现阶段的高点，品牌在供应链谈判和转化潜在用户时会更有底气。他对明年车市整体持谨慎判断，预计萤火虫仍能温和增长，年销量可以期待超过 8 万辆，增幅会低于今年。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;新产品&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/hao_chan_pin.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>大疆推出 Osmo Pocket 4P 增距镜，装上后可实现 5 倍光学变焦</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">大疆推出-Osmo-Pocket-4P-增距镜，装上后可实现-5-倍光学变焦</guid>
+      <title>豆包工作向通过认证的教师赠送六个月会员</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">豆包工作向通过认证的教师赠送六个月会员</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861190232-14.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947106456-13.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            大疆昨日发布 Osmo Pocket 4P 增距镜，售价 299 元，已在大疆官方商城、京东、天猫、抖音及线下授权体验店开售。
+            豆包工作开放了教师专属会员申领。教师在活动页登录豆包或飞书账号并提交教师资质证明，审核通过后，六个月的会员权益会发到认证账号。申请截止日期为 2027 年 1 月 31 日。豆包在公告中将这套权益标为价值 1000 元。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            增距镜重 11.75 克，以卡扣固定在远摄镜头前。它提供 1.7 倍光学增距，搭配 Osmo Pocket 4P 可实现 5 倍光学变焦和 10 倍无损变焦，叠加数字变焦最高可放大至 30 倍。增距镜装上后不会挡住广角镜头，拍摄时可以直接在广角和远摄之间切换。
+            权益可在电脑端豆包工作的「教师工作台」使用，覆盖课件制作、组卷和学情分析，也包含通过 Seedance 生成视频、通过 Seedream 生成图片的创作额度。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>昆仑万维推出 SkyAudio，可替换一句台词并保留背景音乐</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">昆仑万维推出-SkyAudio，可替换一句台词并保留背景音乐</guid>
+      <title>三星与 Google 合作的 Gemini 眼镜开始发售</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">三星与-Google-合作的-Gemini-眼镜开始发售</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861194460-15.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947108506-14.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            昆仑万维旗下 Skywork AI 推出音频模型 SkyAudio-V1，将声音理解、生成和编辑集中到同一个模型中。它可以听写对白和歌词，识别一段录音中的乐器或环境声，也可以按文字指令生成 3 秒至 5 分钟的音频。
+            三星和 Google 合作开发的智能眼镜于 12 月 10 日在韩国开售。韩国市场推出 Gentle Monster 系列，美国市场按当地时间同日开售 Gentle Monster 和 Warby Parker 两个系列。美国 Warby Parker 系列 395 美元起，Gentle Monster 系列售价为 449 美元至 489 美元。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            编辑现有录音时，用户可以指定一名说话者或一段时间。例如，替换一句对白，同时保留说话者的音色和原有配乐。语音生成覆盖 400 多种语言和 26 种中文方言。模型通过 Mureka 平台提供 API，团队同时发布了含 2220 个请求的音频编辑评测集，分别评估指令执行和原有声音的保留程度。
+            两套眼镜采用无屏设计，配有 1200 万像素相机、开放式扬声器和四麦克风阵列。佩戴者可以让 Gemini 识别眼前的物体，也能听取 Google 地图的逐向导航指引。按三星的混合使用测试，眼镜单次充电最长可用 9 小时。镜框外侧的指示灯会在拍摄时亮起，灯被遮挡或故障时，相机拍摄功能会停用。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>文远知行发布 GENESIS 2.0，可为自动驾驶生成多种模拟路况</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">文远知行发布-GENESIS-2.0，可为自动驾驶生成多种模拟路况</guid>
+      <title>开发商确认《捣蛋鹅》已从 Xbox 商店下架</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">开发商确认《捣蛋鹅》已从-Xbox-商店下架</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861195366-16.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947110954-15.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            文远知行发布新版世界模型 GENESIS 2.0，用于 L4 自动驾驶出租车及 L2++、L3 辅助驾驶系统的训练和测试。工程师可以调整车速、行人出现时机、天气和路面条件。例如让同一段路上的行人提前一秒出现，再比较车辆的反应。
+            《捣蛋鹅》开发商 House House 向 The Verge 确认，工作室主动将这款游戏从 Xbox 商店下架，以响应巴勒斯坦主导的 BDS 抵制运动对 Xbox 的抵制。House House 表示，将把自 Xbox 被列为该运动优先抵制对象后，这款游戏在 Xbox 上取得的收入捐给 BDS。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            模型也可根据车辆图片或文字描述生成难以实地采集的场景，再按车载传感器的配置生成摄像头和激光雷达数据。生成的场景也可用于验证更新后的系统是否保留此前通过测试的能力。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            文远知行称，借助这套模拟环境，L4 系统适配新城市所需时间最快可从 8 至 10 个月缩短至 3 至 4 个月。
+            House House 此前也决定让合作冒险游戏《Big Walk》跳过 Xbox。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>腾讯混元上线 3D 低模工具，可由概念图生成网格模型</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">腾讯混元上线-3D-低模工具，可由概念图生成网格模型</guid>
+      <title>Google AI Ultra 试点接入 OpenClaw 等七款第三方工具</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Google-AI-Ultra-试点接入-OpenClaw-等七款第三方工具</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947115263-16.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Google 开始试点让 AI Ultra 个人订阅者在七款指定的第三方工具中调用 Gemini 4 等模型，包括 OpenClaw、OpenCode 和 Amp。用户在工具内连接 Google 账号后即可使用专属月度额度，原有的 Antigravity、Gemini 应用和 Google AI Studio 额度不受影响。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            试点持续至 2027 年 1 月 9 日，适用于使用个人 Google 账号的 Ultra 订阅者与家庭套餐管理员。Google 在这项试点中不额外收费，第三方工具的托管或其他可选功能可以另行收费。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            本次试点提供面向复杂任务的 Gemini 4 Carbon、偏重速度的 Gemini 4 Neon 等模型。套餐共享成员和 Workspace 账号不在试点范围内。专属额度用完后，用户可以改用自己的 Gemini API 密钥。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Zorin OS 18.2 上线，能识别更多 Windows 软件安装包</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Zorin-OS-18.2-上线，能识别更多-Windows-软件安装包</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947117875-17.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Linux 发行版 Zorin OS 推出 18.2 版本。开发团队扩大了 Windows 安装包识别库，现在可以识别 430 多款应用。用户打开安装包时，系统可以提示该软件的原生版本或可用替代品。选择直接运行 Windows 应用时，新版本使用 Wine 11。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Zorin OS 18.2 同时加入一批可替换专有字体的开源字体。它们尽量保留原字体的字宽和排版尺寸，以减少跨系统打开文档时的换行变化。Zorin 团队称，18 系列累计下载超过 600 万次，其中 74% 来自 Windows 设备。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            新版采用 Linux 7 内核，扩展了对多款掌机、AMD 及英特尔处理器和部分 Wi‑Fi 7 芯片的支持。项目方计划为该版本提供更新和安全补丁至 2029 年 6 月。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>奔驰首款纯电 AMG C 级发布，零百加速 3.2 秒</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">奔驰首款纯电-AMG-C-级发布，零百加速-3.2-秒</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947123921-18.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            梅赛德斯-AMG 发布首款纯电 C 级性能轿车 C 53 4MATIC electric。双电机峰值功率 500kW，持续功率 310kW，0 至 100km/h 加速用时 3.2 秒。车辆采用 800V 架构，电池可用容量为 94kWh，最高 WLTP 续航 666 公里。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            日常巡航所需动力较低时，车辆可断开前轴电机，改由后轮驱动。后轴配有两挡变速箱，分别服务于加速和高速行驶。切换至 AMGFORCE Sport+ 驾驶模式后，车辆还会模拟换挡时的动力中断，并播放随加速和收油变化的六缸声浪。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            纯电 AMG C 53 在德国的含税起售价为 81991 欧元。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>苹果被曝筹备四款高端 iPhone，Pro 和 Pro Max 都有曲屏与直屏版</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">苹果被曝筹备四款高端-iPhone，Pro-和-Pro-Max-都有曲屏与直屏版</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            腾讯混元推出 Hy3D PolyGen 3.0。用户可在混元 3D Studio 上传一张角色概念图，生成面数较少的 3D 网格，也可以上传已有的高精度模型，按目标面数重新整理网格。
+            据韩国《电子新闻》援引供应链消息，苹果正在开发四款高端 iPhone，目标是 2027 年下半年推出。Pro 和 Pro Max 据称各有两种设计：一种保留现有直屏形态，另一种让屏幕上下左右四边弯折，以缩窄正面边框。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            两种输入分别对应角色概念设计和现有模型精简。腾讯云文档列出了面数、输出格式和拓扑类型等可选项。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            新版同时提供旗舰版和快速版。腾讯称，快速版最快 15 秒生成，可用于快速比较多个造型方案。旗舰版最高支持 6 万面，可用于制作需要保留更多结构细节的资产。腾讯云文档显示，图生低模接口支持输出三角面或四边面，可导出 FBX、OBJ 和 GLB 文件。
+            报道指两种设计下的 Pro 均为 6.27 英寸，Pro Max 均为 6.86 英寸。三星显示和 LG 显示正在开发四边弯折的 OLED 面板，预计为采用该设计的机型供货。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>微信详解统一训练框架 GCore，已用于搜一搜、小微和小程序</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">微信详解统一训练框架-GCore，已用于搜一搜、小微和小程序</guid>
+      <title>千问发布 Qwen-SVG，可把画面、动画、字幕和声音写进同一份代码</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">千问发布-Qwen-SVG，可把画面、动画、字幕和声音写进同一份代码</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947127782-19.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            阿里千问团队公开了 Qwen-SVG 的技术报告和演示。团队让模型直接生成一份 SVG 代码，用路径和渐变绘制画面，用带时间信息的变换控制动作，把对白字幕和声音也写入同一个文件。浏览器负责渲染，JavaScript 负责解码音频。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            团队用哆啦 A 梦端茶的片段演示了这套方法：杯子和角色由矢量路径绘制，抬杯动作由代码控制，字幕和配音随动作播放。展示页也列出了静态图像、矢量动画和程序化声音的单项示例。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>亚马逊计划明年起推出搭载 Alexa 的便携 AI 设备</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">亚马逊计划明年起推出搭载-Alexa-的便携-AI-设备</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            微信 AI 发文介绍其内部统一大模型训练框架 GCore。搜一搜 AI 问答的混排主模型通过这套框架完成后训练，小微用它训练语音识别等能力，小程序小工具也用它迭代强化学习算法。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            GCore 把算法编排、模型计算和硬件适配拆成独立层。业务团队接入新模型时可以保留原有训练循环，图像生成业务也已用同一套训练脚本支持不同设备。发生机器故障时，框架会与微信算力平台联动诊断和换机，再从最近保存的训练状态继续运行。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            这套框架还用于协调训练和在线服务的资源。在线推理需求上升时，训练作业先保存状态，让出部分算力，需求回落后再扩容续训。微信此前已将其中支持强化学习和多模态训练的项目以 WeChat-YATT 名义开源。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>银河通用揭晓新一代全尺寸人形机器人</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">银河通用揭晓新一代全尺寸人形机器人</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861198082-17.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            银河通用在 12 月 9 日的全球生态大会上首次展示新一代全尺寸人形机器人，并公开银河星仔 Galbot ET1 的技术进展。公司同场推出新一代银河太空舱，发布面向智慧零售、具身医疗、安防巡检和教育科研的解决方案。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            银河通用在会上披露，其工业机器人已落地 500 个工业场景，累计全自主作业时长达 100 万小时。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>柯达恢复生产缩微胶片，称按档案标准保存可达 500 年</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">柯达恢复生产缩微胶片，称按档案标准保存可达-500-年</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861200932-18.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            柯达于当地时间 12 月 8 日宣布恢复生产缩微胶片，主要面向图书馆、大学和政府机构。首批 8 款产品涵盖拍摄底片、复制胶片和文档归档胶片，提供 16mm 和 35mm 规格，明年起由英国档案设备商 Genus 在全球独家经销。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            新胶片采用明胶银乳剂和聚酯片基。柯达称，按档案标准冲洗和储存，胶片可保存 500 年。机构可用数字副本做日常检索，把重要文档另存一份离线胶片。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>《Pokémon Pokopia》第二弹扩展内容上线，可给宝可梦搭配饰品</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">《Pokémon-Pokopia》第二弹扩展内容上线，可给宝可梦搭配饰品</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861211448-19.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            《Pokémon Pokopia》扩展票的第二弹内容于 12 月 9 日登陆 Switch 2。这次更新加入墨镜、领结和仙子伊布风格的缎带等饰品，玩家可以给百变怪和其他宝可梦搭配造型，再布置房间、拍照给爱好时尚的霜奶仙看。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            新内容还加入了家具和可结识的宝可梦，沿用本篇游戏的存档。玩家要先完成枯萎荒地的环境升级、宝可梦中心重建，以及飘飘球的找玩偶任务，才能开始玩第二弹扩展内容。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Rivian 公布无人出租车 D2，计划 2028 年接入 Uber</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Rivian-公布无人出租车-D2，计划-2028-年接入-Uber</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861216522-20.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            据 TechCrunch 报道，Rivian 昨日公布了基于 R2 SUV 开发的无人出租车 D2，计划在 2028 年通过 Uber 提供服务。旧金山和迈阿密是首批目标城市。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Rivian 还计划从下周开始，向部分受邀用户开放点到点辅助驾驶。驾驶员输入目的地后，车辆可在导航途中处理转弯、红绿灯和路口，驾驶员仍需全程留意路况并随时接管。Rivian 称，这套功能在美国多个城市完成测试，公司由此达成与 Uber 合作的第二个里程碑。按此前披露的安排，这对应 Uber 的下一笔 2.5 亿美元投资。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Claude 上线 Explore，可直接复用同事制作的小工具</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Claude-上线-Explore，可直接复用同事制作的小工具</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861220720-21.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Anthropic 12 月 9 日为 Claude 推出 Explore。Team 和 Enterprise 用户可从侧栏找到同事向组织分享的 Artifacts，例如排班表和任务追踪器，直接使用，或复制一份再交给 Claude 修改。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Anthropic 还开设了独立的公开页面，首批展示员工及受邀创作者的作品，包括团队联署卡片和把 Slack 表扬变成花园的小工具。访客无需登录即可浏览，制作自己的版本需要 Claude 账号。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            组织内的 Explore 对 Team 默认开启，Enterprise 须由所有者启用。工具的作者可以将作品移出 Explore，管理员也可以下架不适合在组织内展示的工具。公开页面和公开个人主页暂未在欧盟及英国开放。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>《雷顿教授与蒸汽新世界》发售，雷顿和卢克重聚破解蒸汽小镇谜题</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">《雷顿教授与蒸汽新世界》发售，雷顿和卢克重聚破解蒸汽小镇谜题</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861225543-22.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            LEVEL5 的解谜冒险游戏《雷顿教授与蒸汽新世界》于 12 月 10 日发售，发行平台包括 Switch、Switch 2、PS5 和 Steam。故事发生在《雷顿教授与最后的时间旅行》一年后。卢克搬到美国的蒸汽小镇，当地因蒸汽技术兴盛，他也成了小有名气的侦探。雷顿收到卢克的信后前往小镇，两人一起调查当地的怪事。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            新作的谜题由日本益智内容团队 QuizKnock 参与制作，主题曲由久石让作曲、幾田莉拉演唱。游戏支持简体中文配音。开发商计划在发售后每天追加谜题，持续一年以上。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Google 向全球企业分批开放 Gemini 智能体，可把重复工作交给「数字同事」</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Google-向全球企业分批开放-Gemini-智能体，可把重复工作交给「数字同事」</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861236948-23.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Google 昨日开始在全球分批推出企业版 Gemini 智能体，先覆盖网页端和移动端，原生桌面应用也在计划中。新自助注册的 Google Workspace 客户将逐步获得访问权限，现有客户会在未来数周陆续收到更新。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            在 Gmail 的 AI Inbox 中，员工可以让 Gemini 草拟回复、汇总数据到 Sheets，或在授权后协调日程。智能体还可连接 Jira、Microsoft 365、Salesforce 和 Slack 等外部工具。在可用模型上，管理员可选用 Anthropic 的 Claude Opus 5.5 和 Sonnet 5.5，OpenAI 模型计划下周以预览形式接入。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Google 也开始预览名为「minis」的专用智能体，可设定它定期整理销售报告或跟进新员工入职。团队版率先开放预览，拥有独立的 Workspace 账号，可沿用企业配置的权限。
+            据彭博社报道，亚马逊设备与 Alexa 业务负责人帕诺斯·帕奈在《Power On》节目中表示，亚马逊计划从 2027 年开始推出便携 AI 设备，并在此后数年拓展多种硬件形态。帕奈说，他希望把 Alexa 在家用设备上的推理和代办任务能力带到用户随身携带的设备上。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;新消费&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/pin_pai.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>无印良品叫停本轮门店服务检查，将重评迎宾等考核标准</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">无印良品叫停本轮门店服务检查，将重评迎宾等考核标准</guid>
+      <title>IGN 年度游戏颁给《GTA 6》，《鬼武者 剑之道》获最佳动作游戏</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">IGN-年度游戏颁给《GTA-6》，《鬼武者-剑之道》获最佳动作游戏</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861240053-24.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947131789-20.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            据界面新闻报道，无印良品公关团队昨日确认，已叫停本轮顾客满意度服务检查，并将重新评估检查内容和标准。此前，有顾客反映在部分门店短时间内被多次问候，也有店员提到，检查涉及主动递购物篮和试衣间话术。
+            IGN 公布 2026 年游戏评选结果。《GTA 6》同时获得年度最佳游戏和最佳动作冒险游戏。《影之刃零》入围的最佳动作游戏奖项由卡普空的《鬼武者 剑之道》拿下。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            无印良品此前向中国新闻网回应称，个别门店执行中出现偏差，网上反馈集中的服务行为已取消。对于网传「不喊欢迎光临会被罚款、辞退」，品牌称内部核查后确认相关说法不实，并表示后续会核查个别门店是否采取了不合理措施。
+            任天堂的《塞尔达传说 时之笛》重制版则获得最佳平台独占游戏和最佳重制或复刻游戏，《火焰之纹章 万缕千丝》获最佳策略或模拟游戏。卡普空另有两部作品获奖，《生化危机 安魂曲》获最佳恐怖游戏，《识质存在》获最佳射击游戏。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Omdia：可穿戴腕带设备出货回升，无屏手环推高基础手环均价</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">Omdia：可穿戴腕带设备出货回升，无屏手环推高基础手环均价</guid>
+      <title>小红书发布年度关键词「手搓」，相关内容年观看量超 70 亿次</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">小红书发布年度关键词「手搓」，相关内容年观看量超-70-亿次</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861242237-25.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947138606-21.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Omdia 发布的第三季度数据显示，2026 年第三季度，全球可穿戴腕带设备出货量为 5620 万台，同比增长 2.9%，结束了前一季度的下滑。基础手环和智能手表的平均售价分别升至 64 美元和 434 美元，均创各自品类新高。
+            小红书将「手搓」选为 2026 年度关键词。平台公布的数据显示，小红书上的相关作品累计达 400 万件。今年这类内容的总观看量超过 70 亿次，为 2025 年的 4.2 倍。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            无屏手环首次占基础手环出货量的 20%，其中 Google Fitbit Air 出货 110 万台，居无屏手环首位。这个细分品类的均价为 128 美元，拉高了基础手环整体均价。同期基础手表占可穿戴腕带设备总出货量的 45%，出货量同比增长 4.6%。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Omdia 也观察到，苹果新款 Apple Watch Series 和 Ultra 的起售价维持原位，但更多消费者选购高端型号，拉高了苹果智能手表的平均售价。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>美团回应网传骑手超时扣款：没有扣总收入 0.25% 的规则</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">美团回应网传骑手超时扣款：没有扣总收入-0.25%-的规则</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            一名微博博主发帖称，外卖平台取消单笔超时扣款后，改按骑手总收入的 0.25% 扣款。第 1 眼 TV-华龙网向美团核实后报道，美团回应称，平台没有这一扣款规则，也不会因配送超时扣减骑手收入。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            根据美团此前公布的规则，骑手起始积分为 12 分，正常配送加分、超时扣分。积分较低时，平台会下调可同时接单的上限。骑手正常跑单或参加培训后可加回积分。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            等红灯也有单独的计时规则。华龙网援引美团规则说明，在接入交管信号的试点地区，系统可按骑手实际等待红灯的时间自动补时。
+            小红书用这个词描述亲手做出自己想要的东西。平台相关负责人表示，AI 和 3D 打印也可以是创作工具，「手搓」强调的是创作者亲自参与制作。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;好看的&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/hao_kan_de.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>《流浪地球 3》公开首支正片片段，杨紫琼亮相</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">《流浪地球-3》公开首支正片片段，杨紫琼亮相</guid>
+      <title>圣丹斯公布迁址后首届片单，《天线宝宝》纪录片将首映</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">圣丹斯公布迁址后首届片单，《天线宝宝》纪录片将首映</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861246603-26.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947145268-22.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            12 月 9 日，电影《流浪地球 3》公开时长 5 分 55 秒的首支正片片段「蚂蚁」。故事从 2066 年的南极屏蔽区展开，杨紫琼饰演的陈敏萱与朱颜曼滋饰演的郝晓晞等人登场，谈及「感官投影」和「丘脑」等新设定。影片定档 2027 年大年初一在中国内地上映。
+            圣丹斯电影节公布 2027 年片单，包括 107 部长片和 9 部剧集作品。电影节将于 1 月 21 日至 31 日在美国科罗拉多州博尔德举行，这是电影节迁出犹他州后的首届。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            同日，ROG 玩家国度宣布成为影片的电脑行业战略合作伙伴，为美术组提供拍摄期所需的硬件和算力。上一部《流浪地球 2》中，ROG 的双屏笔记本曾以道具身份出镜，用于连接水下根服务器。
+            《天线宝宝》纪录片《Time For Teletubbies》将在电影节全球首映。导演杰里米·西蒙斯通过原班主创、演员访谈和重新发现的幕后素材，回看这部幼儿节目如何在争议中走红。片单还包括聚焦《音乐之声》主演朱莉·安德鲁斯演艺生涯的《Our Julie》，以及追溯设计师卡尔文·克莱因职业经历的《Calvin Klein: Inside Out》。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            片方也宣布，华为终端成为影片的手机行业独家合作伙伴。
+            这届电影节的评审团奖和观众奖将于 1 月 29 日颁发，短片片单将于 12 月 14 日另行公布。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>《影之刃零》创意监制甄子丹将担任 TGA 颁奖嘉宾</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">《影之刃零》创意监制甄子丹将担任-TGA-颁奖嘉宾</guid>
+      <title>柏林电影节提前公布 13 部作品，披头士题材剧集入选</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">柏林电影节提前公布-13-部作品，披头士题材剧集入选</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861248008-27.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947150728-23.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            The Game Awards 宣布，甄子丹将作为颁奖嘉宾出席今年的 TGA。他担任创意监制的国产动作游戏《影之刃零》入围本届年度游戏奖。他还为游戏角色魔渊完成了动作和面部捕捉表演。
+            据 Deadline 报道，第 77 届柏林国际电影节 12 月 10 日公布 13 部入选作品。其中，安东尼·霍普金斯和海伦娜·伯翰·卡特主演的《The Housekeeper》将亮相特别展映。影片取材于达芙妮·杜穆里埃的生平和小说《蝴蝶梦》的创作背景，由理查德·艾尔执导。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            本届 TGA 在洛杉矶举行，北京时间 12 月 11 日上午 8:30 开始直播。中国内地观众可以在哔哩哔哩、抖音、微博、视频号等平台观看。
+            特别剧集单元将展映《Hamburg Days》，讲述披头士乐队早年在德国汉堡逐渐形成音乐风格的经历。电影节还宣布新增面向不同年龄观众的 Generation Premieres 单元，首部入选作品是德国导演康斯坦策·克劳埃的成长片《Superbusen》。本届电影节将于明年 2 月 10 日至 21 日举行。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>《刺猬索尼克 4》发布正式预告，艾咪加入索尼克迎战金属索尼克</title>
-      <pubDate>Thu, 10 Dec 2026 17:55:39 +0000</pubDate>
-      <guid isPermaLink="false">《刺猬索尼克-4》发布正式预告，艾咪加入索尼克迎战金属索尼克</guid>
+      <title>Netflix 续订凯拉·奈特莉主演的《黑鸽》第三季</title>
+      <pubDate>Fri, 11 Dec 2026 19:15:38 +0000</pubDate>
+      <guid isPermaLink="false">Netflix-续订凯拉·奈特莉主演的《黑鸽》第三季</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796861258379-28.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1796947154167-24.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            派拉蒙昨日发布《刺猬索尼克 4》正式预告。带着大锤的艾咪找到索尼克，警告他蛋头博士仍然活着，并试图改写历史。索尼克一行将和夏特一起穿越时间，对抗博士造出的金属索尼克。
+            据《综艺》报道，Netflix 已续订谍战剧《黑鸽》第三季。第二季于 11 月 5 日上线，连续四周进入 Netflix 热门榜，首个完整统计周的观看次数为 660 万。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            艾咪和金属索尼克此前已在第三部片尾彩蛋中登场。这次由克里斯汀·贝尔为艾咪配音，本·施瓦茨与基努·里维斯分别继续为索尼克和夏特配音。影片定于 2027 年 3 月 19 日在北美上映。
+            剧中，凯拉·奈特莉饰演以政客妻子身份作掩护的间谍海伦，本·卫肖饰演她的好友、职业杀手山姆。奈特莉与剧集主创乔·巴顿均在续订声明中确认将回归。
            &lt;/span&gt;
 &lt;/p&gt;&lt;div class=&quot;entry-content__tags clearfix&quot;&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/deepseek&quot;&gt;
+            deepseek
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/gta-6&quot;&gt;
+            gta 6
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/kimi-flash&quot;&gt;
+            kimi flash
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/omdia&quot;&gt;
+            omdia
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/%e5%b0%8f%e7%b1%b3-18&quot;&gt;
+            小米 18
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/%e8%8b%b9%e6%9e%9c-macbook-neo&quot;&gt;
+            苹果 macbook neo
+           &lt;/a&gt;
 &lt;/div&gt;</description>
     </item>
   </channel>
