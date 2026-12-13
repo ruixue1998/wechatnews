@@ -1,234 +1,98 @@
 [
   {
-    "title_zh": "OpenAI 发布 GPT-6.3 Astra，可直接理解视频和原始音频",
-    "content_zh": "OpenAI 发布新一代旗舰模型 GPT-6.3 Astra。新版开始在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu 和 Enterprise 用户推出，开发者也可以通过 API 调用。Plus、Pro 和 Business 的模型用量上限增至 6.2 Astra 的三倍，API 维持上一代定价。\n\nAstra 可以直接处理音频，也能把一段视频的多帧一起编码。遇到整段视频中需要细看的部分，模型可以回到几秒画面，用更高帧率复查。OpenAI 展示过一段 AI 生成的网球对打视频，模型结合击球声和球在画面中的运动，估算了球的三维轨迹，并把轨迹叠回原片。\n\nCodex 和 Responses API 同时推出持续模式。任务可以在模型内反复尝试和检验，OpenAI 表示，部分任务耗时可超过一天。公司还称，API 标准和快速模式的服务速度均提高了 25%。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035003361-1.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "OpenAI Launches GPT-6.3 Astra with Direct Audio and Multiframe Video Understanding",
-    "content_en": "OpenAI has officially launched its next-generation flagship model, **GPT-6.3 Astra**, introducing native processing capabilities for raw audio and multi-frame video. The model is currently rolling out across ChatGPT and Codex for paid subscribers—including Plus, Pro, Business, Edu, and Enterprise tiers—and is accessible to developers via the API.\n\nAstra brings significant advancements to multimodal understanding. Beyond direct audio ingestion, it can analyze complex video sequences by encoding multiple frames simultaneously and dynamically re-examining specific segments at higher frame rates. In one demonstration, the model calculated the 3D trajectory of a tennis ball by combining raw visual motion with impact sounds.\n\nAlongside the launch, OpenAI tripled usage limits for subscribers while maintaining previous API pricing. The company also introduced a continuous execution mode for the Codex and Responses APIs—allowing complex tasks to iterate and self-correct over extended periods—and boosted standard API processing speeds by 25%."
-  },
-  {
-    "title_zh": "《GTA 6》获 TGA 年度游戏，《影之刃零》拿下最佳动作游戏",
-    "content_zh": "昨日，一年一度的 TGA（The Game Awards）游戏颁奖典礼落幕。《GTA VI》成为本届最大赢家，拿下年度最佳游戏、最佳游戏指导、最佳叙事、最佳配乐及音乐、最佳音效设计等多项大奖。\n\n国产游戏方面，《影之刃零》斩获最佳动作游戏，《燕云十六声》获得最佳移动游戏。《塞尔达传说：时之笛》重制版获得最佳美术指导，《巫师 3：狂猎》获得最佳持续运营游戏。\n\n在领奖时，《影之刃零》制作团队回顾了游戏于 2023 年首次亮相时遭遇的质疑，并谈及中国武侠精神：「中国功夫从来不是为了杀人，而是为了保护你所爱的人。」\n\n除了颁奖，本届 TGA 还公布了多款游戏新作。其中，卡普空宣布由系列之父巧舟亲自操刀《逆转裁判》全新作品，2K 则公布了《生化奇兵》初代重制版及系列新作。《巫师 4》也带来了新消息，并获得本届最受期待游戏奖。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035008388-2.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "The Game Awards: GTA VI Wins Game of the Year as Phantom Blade Zero Secures Best Action",
-    "content_en": "The annual Game Awards (TGA) concluded with **Grand Theft Auto VI** emerging as the night's biggest winner, taking home top honors including Game of the Year, Best Game Direction, Best Narrative, Best Score, and Best Audio Design.\n\nChinese titles made a prominent showing on the global stage. *Phantom Blade Zero* won Best Action Game, while *Where Winds Meet* captured Best Mobile Game. Accepting the award, the developers behind *Phantom Blade Zero* reflected on overcoming skepticism since their 2023 debut, emphasizing the core spirit of martial arts: \"Chinese Kung Fu is never about taking lives, but protecting those you love.\"\n\nOther major winners included *The Legend of Zelda: Ocarina of Time Remake* for Best Art Direction and *The Witcher 3: Wild Hunt* for Best Ongoing Game. The event also featured key announcements, including a new *Ace Attorney* title directed by series creator Shu Takumi, a *BioShock* remake and new installment from 2K, and fresh updates on *The Witcher 4*, which bagged Most Anticipated Game."
-  },
-  {
-    "title_zh": "OpenAI 在上海设立全资子公司，经营范围包括供应链管理和电子产品销售",
-    "content_zh": "据路透社报道，OpenAI 发言人确认已在上海设立公司，以支持供应链运营。工商登记显示，这家名为奥链（上海）供应链管理有限公司的企业成立于 10 月 12 日，是 OpenAI 在中国大陆的首家实体公司。\n\n奥链注册在上海自贸试验区，认缴注册资本为 50 万元，由美国 OAI International, Inc. 全资持有，法定代表人为 OpenAI 税务与贸易事务副总裁斯蒂芬·博诺维奇。\n\n其登记业务涵盖供应链管理、货物进出口、采购代理、工业设计、软件开发和电子产品销售。\n\n🔗 相关阅读：刚刚！OpenAI 低调「入华」，模仿苹果打造「O 链」",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035014952-3.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "OpenAI Establishes First Shanghai Subsidiary to Support Supply Chain Operations",
-    "content_en": "OpenAI has established its first mainland China entity in Shanghai to support its hardware supply chain operations, a company spokesperson confirmed to Reuters.\n\nThe subsidiary, named **Aolian (Shanghai) Supply Chain Management Co., Ltd.**, was incorporated in October within the Shanghai Pilot Free Trade Zone. It is wholly owned by US-based OAI International, Inc., with Stephen Bonovich, OpenAI's VP of Tax and Trade Affairs, serving as the legal representative.\n\nAccording to official registration records, the company's business scope includes supply chain management, import and export of goods, procurement agency services, industrial design, software development, and the sale of electronic products."
-  },
-  {
-    "title_zh": "iPhone 分期逾期可被贷款方限制使用，电话和信息仍可用",
-    "content_zh": "苹果在 12 月 7 日更新的支持文档中介绍了已在南非推出的购机方案。用户若没有按分期购机合同还款，参与该计划的贷款机构可限制 iPhone 上部分应用和功能。苹果列出的适用设备为安装 iOS 27.2 或更新版本的 iPhone 15 及后续机型，具体取决于所在市场及购机时签订的合同。\n\n进入限制模式后，电话、信息、健康、时钟和钱包等基础应用仍可使用，受限应用会置灰或提示无法使用。用户在合同履行完毕前抹掉设备，需要凭贷款机构提供的一次性六位授权码重新激活。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035019574-4.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Apple Allows Lenders to Restrict Overdue Installment iPhones",
-    "content_en": "Apple updated its support documentation on December 7 to detail a device financing program recently launched in South Africa. Under the scheme, participating lenders can temporarily restrict certain apps and features on an iPhone if the owner defaults on installment payments.\n\nThe policy applies to iPhone 15 and newer models running iOS 27.2 or later, depending on market availability and agreement terms. In restricted mode, essential apps—including Phone, Messages, Health, Clock, and Wallet—remain functional, while restricted apps are grayed out. If a user erases the device before completing payment, a one-time six-digit authorization code from the lender is required for reactivation."
-  },
-  {
-    "title_zh": "曝 DeepSeek 寻求约 2500 亿美元 IPO 估值，拟在明年 2 月初前递交文件",
-    "content_zh": "路透社援引两名知情人士称，DeepSeek 正为拟议中的上海上市寻求约 2500 亿美元的估值，计划在 2027 年 2 月初前递交文件。知情人士预计，公司将于 2027 年年中登陆科创板，并表示最终估值和时间表尚未确定。\n\n路透社称，公司近期在内部讨论了这一估值目标。一名知情人士称，公司预计模型提价和机构采用增加将带动收入增长。DeepSeek 未回应路透社的置评请求。",
-    "image_url": "",
-    "date": "2026-12-12 09:00",
-    "title_en": "DeepSeek Reportedly Targets $250 Billion Valuation for Shanghai IPO",
-    "content_en": "Chinese AI firm DeepSeek is seeking a valuation of around $250 billion for an upcoming initial public offering in Shanghai, Reuters reported, citing sources familiar with the matter. The company plans to submit its filing by early February 2027 and aims to list on the tech-focused STAR Market by mid-2027, though final valuation and timelines remain fluid.\n\nInternal discussions suggest DeepSeek expects revenue growth to be driven by price increases for its models and expanding institutional adoption. DeepSeek has not publicly commented on the report."
-  },
-  {
-    "title_zh": "MiniMax 向受信任的研究人员和机构开放内部模型 MIM",
-    "content_zh": "MiniMax 开启内部模型 MIM 的小范围内测，受信任的机构、企业及研究人员可以申请。MiniMax 称，团队在研发 M4 时发现模型在部分前沿研究中表现超出内部预期，公开版因此限制了部分能力，MIM 则保留这些领域的部分能力。公司将根据内测继续迭代模型与防护措施。\n\n同日，《人民日报》评论关注了 M4 在国产芯片上的推理部署，认为扩大芯片和软件工具链的选择，有助于降低对单一芯片生态的依赖。评论列举的吞吐表现来自特定测试条件。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035028002-5.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "MiniMax Opens Internal AI Model \"MIM\" for Limited Testing",
-    "content_en": "AI startup MiniMax has launched a limited closed beta for its internal model, MIM, granting access to trusted institutions, enterprises, and researchers. During the development of its M4 model, MiniMax found that certain cutting-edge capabilities exceeded expectations; while the public release was capped, MIM retains these advanced features. MiniMax plans to refine the model and its safety measures based on beta feedback.\n\nSeparately, state media *People's Daily* highlighted M4's deployment on domestic Chinese chips, emphasizing that expanding hardware and software choices helps reduce reliance on any single chip ecosystem."
-  },
-  {
-    "title_zh": "拼多多控股任命李炯为财务副总裁，12 月 31 日生效",
-    "content_zh": "拼多多控股 12 月 9 日提交的 6-K 文件显示，财务副总裁刘珺因个人原因辞任，自 12 月 31 日生效。现任财务总监李炯将于同日接任。\n\n李炯是注册会计师，加入拼多多前曾任职于毕马威企业咨询（中国）。拼多多联席董事长兼联席 CEO 赵佳臻在公告中表示，公司将继续从内部培养管理人才。",
-    "image_url": "",
-    "date": "2026-12-12 09:00",
-    "title_en": "PDD Holdings Appoints Jiong Li as VP of Finance Effective Dec 31",
-    "content_en": "PDD Holdings has announced the appointment of Jiong Li as its new Vice President of Finance, effective December 31. Li, who currently serves as the company's Financial Director, will succeed Jun Liu, who is stepping down for personal reasons, according to an SEC 6-K filing submitted on December 9.\n\nA certified public accountant, Li joined PDD Holdings after working at KPMG Advisory (China). Commenting on the executive transition, Co-Chairman and Co-CEO Jiazhen Zhao emphasized that the company remains committed to cultivating management talent from within."
-  },
-  {
-    "title_zh": "Google 工程师因 AI 安全担忧离职，称公司违背武器开发承诺",
-    "content_zh": "在 Google 工作 14 年的工程师 Jeff Klinger 公开宣布离职。他在辞职信中说，Google 违背了不开发自主武器的承诺，也对 Google 与其他前沿实验室推进 AI 的速度感到担忧。\n\n他认为，AI 用于改进 AI 后，发展速度可能超过人类能够处理的范围，并担心 AI 被用于制造工程化疫情及产生更广泛的经济和社会影响。\n\nKlinger 还说，Google 今年投入大量资源开发 AI 辅助和智能体编程工具，最好的模型和最多的 Token 主要分配给 Gemini 研究团队。\n\n他提到，Google 2018 年的 AI 原则曾禁止开发主要用于伤害人的武器，但公司 2025 年发布的新原则取消了这项禁令，并在今年与美国国防部签署 AI 合同。\n\nKlinger 说，他曾加入 Google 内部 AI 安全社群，但认为这个社群没有推动重要改变。此次离职与今年离开 Anthropic 的研究人员公开提出的 AI 安全担忧相互呼应。Google 尚未回应 TechCrunch 的置评请求。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035029412-6.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Veteran Google Engineer Resigns Over AI Safety Concerns and Defense Contracts",
-    "content_en": "Jeff Klinger, a veteran engineer with 14 years at Google, has publicly announced his resignation, raising serious concerns over the company's AI safety practices and its departure from previous commitments regarding autonomous weapons.\n\nIn his resignation letter, Klinger voiced alarm at the rapid pace of AI development across frontier labs, warning that self-improving AI could outpace human control and create severe risks, including engineered pandemics and widespread socio-economic disruption. He noted that Google has heavily shifted internal resources toward its Gemini research team and AI coding agents.\n\nKlinger specifically highlighted that Google's updated AI principles removed a 2018 pledge against developing weapons that cause harm, pointing to the company's recent AI contracts with the U.S. Department of Defense. His departure mirrors recent public exits at Anthropic over similar AI safety fears."
-  },
-  {
-    "title_zh": "加州签署 AI 行政令，要求拟定紧急停机指引",
-    "content_zh": "美国加州州长加文·纽森于当地时间 12 月 11 日签署行政令，要求州政府为拟议中的 AI 安全立法先做技术准备。州紧急服务办公室将拟定面向大型前沿 AI 开发者的风险控制指引，明确获立法授权后如何有序紧急停机。州政府运营局将拟定衡量 AI 参与研发的指标，供立法者讨论如何限制模型递归自我改进。\n\n行政令同时要求州技术部门在 72 小时内指示州机构淘汰已知或疑似薄弱的加密协议和算法，改用能够抵御 AI 和量子计算攻击的方案。州紧急服务办公室还将更新关键基础设施的风险评估，协调运营方加快采用更新后的加密标准。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035032905-7.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "California Governor Signs Executive Order Directing AI Emergency Shutdown Protocols",
-    "content_en": "California Governor Gavin Newsom signed an executive order on December 11, directing state agencies to lay the technical groundwork for prospective AI safety legislation. Under the directive, the state's Office of Emergency Services will draft risk-control guidelines for frontier AI developers, establishing protocols for an orderly emergency shutdown should future legislation mandate it.\n\nThe executive order also targets technological resilience against emerging threats. It tasks the Government Operations Agency with developing metrics to track AI's role in research and development to help lawmakers regulate recursive model self-improvement. Additionally, state agencies have been instructed to phase out vulnerable encryption algorithms within 72 hours in favor of standards capable of resisting AI and quantum computing attacks."
-  },
-  {
-    "title_zh": "高途披露数据泄露，可能涉及手机号和课程订单",
-    "content_zh": "高途昨日公告称，12 月 9 日发现部分业务系统出现异常。初步调查显示，未经授权的第三方取得了大量数据，可能涉及用户手机号、自设昵称、课程及订单信息。高途称，现阶段调查未发现账户密码、邮寄地址、支付账户标识或身份证号码受到影响，受影响人数仍在调查中。\n\n公司表示，发现异常当天已阻断访问、修复漏洞并隔离受影响系统，同时请第三方机构取证并向有关部门报告。账户登录、课程、直播和支付服务正常运行。高途已向中国用户发出通知，提醒通过官方渠道办理付款和退款，提防索取验证码或要求转账的陌生联系。",
-    "image_url": "",
-    "date": "2026-12-12 09:00",
-    "title_en": "Gaotu Discloses Security Breach Exposing Phone Numbers and Course Orders",
-    "content_en": "Chinese online education provider Gaotu Techedu has disclosed a data breach detected on December 9. A preliminary investigation revealed that an unauthorized third party accessed a significant volume of data, potentially exposing user phone numbers, user-created nicknames, course details, and order information.\n\nAccording to the company, sensitive information such as account passwords, mailing addresses, payment account identifiers, and national ID numbers remain uncompromised. The total number of affected users is currently under investigation.\n\nGaotu stated it immediately blocked unauthorized access, patched vulnerabilities, and isolated affected systems upon discovering the breach. Forensic experts have been engaged, and relevant regulatory authorities have been notified. Operational services—including logins, livestreaming, and payment systems—continue to function normally. The company has urged users to remain vigilant against potential phishing attempts and conduct transactions solely through official channels."
-  },
-  {
-    "title_zh": "长安汽车与宁德时代签署换电合作备忘录，将联合开发换电车型",
-    "content_zh": "长安汽车与宁德时代 12 月 11 日在重庆签署深化战略合作备忘录。双方计划以启源 Q05 等主力车型为基础，联合开发一系列换电车型，并提出共同推广 100 万辆长安品牌换电乘用车的目标。\n\n宁德时代将提供巧克力换电技术，双方计划统一车型与换电块的接口标准。备忘录还涉及供应链协同及海外市场合作。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035035623-8.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Changan Automobile and CATL Partner on Swappable EVs, Target 1 Million Sales",
-    "content_en": "Changan Automobile and CATL signed a strategic memorandum of understanding in Chongqing on December 11 to deepen their partnership in battery-swapping technology. The two companies plan to jointly develop a series of battery-swappable electric vehicles, leveraging flagship models like the Qiyuan Q05, with a target of deploying 1 million battery-swappable passenger cars under the Changan brand.\n\nUnder the agreement, CATL will provide its proprietary \"Choco-SEB\" (Swappable Electric Block) technology, with both parties working to standardize interface specifications between vehicles and battery packs.\n\nAdditionally, the memorandum outlines plans for collaborative efforts in supply chain integration and joint expansion into international markets."
-  },
-  {
-    "title_zh": "💡 Anthropic CEO：黄仁勋、扎克伯格等科技高管低估了 AI 的复杂性",
-    "content_zh": "美国哥伦比亚广播公司《60 分钟》发布的采访片段中，Anthropic CEO 达里奥·阿莫代伊以英伟达 CEO 黄仁勋和 Meta CEO 马克·扎克伯格为例，称一些来自传统科技业的高管低估了前沿 AI 系统的复杂性。\n\n阿莫代伊说，这些高管习惯按软件工程的方式处理风险，发现系统不安全就停下来，有故障就找出漏洞、打补丁。\n\n他认为，AI 系统的异常行为往往无法归结为某个特定程序漏洞，模型的行为也更难预测。完整采访将于美国当地时间 12 月 13 日播出。\n\n这段采访公开后，据《环球时报》报道，英伟达研究副总裁刘洺堉在 CBS 的预告帖下反驳称，他与黄仁勋共事时发现，黄仁勋对 AI 系统的理解足以让许多研究人员受益。他还举例说，黄仁勋曾指导英伟达团队打造多款先进的 AI 计算机。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035038673-9.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Anthropic CEO Claims Tech Leaders Like Jensen Huang and Mark Zuckerberg Underestimate AI Complexity",
-    "content_en": "In a preview clip from CBS's *60 Minutes*, Anthropic CEO Dario Amodei claimed that traditional tech executives—specifically citing Nvidia CEO Jensen Huang and Meta CEO Mark Zuckerberg—underestimate the complexity of frontier AI systems.\n\nAmodei argued that these leaders tend to treat AI risks through a traditional software engineering lens, expecting to isolate and patch specific bugs when errors occur. He stressed that anomalous behavior in frontier AI models rarely stems from a single code defect, making system behavior significantly harder to predict.\n\nResponding to the interview clip, Nvidia VP of Research Ming-Yu Liu pushed back on social media, stating that Huang's deep grasp of AI architectures provides valuable guidance to researchers, pointing to Huang's direct leadership in developing state-of-the-art AI computing platforms."
-  },
-  {
-    "title_zh": "Google 推出 Gemini Transcribe 1，最长可转写 8 小时录音",
-    "content_zh": "Google 发布 Gemini Transcribe 1 和 Gemini Transcribe Live 1，前者用于录音文件转写，单次最长 8 小时，后者面向电话客服和语音助手做实时转写。两款模型已在 Gemini API 和 Google AI Studio 开放，YouTube 视频和 Shorts 的自动字幕也开始使用 Transcribe 1。\n\nGoogle 文档折算后，Transcribe 1 每小时约 0.19 美元，Live 1 约 0.38 美元，分别比上一代便宜约 36% 和 29%。Transcribe 1 为每个词添加时间戳，支持自定义词表和最多 8 人的说话人区分，但多人区分只适用于 15 分钟以内的录音。Google 公布的测试中，普通话每 100 个字约错 7 个，英语不到 3 个。",
-    "image_url": "",
-    "date": "2026-12-12 09:00",
-    "title_en": "Google Launches Gemini Transcribe Models Supporting Up to 8 Hours of Audio",
-    "content_en": "Google has introduced Gemini Transcribe 1 and Gemini Transcribe Live 1, expanding its AI capabilities for speech-to-text processing. Gemini Transcribe 1 handles pre-recorded audio files up to eight hours long, while Live 1 is designed for real-time transcription in call centers and voice assistants. Both models are now accessible via the Gemini API and Google AI Studio, with Transcribe 1 already powering automatic captions for YouTube videos and Shorts.\n\nThe new models offer notable cost savings, with Transcribe 1 priced at approximately $0.19 per hour and Live 1 at $0.38 per hour—a price drop of roughly 36% and 29% compared to the previous generation.\n\nKey features include word-level timestamps, custom vocabulary support, and speaker diarization for up to eight speakers on audio files under 15 minutes. In benchmark tests released by Google, the model recorded fewer than three errors per 100 words in English and around seven in Mandarin."
-  },
-  {
-    "title_zh": "任天堂公布《黄昏血族》限定版 Switch 2，明年 3 月与游戏同日发售",
-    "content_zh": "任天堂和 FromSoftware 公布《黄昏血族》主题 Switch 2。主机、Joy-Con 2 手柄和底座都采用特别设计。日版主机含税建议零售价为 62980 日元，已开启预订，将于 2027 年 3 月 18 日发售。该版本仅支持日语界面，可关联地区设为日本的任天堂账户，包装内不含游戏。\n\n《黄昏血族》本体将在同一天全球发售，登陆 Switch 2。游戏最多支持 8 人在线对抗，同场还要应对场景中的敌人，游玩需订阅 Nintendo Switch Online。实体版采用游戏密钥卡，首次启动前需联网下载，至少需要 40GB 可用空间。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035043819-10.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Nintendo and FromSoftware Announce Limited Edition Switch 2 Console",
-    "content_en": "Nintendo and FromSoftware have revealed a special edition Switch 2 console themed around the upcoming title *Dusk Bloodlines*. The limited bundle features custom artwork across the console, Joy-Con 2 controllers, and dock. Priced at 62,980 yen (tax included), pre-orders are now open in Japan ahead of its official launch on March 18, 2027. This Japanese edition supports only a Japanese UI, links exclusively to Japan-region Nintendo accounts, and does not include the game.\n\n*Dusk Bloodlines* will launch globally on the same day for Switch 2. The multiplayer title supports up to eight players in online combat against each other and environmental foes, requiring a Nintendo Switch Online subscription. Additionally, the physical release uses a game key card rather than a traditional cartridge, requiring an initial online download and at least 40GB of storage."
-  },
-  {
-    "title_zh": "智己 LS9 2.0 开启预售，全系标配线控底盘和三颗激光雷达",
-    "content_zh": "智己 LS9 2.0 开启预售，预售价为 33.98 万元，将于 12 月 17 日正式上市。全系标配全线控灵蜥底盘和三颗激光雷达。车身长约 5.3 米，配合双向 24° 后轮转向，转弯半径为 4.95 米。\n\n新车调整了中控屏幕布局和第三排座椅。标准版电机最大功率为 390kW，零百加速进入 4 秒级，新增的 Hyper 版采用三电机，零百加速进入 3 秒级。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035048603-11.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "IM Motors Opens Pre-Sales for LS9 2.0 with Steer-by-Wire Chassis and Triple LiDAR",
-    "content_en": "IM Motors has launched pre-sales for the refreshed LS9 2.0 with a starting price of 339,800 RMB, ahead of its official market launch on December 17. Every trim level comes standard with a full steer-by-wire chassis and a triple-LiDAR setup. Despite its 5.3-meter length, the SUV achieves an impressive turning radius of just 4.95 meters, enabled by a 24-degree bidirectional rear-wheel steering system.\n\nInterior upgrades include a revised center console screen layout and optimized third-row seating. The standard powertrain delivers a maximum output of 390 kW, launching the vehicle from 0 to 100 km/h in the four-second range, while the newly added tri-motor Hyper variant cuts that sprint down into the three-second range."
-  },
-  {
     "title_zh": "千问把网友创作的「千问大小姐」做成 App 主题",
     "content_zh": "千问 App 推出「千问大小姐」主题。更新到 7.8.2 或更高版本后，用户可以点击侧边栏左上方的扇子图标，也可以在聊天框里发送「召唤大小姐」开启主题。\n\n这个角色源自 10 月底网友制作的歌曲《千问帮我______??!!》。此后网友陆续创作了送外卖、扮河神等二创视频，千问此次把这一形象带入了聊天界面。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035055566-12.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Qwen App Introduces User-Inspired \"Miss Qwen\" Theme",
-    "content_en": "Qwen has officially released a new in-app theme featuring \"Miss Qwen,\" an anime-style persona originally created by the user community. Starting with version 7.8.2, users can activate the theme by tapping the fan icon in the sidebar or by typing \"Summon Miss Qwen\" in the chat interface.\n\nThe persona originated from a viral fan-made song released in late October, which inspired a wave of community-generated videos. Embracing this popularity, Qwen has integrated the fan-favorite character directly into its official UI."
+    "title_en": "Alibaba's Qwen App Turns Viral Fan-Made Character \"Miss Qwen\" into Official Theme",
+    "content_en": "Alibaba’s AI assistant Qwen has launched an official app theme based on \"Miss Qwen,\" a popular persona created by its online user community. Starting with version 7.8.2, users can activate the theme by tapping a fan icon in the sidebar or entering a prompt command in the chat.\n\nThe character originated from a viral fan-made song released in late October, which inspired a wave of user-generated videos depicting the character in various humorous scenarios. In response to the viral trend, Qwen officially integrated the community creation directly into its chat interface."
   },
   {
     "title_zh": "Anthropic 开放主动式 AI 智能体 Claude Duet",
     "content_zh": "Anthropic 宣布主动式 AI 工作智能体 Claude Duet 结束研究预览并取消等候名单，向全球 150 多个国家和地区开放。Claude Pro、Max、Ultra 和 Team 订阅用户无需额外付费即可使用，企业版仍处于私测，欧洲经济区、英国和瑞士暂未开放。\n\nDuet 以独立应用形式登陆 iOS、Android、Mac 和网页端，能够检查用户连接的邮箱、日历和 Slack，识别待办事项并推进任务。\n\n它默认使用 Claude Opus 5.5，在云端运行独立电脑和浏览器，即使用户关闭设备也能继续工作，可制作简报、仪表盘、财务预测和网页原型，并联动 Claude Code。发送敏感信息、付款等操作仍会经过独立安全分类器校验。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035058433-13.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Anthropic Globally Launches Proactive AI Work Agent Claude Duet",
-    "content_en": "Anthropic has officially launched Claude Duet, its proactive AI work agent, exiting research preview and eliminating waitlists across more than 150 countries and regions. The standalone app is available on iOS, Android, Mac, and the web for Claude Pro, Max, Ultra, and Team subscribers at no additional cost. However, availability in the EEA, UK, and Switzerland is currently pending.\n\nPowered by Claude Opus 5.5, Duet runs on a dedicated cloud-based virtual machine and browser, allowing it to execute tasks autonomously even when a user's device is powered off. It connects seamlessly with Email, Calendar, and Slack to manage tasks, create briefings, generate financial forecasts, build web prototypes, and interface with Claude Code. For safety, sensitive operations like payments and handling confidential data are vetted by independent security classifiers."
+    "title_en": "Anthropic Globally Launches Claude Duet, a Proactive AI Work Agent",
+    "content_en": "Anthropic has officially launched Claude Duet, its proactive AI work agent, exiting its research preview and lifting waitlist restrictions across more than 150 countries and regions. The feature is available at no additional cost to Claude Pro, Max, Ultra, and Team subscribers. It is currently accessible as a standalone application on iOS, Android, Mac, and web platforms, though its release in the European Economic Area, the UK, and Switzerland remains pending.\n\nPowered by Claude Opus 5.5, Duet operates on an isolated virtual machine and browser in the cloud, allowing it to execute tasks continuously even when a user's device is powered off. By connecting to email, calendar, and Slack accounts, it automatically identifies action items, generates presentations, creates financial forecasts, designs web prototypes, and integrates seamlessly with Claude Code. High-risk actions, such as sending sensitive data or processing payments, remain safeguarded by an independent security classifier."
   },
   {
     "title_zh": "雷鸟展示双目全彩眼镜 iO+，光引擎缩到 0.15 立方厘米",
     "content_zh": "雷鸟创新 12 月 11 日发布第四代彩色光学系统，首款搭载它的眼镜 iO+ 同场亮相。系统采用三块定制 MicroLED 微显示屏，重新设计了合色棱镜和光路。雷鸟称，全彩光引擎体积为 0.15 立方厘米，比上一代小近六成，同等性能下能耗下降 36%。\n\niO+ 展示机约重 45 克，左右眼可以显示不同画面，支持双目全彩 3D 和单目全彩两种模式。雷鸟给出的双目显示规格相当于在 2 米处看一块 32 英寸屏幕，更多产品信息计划于明年春季公开。\n\n同场发布的 iO 系列冬季更新覆盖导航和办公。雷鸟为眼镜推出 40 亿参数的 RayNeo 4B，用于翻译、录音总结和结合上下文的提示，并宣布接入高德地图、飞书和钉钉等服务。面向近视用户的新配镜服务 RayNeo Lens 也向其他品牌的 AR 眼镜用户开放。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035062463-14.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "RayNeo Unveils iO+ AR Glasses Featuring Ultra-Compact Optical Engine",
-    "content_en": "RayNeo has unveiled its fourth-generation color optical system alongside the prototype for its iO+ binocular full-color AR glasses. Built with three custom MicroLED displays and a redesigned optical path, the new full-color engine shrinks to just 0.15 cubic centimeters—nearly 60% smaller than the previous generation—while reducing power consumption by 36%.\n\nWeighing roughly 45 grams, the iO+ prototype supports both monocular full-color and binocular 3D display modes, offering a visual experience comparable to viewing a 32-inch screen from two meters away. A complete product reveal is scheduled for next spring.\n\nAlongside the hardware showcase, RayNeo announced winter software updates powered by \"RayNeo 4B,\" a 4-billion-parameter AI model designed for translation, audio summarization, and contextual assistance. The company also expanded its ecosystem through integrations with Amap, Lark, and DingTalk, while opening its RayNeo Lens prescription service to third-party AR glass users."
+    "title_en": "RayNeo Unveils iO+ AR Glasses Powered by Ultra-Compact MicroLED Engine",
+    "content_en": "RayNeo has announced its fourth-generation color optical system alongside a prototype for its upcoming iO+ AR glasses. Featuring three custom MicroLED micro-displays and a redesigned optical path, the new full-color optical engine measures just 0.15 cubic centimeters—nearly 60% smaller than its predecessor—while reducing power consumption by 36%.\n\nWeighing approximately 45 grams, the iO+ prototype supports both binocular full-color 3D and monocular display modes, projecting a visual experience equivalent to a 32-inch screen viewed from a 2-meter distance. Full commercial details will be announced next spring.\n\nRayNeo also rolled out a software update featuring RayNeo 4B, a 4-billion-parameter AI model designed for translation, audio transcription summaries, and contextual assistance. The system now integrates with popular navigation and workspace services like Amap, Feishu, and DingTalk. Additionally, the company expanded its custom prescription lens service, RayNeo Lens, to support third-party AR glasses."
   },
   {
     "title_zh": "曝可灵视频模型 4.5 预览版据称已开始小范围测试",
     "content_zh": "据《科创板日报》报道，可灵 AI 已启动视频模型 4.5 预览版内测，可能在近期正式推出。多位内测创作者称，模型可直接生成 45 秒的画面，对人物的大幅动作及角色之间的空间关系处理有所改善。\n\n参与内测的创作者小互随后展出了一段由预览版生成的机甲动画片段，并在测试中尝试了跟拍、环绕等运镜。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035066736-15.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Kling AI Begins Beta Testing for Upgraded 4.5 Video Generation Model",
-    "content_en": "Kling AI has reportedly launched a closed beta test for the preview version of its Kling 4.5 video model, pointing to an official release in the near future. Creators participating in the trial report that the model can generate continuous 45-second video clips, delivering noticeable improvements in handling large character movements and dynamic spatial relationships.\n\nDemonstrations shared by early testers include a mecha animation clip that showcases advanced camera work, such as tracking and orbiting shots, generated directly by the preview model."
+    "title_en": "Kling AI Begins Closed Beta Testing for Video Model 4.5 Preview",
+    "content_en": "Kling AI has initiated closed beta testing for a preview version of its Video Model 4.5, which is expected to launch officially in the near future, according to reports from *Sci-Tech Innovation Board Daily*.\n\nCreators participating in the trial report that the updated model can generate up to 45 seconds of continuous video from a single prompt. It also demonstrates noticeable improvements in handling large physical movements and complex spatial relationships between characters. Early footage shared by testers showcases detailed animations utilizing dynamic camera moves such as tracking and orbital shots."
   },
   {
     "title_zh": "高德地图上线观星功能，手机对着天空就能辨认星座",
     "content_zh": "高德地图 12 月 11 日与北京天文馆推出 AI 星空地图。把手机镜头对准天空，屏幕会在实景上标注星体和星座连线，转动手机时图层随视野更新。星图覆盖 88 个星座及近 3000 颗恒星。\n\n用户可以对着当前画面询问星体名称，也可以问它在中国古代的叫法。在最新版高德地图中，从底部「AI」入口打开视频模式，即可进入「星空地图」。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035075328-16.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Amap Launches AR Stargazing Feature in Partnership with Beijing Planetarium",
-    "content_en": "Amap has collaborated with the Beijing Planetarium to launch a new AI-powered Stargazing Map feature. By pointing a smartphone camera at the night sky, users can see real-time augmented reality overlays mapping out 88 constellations and nearly 3,000 stars, with the display dynamically updating as the camera moves.\n\nThe feature also integrates interactive AI, allowing users to point at celestial bodies to query their names or learn about their historical Chinese designations. Users can access the feature via the app's \"AI\" entry point by opening video mode."
+    "title_en": "Amap Teams Up with Beijing Planetarium to Launch AI Stargazing Feature",
+    "content_en": "Amap, in collaboration with the Beijing Planetarium, has launched an interactive \"AI Stargazing Map.\" By pointing a smartphone camera at the night sky, users can view real-time AR overlays labeling stars and drawing constellation lines, with the display updating dynamically as the phone moves. The map covers all 88 official constellations and nearly 3,000 stars.\n\nUsers can interact with the feature by asking voice questions about celestial bodies visible on screen, including their historical Chinese astronomical names. The stargazing tool is accessible via the video mode under the bottom \"AI\" tab in the latest Amap release."
   },
   {
     "title_zh": "宇树开源机器人技能库，提供绘画、下棋和叠衣演示",
     "content_zh": "宇树科技昨日公开 Unitree RobotSkills。它把机器人要执行的任务写成可复用的技能，每项包含操作说明和配套代码工具，可交给 Codex、Claude Code 等 AI 智能体调度。宇树表示，已提供的技能可以在所支持的真机上运行，无需重新采集数据或训练模型。\n\n首批包含 8 类任务、10 个技能，覆盖 R1-D、R1-7a 和 G1-D 等机型。官方视频分别演示了不同机型绘画、下五子棋、整理马克笔和叠衬衫，部分片段经过加速并剪掉了模型等待时间。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035080185-17.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Unitree Open-Sources RobotSkills Framework to Enable AI Agent Control",
-    "content_en": "Unitree Robotics has open-sourced \"Unitree RobotSkills,\" a library that converts complex robotic tasks into reusable modules complete with execution instructions and code tools. Designed to be orchestrated by AI agents like Codex and Claude Code, these skills can run directly on supported physical hardware without requiring additional data collection or model retraining.\n\nThe initial rollout covers 8 task categories and 10 distinct skills across hardware models such as the R1-D, R1-7a, and G1-D. Official demonstrations feature robots executing real-world tasks, including drawing, playing Gomoku, organizing markers, and folding clothes."
+    "title_en": "Unitree Open-Sources Robot Skills Library for Automated Task Execution",
+    "content_en": "Unitree Robotics has officially released \"Unitree RobotSkills,\" an open-source library that packages robot tasks into reusable modular skills. Complete with operational instructions and code tools, these skills can be directly dispatched by AI agents such as OpenAI's Codex and Anthropic's Claude Code. Unitree emphasized that these skills run directly on supported physical hardware without requiring extra data collection or model retraining.\n\nThe initial release includes 10 distinct skills across 8 task categories, designed for humanoid and robotic models such as the R1-D, R1-7a, and G1-D. Official demonstrations showcase robots performing diverse real-world activities, including painting, playing Gomoku, organizing markers, and folding shirts."
   },
   {
     "title_zh": "Meta 发布个人 AI 助手评测 PSIVal，把任务放进数月的模拟生活",
     "content_zh": "Meta 发布个人 AI 助手评测 PSIVal。测试把模型放进持续数周或数月的模拟环境，邮件、聊天、出行和智能家居都共用同一条时间线。例如航班取消后，航空公司系统会先更新，邮件提醒稍后才到，改签还受剩余座位和时间限制。\n\n评测除了检查事情有没有办成，也检查助手是否越权、泄露隐私或反复打扰用户。Meta 在相同上下文窗口下对五款 Muse 模型分别进行五次测试，表现最好的 Muse Wonder Full 平均通过率为 27.6%，五次均通过的场景只占 5.4%。团队记录到，失误常出现在行动时机、权限判断和隔几周后的跟进上。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035085468-18.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Meta Unveils PSIVal: A Long-Term Simulation Benchmark for Personal AI Assistants",
-    "content_en": "Meta has introduced PSIVal, a novel benchmark designed to evaluate personal AI assistants in simulated environments spanning weeks or even months. The framework integrates daily digital activities—including emails, chats, travel schedules, and smart home interactions—into a single continuous timeline. This tests an AI's ability to navigate dynamic, real-world events, such as adjusting travel plans following flight cancellations under seating and time constraints.\n\nBeyond basic task execution, PSIVal evaluates critical factors such as boundary compliance, privacy protection, and user disruption. In evaluations of five Muse models across identical context windows, the top-performing model, Muse Wonder Full, managed an average success rate of just 27.6%, fully passing all five runs in only 5.4% of scenarios. Researchers noted that failures were predominantly tied to action timing, permission misjudgments, and multi-week follow-up tasks."
+    "title_en": "Meta Introduces PSIVal Benchmark to Test Personal AI Assistants in Multi-Month Simulations",
+    "content_en": "Meta has unveiled **PSIVal**, a benchmark framework designed to evaluate personal AI assistants inside simulated environments spanning weeks or months. By placing AI models into a dynamic timeline of emails, messaging, travel bookings, and smart home controls, the platform tests an agent's ability to handle complex real-world logic, such as adapting to flight cancellations, seat availability constraints, and delayed system notifications.\n\nBeyond task completion, PSIVal evaluates safety and user privacy, tracking whether assistants overstep authority, leak sensitive information, or repeatedly disrupt users. In tests across five variants of Meta's Muse model under identical context windows, the top performer—*Muse Wonder Full*—achieved an average pass rate of just 27.6%, with only 5.4% of scenarios cleared consistently across five attempts. Researchers noted that failures most frequently occurred around timing execution, authorization boundaries, and long-term follow-ups."
   },
   {
     "title_zh": "乐高母公司拟全资收购乐高乐园运营商默林娱乐",
     "content_zh": "乐高家族控股公司 KIRKBI 昨日宣布，旗下 LEGO Holding 已同意收购默林娱乐剩余的 52.5% 股份。卖方包括黑石集团和加拿大养老金计划投资委员会。交易完成后，默林娱乐将成为 LEGO Holding 的全资子公司，与乐高集团同属一个母公司。\n\n默林娱乐自 2005 年起运营乐高乐园，旗下还有杜莎夫人蜡像馆和伦敦眼。公司称，其在 20 个国家运营主题公园和城市景点，每年接待超过 6000 万人次。收购预计于 2027 年上半年完成，须通过并购和外资审查。默林现有管理团队将继续推进园区投资和品牌合作。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035091800-19.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "LEGO Parent KIRKBI to Acquire Full Ownership of Legoland Operator Merlin Entertainments",
-    "content_en": "KIRKBI, the LEGO family's holding company, announced that LEGO Holding has agreed to acquire the remaining 52.5% stake in Merlin Entertainments from a consortium including Blackstone and CPP Investments. Once finalized, Merlin will become a wholly-owned subsidiary under the same corporate umbrella as the LEGO Group.\n\nMerlin Entertainments has operated Legoland parks since 2005 and manages major global attractions including Madame Tussauds and the London Eye, welcoming over 60 million visitors annually across 20 countries. The transaction is expected to close in the first half of 2027, subject to regulatory approvals. Merlin's existing management team will remain in place to oversee park investments and strategic brand initiatives."
+    "title_en": "LEGO Parent Company to Take Full Control of LEGOLAND Operator Merlin Entertainments",
+    "content_en": "KIRKBI, the family holding company behind the LEGO brand, announced that its subsidiary LEGO Holding has agreed to acquire the remaining 52.5% stake in **Merlin Entertainments** from Blackstone and the Canada Pension Plan Investment Board (CPPIB). Once completed, Merlin will become a wholly owned subsidiary of LEGO Holding, bringing it under common ownership with the LEGO Group.\n\nMerlin Entertainments has operated LEGOLAND parks since 2005 alongside major attractions including Madame Tussauds and the London Eye, serving over 60 million visitors annually across 20 countries. The transaction is expected to close in the first half of 2027, subject to regulatory approvals. Merlin's existing management team will continue to lead park investments and strategic brand partnerships."
   },
   {
     "title_zh": "民航局拟调整充电宝乘机规则，每人最多携带两块",
     "content_zh": "中国民航局 12 月 11 日就充电宝乘机规定公开征求意见，反馈截止 12 月 24 日。征求意见稿提出，充电宝只能随身或放进手提行李，每名旅客最多携带两块，飞行期间不得使用。\n\n拟议规则要求充电宝清楚标明额定能量。100Wh 及以下无需航空公司批准，超过 100Wh 至 160Wh 须获航空公司批准，超过 160Wh 禁止携带。境内购买且属于强制认证范围的产品，乘坐境内航班或境内始发的国际及地区航班时，还须符合 CCC 标识和召回要求。",
     "image_url": "",
     "date": "2026-12-12 09:00",
-    "title_en": "China Proposes Stricter Airline Rules Limiting Passengers to Two Power Banks",
-    "content_en": "The Civil Aviation Administration of China (CAAC) has published draft regulations on passenger power banks for public feedback through December 24. Under the proposed guidelines, power banks must be carried exclusively in hand luggage, limited to a maximum of two units per passenger, and cannot be used during flight.\n\nThe draft reinforces strict capacity thresholds: devices rated up to 100Wh require no prior airline approval, while those between 100Wh and 160Wh require explicit authorization. Power banks exceeding 160Wh remain strictly prohibited. Furthermore, domestically purchased power banks used on domestic or outbound international flights must comply with China Compulsory Certification (CCC) and safety recall requirements."
+    "title_en": "China's Aviation Regulator Proposes Two-Power-Bank Limit per Passenger on Flights",
+    "content_en": "The Civil Aviation Administration of China (CAAC) has released draft regulations regarding power banks on passenger flights, open for public comment through December 24. Under the proposed guidelines, passengers may carry a maximum of **two power banks**, which must be kept in carry-on luggage, and operating them during flights will be strictly prohibited.\n\nThe proposed rules require all power banks to clearly display their rated capacity. Devices rated at 100Wh or below require no airline approval, those between 100Wh and 160Wh require prior permission, and devices exceeding 160Wh remain strictly banned. Furthermore, products purchased in mainland China subject to mandatory certification must comply with official CCC safety marks and recall requirements for domestic and departing international flights."
   },
   {
     "title_zh": "山姆回应第三方低价会员卡，建议通过正规渠道办卡",
     "content_zh": "闲鱼低价山姆会员卡引发关注。山姆客服向中国蓝新闻表示，不建议消费者从第三方平台购买低价会员卡，如果自行购买后无法进店，山姆方面不承担责任，建议从正规渠道办理。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035094580-20.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Sam's Club Warns Against Discounted Membership Cards Sold on Third-Party Platforms",
-    "content_en": "Sam's Club has addressed growing concerns over discounted membership cards being resold on third-party e-commerce platforms like Xianyu.\n\nCustomer service representatives advised consumers against purchasing these unofficial cards, warning that Sam's Club will not assume responsibility if buyers are refused entry. Shoppers are strongly urged to acquire memberships exclusively through official channels."
+    "title_en": "Sam's Club Warns Against Buying Discounted Memberships from Third-Party Platforms",
+    "content_en": "Sam's Club has addressed growing concerns over heavily discounted membership cards offered on third-party secondhand platforms like Xianyu.\n\nCustomer service representatives informed China Blue News that consumers are strongly advised against purchasing memberships from unauthorized sellers. The company clarified that it assumes no responsibility if customers are denied entry using third-party cards, urging shoppers to register only through official channels."
   },
   {
     "title_zh": "One Fun Thing｜威世智用一张张实体万智牌拍了支《星球大战》短片",
     "content_zh": "威世智为万智牌与《星球大战》的合作拍了一支短片。片场把卡牌排成队列，用纸牌在镜头前重现一个经典场面。片场逐张摆放、对齐和打光，借用了《星球大战》原三部曲拍实体模型的做法。\n\n短片由摄影师和导演 Dan Tobin Smith 执导，使用实物拍摄。星球大战官网把短片和幕后花絮放在同一篇文章里，花絮也展示了纸牌场景的搭建过程。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035095810-21.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "One Fun Thing: Wizards of the Coast Recreates 'Star Wars' Magic with Physical Cards",
-    "content_en": "Wizards of the Coast has unveiled a unique short film for its *Magic: The Gathering* crossover with *Star Wars*, crafted entirely using physical trading cards. The production team precisely aligned, arranged, and lit rows of cards to recreate iconic cinematic scenes—echoing the classic practical miniature techniques used in the original *Star Wars* trilogy.\n\nDirected by photographer and director Dan Tobin Smith, the short relies on live-action camera work rather than digital trickery. StarWars.com featured the film along with behind-the-scenes footage highlighting the painstaking setup process."
+    "title_en": "One Fun Thing | Wizards of the Coast Recreates Star Wars Magic with Physical Playing Cards",
+    "content_en": "To highlight its collaboration with *Star Wars*, Wizards of the Coast released a unique short film crafted entirely with physical *Magic: The Gathering* cards. The production team painstakingly arranged, aligned, and lit individual cards in front of the camera, recreating iconic scenes in a style reminiscent of the practical model effects used in the original *Star Wars* trilogy.\n\nDirected by photographer and filmmaker Dan Tobin Smith, the live-action short relies entirely on practical setup. The official *Star Wars* website featured the video alongside behind-the-scenes footage, illustrating the meticulous process of building card-based sets."
   },
   {
     "title_zh": "周末看什么｜《泥面人》",
     "content_zh": "由詹姆斯·瓦特金斯执导、汤姆·里斯·哈里斯主演的 DC 独立科幻惊悚片《泥面人》（Clayface）于 2026 年 10 月 22 日起在海外陆续公映，11 月 27 日登陆中国大陆。\n\n该片不依赖前置漫画知识，讲述好莱坞巨星马特·哈根遭黑帮毁容并被团队抛弃后，借前沿疗法恢复容貌并获得变形能力，但心智同时遭到侵蚀，最终在身份失落与扭曲执念中走向毁灭性复仇。\n\n截至 2026 年 12 月 11 日，《泥面人》在豆瓣取得 7.6 分（96703 人评价），位列「一周口碑电影榜」第 5 名，评分好于 92% 的惊悚片与 90% 的科幻片。",
     "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035102917-22.jpg!360",
     "date": "2026-12-12 09:00",
-    "title_en": "Weekend Watch: DC's Sci-Fi Thriller 'Clayface' Delivers a Gripping Revenge Story",
-    "content_en": "Directed by James Watkins and starring Tom Rhys Harries, DC's standalone sci-fi thriller *Clayface* debuted internationally in October 2026 before hitting theaters in mainland China on November 27.\n\nDesigned to be fully accessible without prior comic book knowledge, the film centers on former Hollywood superstar Matt Hagen. After being disfigured by mobsters and deserted by his team, Hagen turns to an experimental therapy that restores his features and grants him shape-shifting powers—at the cost of his sanity, driving him toward a destructive campaign of revenge.\n\nAs of December 2026, *Clayface* holds a solid 7.6 rating on Douban, ranking among the top weekly releases and outperforming over 90% of thriller and sci-fi films on the platform."
-  },
-  {
-    "title_zh": "买书不读指南｜《庞然大物》把亡妻日记写进一段旅行",
-    "content_zh": "匈牙利裔德语作家特雷齐娅·莫拉（Terézia Mora）长篇小说《庞然大物》围绕 46 岁的 IT 工程师达留斯·科普展开：他在失业与妻子弗洛拉自杀后陷入崩溃，拒绝重返职场。\n\n主角携带亡妻骨灰驾车穿越匈牙利、克罗地亚、阿尔巴尼亚至希腊寻找安葬之地。途中他翻阅妻子留在电脑里的电子日记，惊觉朝夕相处的妻子长期身处重度抑郁与崩溃边缘，而自己此前却毫不知情。\n\n全书采用「上下分栏」排版，上半部分记录科普的公路逃亡，下半部分呈现弗洛拉的日记碎片，以物理隔绝隐喻婚姻中的疏离与失联。\n\n该作原版于 2013 年出版并获「德国图书奖」，作者亦凭整体创作于 2018 年获「毕希纳文学奖」。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035112166-23.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Grief, Memory, and Disconnect: Terézia Mora’s Award-Winning Novel 'The Monster'",
-    "content_en": "*The Monster* (*Das Ungeheuer*), a celebrated novel by Hungarian-German author Terézia Mora, follows 46-year-old IT engineer Darius Kopp as his life collapses following his job loss and his wife Flóra's suicide.\n\nRefusing to return to normal life, Darius embarks on a road trip across Hungary, Croatia, Albania, and Greece with Flóra's ashes to find a final resting place. Along the journey, he discovers her digital diary on her laptop, realizing with shock that she had been trapped in severe depression for years—a struggle he had completely overlooked.\n\nThe novel employs a striking split-page layout: the top half chronicles Darius's physical escape, while the bottom half unveils fragments of Flóra’s inner thoughts, serving as a visual metaphor for the emotional divide in their marriage. Originally published in 2013, the book won the prestigious German Book Prize, contributing to Mora receiving the renowned Georg Büchner Prize in 2018."
-  },
-  {
-    "title_zh": "游戏推荐｜《雷顿教授与蒸汽新世界》把谜题放进蒸汽小镇",
-    "content_zh": "LEVEL5 开发的《雷顿教授与蒸汽新世界》于 12 月 10 日发行，故事发生在《雷顿教授与最后的时间旅行》一年后。雷顿教授与卢克来到蒸汽机械驱动的伦敦小镇，继续调查谜题和城镇中的事件。\n\nSteam 版本支持简体中文界面、字幕和配音。开发商计划每天追加谜题，持续一年以上，玩家会在主线之外持续遇到新的解谜内容。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797035115040-24.jpg!360",
-    "date": "2026-12-12 09:00",
-    "title_en": "Solve Steampunk Mysteries in 'Professor Layton and the New World of Steam'",
-    "content_en": "LEVEL-5 has officially released *Professor Layton and the New World of Steam*. Set one year after the events of *Professor Layton and the Unwound Future*, the game reunites Professor Layton and Luke as they arrive in an intriguing, steam-powered town to tackle new mysteries.\n\nThe PC release via Steam features full Simplified Chinese interface, subtitle, and voiceover support.\n\nIn addition to the main storyline, the developers have announced an ambitious post-launch roadmap: adding fresh daily puzzles for over a year, providing players with a steady stream of new brain teasers well beyond the core campaign."
+    "title_en": "Weekend Watch | DC's Standalone Sci-Fi Thriller 'Clayface' Earns Strong Praise",
+    "content_en": "Directed by James Watkins and starring Tom Rhys Harries, the standalone DC sci-fi thriller *Clayface* rolled out internationally starting October 22, 2026, before making its debut in mainland China on November 27.\n\nAccessible to viewers without any prior comic book knowledge, the film tells the story of Hollywood star Matt Hagen. After being disfigured by gangsters and abandoned by his team, Hagen undergoes an experimental therapy that restores his face and bestows him with shapeshifting abilities. However, the process steadily erodes his sanity, spiraling him into a destructive quest for revenge.\n\nAs of December 11, 2026, *Clayface* holds a solid 7.6 rating on Douban based on over 96,000 user reviews. It currently ranks 5th on the platform's Weekly Top-Rated Movies list, outperforming 92% of thrillers and 90% of sci-fi films."
   }
 ]
