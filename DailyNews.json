@@ -1,1 +1,306 @@
-[]
+[
+  {
+    "title_zh": "OpenAI 推出 Skydive，开口就能让 ChatGPT 操作 Mac",
+    "content_zh": "OpenAI 在 Mac 版 ChatGPT 中推出了 Skydive。用户可以说出或打字输入指令，让它打开应用、点击和输入，也能随时移动鼠标接手操作。\n\n过去，ChatGPT 每操作一步都要重新截屏。Skydive 会持续接收整个桌面的实时视频，操作途中也能看到屏幕变化。比如学习使用图层蒙版时，用户可以让它直接在屏幕上圈出该点哪里。\n\n按 OpenAI 的测试，同样使用 GPT-6.1 Terra，Skydive 在 OSWorld 2.1 中完成一项任务的用时从约 11 分钟缩短至约 2 分钟，准确率相近。\n\nSkydive 首批向全球 Business Premium 用户，以及欧洲经济区、英国和瑞士以外的 Pro 用户开放。执行操作和听取语音都会消耗 ChatGPT 和 Codex 的共用额度。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292732919-1.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "OpenAI Launches Skydive to Bring Hands-Free Mac Control to ChatGPT",
+    "content_en": "OpenAI has introduced a new feature called Skydive for the macOS version of ChatGPT, enabling users to control their computers through voice or text commands. The feature can open applications, click UI elements, and type text automatically, while allowing users to manually take over mouse control at any time.\n\nUnlike previous setups that required taking static screenshots for each step, Skydive processes a continuous live video feed of the entire desktop. This real-time visual feedback allows ChatGPT to monitor dynamic screen changes and provide guided interactions, such as circling specific tools directly on the screen during a tutorial.\n\nAccording to OpenAI's testing with GPT-6.1 Terra on the OSWorld 2.1 benchmark, Skydive reduced the average task completion time from approximately 11 minutes to just 2 minutes while maintaining comparable accuracy.\n\nThe feature is initially rolling out to global Business Premium users and Pro subscribers outside the European Economic Area, the UK, and Switzerland. Performing actions and processing voice inputs will draw from a shared quota between ChatGPT and Codex."
+  },
+  {
+    "title_zh": "苹果发布 iOS 27.3，国行 Apple 智能正式上线",
+    "content_zh": "今天凌晨，苹果正式推送 iOS 27.3、iPadOS 27.3 和 macOS 27.3 系统更新，Apple 智能首批核心功能同步面向中国内地用户开放。\n\n首批上线的功能包括实时翻译、写作工具、视觉智能、照片消除、智绘表情、自然语言搜索照片、通知摘要及智能回复等。\n\n与此同时，苹果正式宣布与阿里巴巴达成合作，在 Siri、写作工具及视觉智能中集成千问，支持文本生成、图像理解及文档问答等功能。用户可通过千问账户或 Apple 登录使用相关服务。\n\n值得注意的是，本次国行 Apple 智能暂不包含 Siri AI，以及苹果在今年 WWDC 上公布的其他下一代 Apple 智能功能。\n\n硬件方面，Apple 智能支持 iPhone 15 Pro 系列、iPhone 16 系列及后续兼容机型，以及搭载 M1 或更新芯片的 Mac 和部分 iPad 机型。用户需将设备及 Siri 语言均设置为简体中文或英文。\n\n此外，iOS 27.3 还带来了重新设计的健康 app、Safari 垂直标签页等更新。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292735771-2.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Apple Releases iOS 27.3, Launching Apple Intelligence in Mainland China",
+    "content_en": "Apple has officially released iOS 27.3, iPadOS 27.3, and macOS 27.3, bringing the initial suite of Apple Intelligence features to users in mainland China. The first rollout includes real-time translation, Writing Tools, Visual Intelligence, photo object removal, Genmoji, natural language photo search, notification summaries, and Smart Reply.\n\nAlongside the launch, Apple announced a strategic partnership with Alibaba to integrate its Qwen model into Siri, Writing Tools, and Visual Intelligence. This powers regional capabilities such as text generation, image comprehension, and document Q&A, accessible via Qwen or Apple accounts. Notably, this release does not yet include the next-generation Siri AI features previewed at WWDC.\n\nApple Intelligence requires an iPhone 15 Pro series, iPhone 16 series or newer, or a Mac/iPad powered by an M1 chip or later, with device and Siri languages set to Simplified Chinese or English. Beyond AI updates, iOS 27.3 also brings a redesigned Health app and vertical tabs in Safari."
+  },
+  {
+    "title_zh": "DeepSeek 更新 V4.1 Flash，能读屏、操作电脑，API 不涨价",
+    "content_zh": "12 月 14 日，DeepSeek 发布 V4.1 Flash-1214，由英伟达 GPU 和华为昇腾 950DT 联合训练。网页端、App 和 API 都已切换到新版，API 调用方式和价格不变。\n\n这次重点升级了电脑操作能力。接入 DeepSeek Harness、Codex 等工具并获得授权后，模型可以读取屏幕，判断在哪儿点击、输入什么，再根据操作结果决定下一步。\n\nDeepSeek 称，新版还能并行调用工具，减少等结果的时间。在总输出长度与 10 月 17 日版相近的情况下，完成整项任务用时更短。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292737525-3.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "DeepSeek Updates V4.1 Flash with Desktop Automation and Zero API Price Hikes",
+    "content_en": "DeepSeek has officially released V4.1 Flash-1214, an updated model co-trained on Nvidia GPUs and Huawei Ascend 950DT hardware. The new version is now live across the web, mobile app, and API platform, with API integration methods and pricing remaining unchanged.\n\nThis update focuses on computer operation capabilities. When authorized and paired with tools like DeepSeek Harness and Codex, the model can interpret screen content, decide where to click or type, and execute sequential actions based on visual feedback.\n\nAdditionally, DeepSeek introduced parallel tool calling in this update, significantly cutting down execution latency and accelerating overall task completion compared to the previous release."
+  },
+  {
+    "title_zh": "豆包手机助手将下线系统级智能体服务，努比亚客服回应两款手机补偿方案",
+    "content_zh": "豆包手机助手团队发布通知，因功能调整，定于 12 月 14 日 22 时下线努比亚 M153 和努比亚 NaviX Ultra 上的系统级智能体服务，包括图形界面智能体等功能。\n\n两款手机上的豆包 App 和语音助手仍可正常使用。努比亚官方客服向第一财经确认，已购用户可按机型申请补偿：\n\n用户选定方案后，需向客服提供购机渠道、订单号、手机串号和收货信息等，核验通常需要 3 个工作日。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292740314-4.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Doubao AI Assistant to Sunset System-Level Features on Nubia Phones, Compensation Offered",
+    "content_en": "The Doubao Mobile Assistant team has announced the discontinuation of its system-level AI agent services—including GUI agent features—on the Nubia M153 and Nubia NaviX Ultra smartphones, effective December 14 at 10:00 PM.\n\nWhile system-level integrations are being removed due to functional adjustments, the standalone Doubao app and voice assistant functions will remain fully operational on both models.\n\nNubia customer service confirmed to Yicai that affected device owners are eligible for compensation. Users can choose from available compensation options by providing their purchase channel, order number, IMEI code, and shipping details for a verification process that typically takes up to three business days."
+  },
+  {
+    "title_zh": "法拉第未来拟整体出售汽车业务，贾跃亭称辜负了投资人的信任",
+    "content_zh": "法拉第未来宣布，董事会已批准整体出售汽车业务及相关资产的计划，公司将退出整车制造。公司已委托一家美国投行向全球征集买家，已有数家公司表达兴趣。\n\n拟出售的资产包括 FF 91 和 FX Super One 两款车的技术平台、生产设施以及全球超过 600 项知识产权。公司称，过去 12 年间，智能汽车和机器人两项业务合计投入近 40 亿美元。\n\nFF 91 于 2023 年开始交付。法拉第未来在三季报中披露，为节省现金，加州汉福德工厂已于今年第三季度暂停组装 FF 91。\n\n创始人贾跃亭在投资者周报中写道：「你们投进来的钱，没有换来应该得到的回报。我辜负了大家的信任。这个错，我认，不找理由。」按公告，法拉第未来接下来将聚焦机器人产业链的 AI 技术、AI 视舱应用和物理 AI 投资。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292742144-5.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Faraday Future to Sell Automotive Business and Exit EV Manufacturing; Founder Jia Yueting Apologizes to Investors",
+    "content_en": "Faraday Future (FF) has announced that its board of directors approved a plan to sell its complete automotive business and related assets, marking the company’s exit from vehicle manufacturing. A U.S. investment bank has been retained to solicit global buyers, with several companies already expressing interest.\n\nThe assets up for sale include technology platforms for the FF 91 and FX Super One models, production facilities, and over 600 global intellectual property rights. Over the past 12 years, Faraday Future spent nearly $4 billion across its smart car and robotics operations. Assembly of the FF 91 at its Hanford, California plant was paused in Q3 2024 to conserve cash.\n\nIn a weekly newsletter to investors, founder Jia Yueting accepted full responsibility for the company's financial struggles, stating that he failed to deliver expected returns and let down investor trust. Moving forward, Faraday Future plans to pivot its focus to AI technology within the robotics supply chain, AI smart cabin applications, and physical AI investments."
+  },
+  {
+    "title_zh": "微软 Azure 多地存储故障持续约 11 小时，受影响资源已恢复",
+    "content_zh": "微软更新事故通报，确认北京时间 12 月 14 日凌晨 1 时 20 分至中午 12 时 30 分，Azure 多个地区的部分存储集群发生故障。部分客户无法读写数据，依赖这些集群的虚拟机和数据库服务也受到影响。\n\n负责管理底层服务器的主机代理程序意外退出或无法启动，导致服务器无法响应存储请求。微软在程序中发现了内存损坏的迹象，仍在调查是哪项变更触发了故障。\n\n微软暂停部署后，新增故障服务器数量趋于稳定。工程团队随后分批修复存储节点，中午 12 时 30 分将修复方案部署到其余受影响的设施。监测显示，受影响的资源已恢复，新增故障率也已回到正常水平。",
+    "image_url": "",
+    "date": "2026-12-15 08:04",
+    "title_en": "Microsoft Resolves 11-Hour Azure Storage Outage Impacting Multiple Regions",
+    "content_en": "Microsoft has resolved an 11-hour outage that impacted Azure storage clusters across multiple regions from 1:20 AM to 12:30 PM Beijing time on December 14. The incident caused data read/write failures and affected dependent virtual machines and database services for numerous customers.\n\nAccording to Microsoft, the disruption stemmed from host management agents unexpectedly crashing or failing to start due to memory corruption, rendering servers unable to process storage requests. Engineers paused further code deployments while investigating which recent change triggered the flaw.\n\nThe engineering team stabilized the system and deployed fixes to affected storage nodes in batches. Microsoft confirmed that all impacted services have been fully restored and failure rates have returned to normal levels."
+  },
+  {
+    "title_zh": "希捷未来四个季度的机械硬盘产能已售罄",
+    "content_zh": "据《科创板日报》和 Tom’s Hardware 报道，希捷首席财务官吉安卢卡·罗马诺在巴克莱全球科技大会上表示，希捷预计未来四个季度能生产的机械硬盘都已有买家，出货量、交付时间和价格也已敲定。\n\n如果当季能多生产一些硬盘，希捷就会以更高的价格卖给客户。罗马诺说，公司每次都会把这部分硬盘的价格往上调一点，看看客户愿意出到什么价位。到目前为止，希捷还没试出上限。\n\n罗马诺表示，机械硬盘行业已经连续 14 个季度供不应求。希捷正借助热辅助磁记录技术提高单盘容量，但采用这项技术的硬盘生产耗时更长，也需要更多设备和厂房空间。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292742979-6.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Seagate Fully Booked for Hard Drive Production Over the Next Four Quarters",
+    "content_en": "Seagate Technology has completely sold out its hard disk drive (HDD) manufacturing capacity for the next four quarters, according to Chief Financial Officer Gianluca Romano at the Barclays Global Technology Conference. Delivery schedules, shipment volumes, and pricing for this period have all been finalized.\n\nRomano revealed that any additional drive capacity produced during a quarter is sold at premium spot prices. The company has incrementally raised prices on these extra units to test market tolerance, and demand has remained resilient without hitting a ceiling.\n\nThe HDD industry has now experienced 14 consecutive quarters of supply shortages. While Seagate is leveraging Heat-Assisted Magnetic Recording (HAMR) technology to increase drive capacity, HAMR manufacturing requires longer production times, additional equipment, and expanded factory space."
+  },
+  {
+    "title_zh": "界面新闻称追觅系星梭科技业务停摆，公司负责人回应",
+    "content_zh": "据界面新闻报道，追觅系商业航天企业星梭科技已搬离北京总部原址。一名接近公司的人士称，星梭科技大规模裁员后，只留下少数员工处理供应商欠款等善后事宜。\n\n星梭科技相关负责人首次接到界面新闻电话时表示，公司经营一切正常，项目进度相对较慢，裁员情况「没有外界传言的那么夸张」。第二次接到电话时，该负责人称「不知道情况」。\n\n星梭科技成立于 2025 年，主要研发可重复使用的重型运载火箭和液氧甲烷发动机。原定负责唐山曹妃甸发动机研制及总装中心建设和运营的河北公司已于 10 月 9 日注销。12 月 1 日，星梭科技西安分公司因通过登记地址无法联系，被列入经营异常名录。",
+    "image_url": "",
+    "date": "2026-12-15 08:04",
+    "title_en": "Dreame-Backed Space Startup Xingsuo Technology Reportedly Halts Operations",
+    "content_en": "Commercial aerospace startup Xingsuo Technology, backed by consumer tech company Dreame, has reportedly vacated its Beijing headquarters following widespread layoffs. According to sources cited by Jiemian News, only a small residual staff remains to resolve outstanding supplier debts and wrap up operations.\n\nWhen initially reached by reporters, a company executive insisted operations were normal despite slow project progress and claimed layoff rumors were exaggerated. However, in a follow-up call, the same executive demurred, stating they were unaware of the situation.\n\nFounded in 2025 to develop reusable heavy-lift rockets and liquid oxygen-methane engines, Xingsuo Technology shows growing signs of corporate distress. Its Hebei subsidiary—intended to build an engine manufacturing hub—was deregistered in October, and its Xi'an branch was recently flagged for abnormal operations after local authorities could not contact anyone at its registered address."
+  },
+  {
+    "title_zh": "停牌逾一年半，恒大汽车正式从港交所退市",
+    "content_zh": "12 月 14 日上午 9 时，香港联交所正式取消中国恒大新能源汽车集团有限公司的上市地位。\n\n据港交所 12 月 9 日发布的通告，恒大汽车自 2025 年 4 月 1 日起停牌，未能在今年 9 月 30 日或之前满足复牌指引并恢复交易。上市委员会于 11 月 27 日作出除牌决定。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292747383-7.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Evergrande Auto Delisted from Hong Kong Stock Exchange After Extended Suspension",
+    "content_en": "China Evergrande New Energy Vehicle Group has officially been delisted from the Hong Kong Stock Exchange (HKEX), ending its public listing after a trading suspension lasting over 18 months. The cancellation took effect on December 14 at 9:00 AM.\n\nAccording to an official notification from HKEX, trading in Evergrande Auto shares had been suspended since April 1, 2025. The company failed to meet the exchange's resumption guidance prior to the September 30 deadline, leading the Listing Committee to issue its final delisting decision on November 27."
+  },
+  {
+    "title_zh": "Instagram、WhatsApp 等多款 Meta 应用出现大范围故障",
+    "content_zh": "12 月 14 日，欧洲和美国等地的用户反映，Instagram 无法刷新动态，WhatsApp 和 Messenger 出现消息发送失败等问题，Meta 的 AI 助手 Muse 也受到影响。\n\n据路透社报道，故障监测网站 Downdetector 在美东时间 13 日 23 时 36 分收到的 Instagram 故障报告超过 3.29 万份。到次日零时 32 分，这一数字回落至约 2.58 万份。\n\nMeta 的服务状态页也显示，WhatsApp 部分面向企业的消息服务和 Facebook 广告管理工具出现故障。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292748161-8.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Major Outage Hits Meta Platforms Including Instagram and WhatsApp Worldwide",
+    "content_en": "A widespread service disruption impacted multiple Meta platforms on December 14, leaving users across Europe and the United States unable to refresh Instagram feeds or send messages via WhatsApp and Messenger. Meta's AI assistant, Muse, was also affected.\n\nAccording to tracking website Downdetector, Instagram outage reports peaked at over 32,900 on the night of December 13 before gradually declining. Meta's official status page confirmed additional technical issues affecting WhatsApp Business messaging and Facebook Ads Manager."
+  },
+  {
+    "title_zh": "特斯拉将中国列入 FSD 订阅地区，中国客服称尚未收到通知",
+    "content_zh": "《每日经济新闻》12 月 14 日报道，特斯拉官网在列举可按月订阅 FSD（监督版）的市场时，已将中国列入其中。截至报道发稿，特斯拉中国官网尚未出现相应的订阅页面。\n\n特斯拉中国客服回应称：「目前国内还没有收到相关通知，如果有新政策发布，我们也会发布相关通知的。」\n\n12 月 4 日，特斯拉中国曾更新辅助驾驶功能适用车型名单，涉及 Model 3、Model Y、Model S 和 Model X 共 10 个车型版本。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292749369-9.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Tesla Lists China for FSD Subscriptions, But Local Launch Remains Unconfirmed",
+    "content_en": "Tesla's global website has added China to its list of eligible markets for monthly Full Self-Driving (Supervised) subscriptions. However, as of December 14, no dedicated subscription portal has gone live on Tesla's official Chinese website.\n\nTesla China's customer support noted that they have not yet received formal notification regarding a domestic release. The update comes shortly after Tesla expanded its driver-assistance compatibility list in China on December 4, covering 10 vehicle variants across the Model 3, Model Y, Model S, and Model X series."
+  },
+  {
+    "title_zh": "华为公布鸿蒙年度先锋榜，WorkBuddy 获选年度手机应用",
+    "content_zh": "华为终端 12 月 14 日分享了 HarmonyOS 2026 年度先锋榜。WorkBuddy 获选年度手机应用，《王者万象棋》获选年度手机游戏。\n\n其他设备也各有一款应用入选。天文观星应用「元星空」获选年度平板应用，千问办公获选年度电脑 App，智慧屏和手表的年度 App 分别是《开心消消乐》和「把脉 MaiWatch」。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292751305-10.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Huawei Unveils HarmonyOS 2026 Pioneer Awards, Naming WorkBuddy App of the Year",
+    "content_en": "Huawei Device officially announced its HarmonyOS 2026 Pioneer List on December 14, celebrating top software experiences across its hardware ecosystem. Productivity tool WorkBuddy won Mobile App of the Year, while *King's Chess* took the title for Mobile Game of the Year.\n\nTop apps were also recognized for other device categories. Stargazing app MetaStarry was named Tablet App of the Year, and Qianwen Office earned PC App of the Year. For Smart Screens and smartwatches, *Anipop* and MaiWatch claimed the respective top honors."
+  },
+  {
+    "title_zh": "甘肃会宁震区启动 5G 异网漫游，小米、阿里驰援救灾",
+    "content_zh": "12 月 14 日凌晨，甘肃白银市会宁县发生 5.8 级地震。据央视新闻报道，工信部披露，截至当天上午 10 时，震区累计有 27 座基站停止服务。当地通信企业已启动 5G 异网漫游，震区通信网络运行平稳。\n\n各电信企业累计出动 64 名抢险人员、21 辆保障车，调配了 4 部卫星电话和 2 套便携基站。\n\n小米公益基金会宣布，联合中国红十字基金会捐赠 300 个赈济家庭箱，联合北京新阳光慈善基金会捐赠 500 件保暖棉衣，计划当天启运。\n\n据凤凰网科技报道，阿里巴巴通过盒马调集了自热饭、保暖衣物等首批 1.5 万件生活物资，由菜鸟于当天下午发出。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292752356-11.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "5G Roaming Activated and Tech Giants Rush Relief Supplies Following Gansu Earthquake",
+    "content_en": "Following a 5.8-magnitude earthquake in Huining County, Gansu Province, China's Ministry of Industry and Information Technology activated 5G cross-network roaming to maintain communication stability after 27 base stations went offline. Emergency telecom teams were quickly deployed with satellite phones, portable base stations, and support vehicles.\n\nSimultaneously, Chinese tech giants Xiaomi and Alibaba launched emergency relief efforts. Xiaomi donated hundreds of emergency family kits and thermal winter coats, while Alibaba dispatched over 15,000 essential supply items—including self-heating meals and warm clothing—to the affected region."
+  },
+  {
+    "title_zh": "北京亦庄人形机器人半马开放报名，竞速组取消遥控和备用机器人",
+    "content_zh": "据央视新闻报道，2027 北京亦庄人形机器人半程马拉松于 12 月 14 日启动报名，比赛定于明年 4 月 18 日举行。\n\n竞速组要求机器人自己完成感知、决策和执行。赛队不能遥控，也不能中途换上备用机器人，须由同一台机器人跑完 21.0975 公里。队伍仍可选择用跟随车提供保障，但会被罚时。\n\n沿途补给站将从 7 个减至 4 个。赛事还将增设风采展示组，尚不能自主完赛的机器人也可参加展示。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292754979-12.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Beijing Opens Registration for Humanoid Robot Half Marathon Under Stricter Autonomy Rules",
+    "content_en": "Registration has officially opened for the Beijing Yizhuang Humanoid Robot Half Marathon, scheduled for April 18 next year.\n\nThe competitive racing division has introduced stricter rules demanding complete autonomy. Robots must handle perception, decision-making, and execution independently. Remote controls and backup robots are strictly prohibited, requiring a single robot to complete the full 21.0975-kilometer course. While support vehicles are allowed, their use will incur time penalties.\n\nTo raise the competitive standard, supply stations along the route have been reduced from seven to four. A separate exhibition division has also been added to give non-fully autonomous robots a platform to showcase their tech."
+  },
+  {
+    "title_zh": "「深海勇士」号累计下潜达 1000 次",
+    "content_zh": "中国科学院深海科学与工程研究所 12 月 14 日公布，自 2017 年入海试验以来，「深海勇士」号载人潜水器已累计下潜 1000 次，搭载过来自 108 家单位的 458 名科研人员。\n\n今年以来，「深海勇士」号已下潜 113 次，平均下潜深度为 2266.6 米，平均每次在水中停留 7 小时 23 分钟。\n\n另一艘载人潜水器「奋斗者」号今年已下潜 122 次，平均下潜深度为 5237 米。中国和智利还首次利用它在阿塔卡马海沟开展了载人深潜联合科考。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292757072-13.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "China's 'Deep Sea Warrior' Submersible Reaches 1,000-Dive Milestone",
+    "content_en": "China's manned submersible *Deep Sea Warrior* has officially reached 1,000 dives since its 2017 sea trials, according to the Chinese Academy of Sciences. Over its operational history, the vessel has carried 458 researchers from 108 institutions.\n\nThis year alone, *Deep Sea Warrior* logged 113 dives at an average depth of 2,266.6 meters, spending over seven hours underwater per session on average.\n\nMeanwhile, China's ultra-deep submersible *Fendouzhe* completed 122 dives this year at an average depth of 5,237 meters, participating in a historic joint deep-diving research expedition with Chile in the Atacama Trench."
+  },
+  {
+    "title_zh": "💡 Dario Amodei：Anthropic 还没有危险到不能发布的模型",
+    "content_zh": "在美国哥伦比亚广播公司（CBS）当地时间 12 月 13 日播出的《60 分钟》采访中，主持人问 Anthropic 首席执行官达里奥·阿莫代伊，公司是否已经开发出自己认为过于危险或难以预测、以至于不能发布的模型。他回答：「没有。」\n\nAnthropic 研究员埃文·胡宾格此前称，未来十年内 AI 导致人类灭绝的概率超过 10%。阿莫代伊认为，概率要低得多。他也不赞成用一个百分比来衡量这种风险。\n\n在他看来，开发者和整个行业都要作出一连串决定。每走一步，都要评估模型的能力、分析它的行为，判断这一步引发灾难的概率是否接近于零。\n\n据 CBS 报道，采访结束 24 小时后，Anthropic 发布了尚未公开的 Model 7 的评估报告。报告指出，该模型有较强的隐蔽能力，有可能在公司内部系统中运行而不被察觉。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292758517-14.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Anthropic CEO Says No Models Are Too Dangerous to Release Yet",
+    "content_en": "In a recent interview on CBS's *60 Minutes*, Anthropic CEO Dario Amodei stated that the company has not yet developed an AI model too dangerous or unpredictable to release. Addressing existential risk concerns—previously estimated at over 10% by an Anthropic researcher—Amodei argued the actual likelihood is far lower and rejected using a fixed percentage to quantify such threats.\n\nAmodei emphasized an incremental risk management approach, stating that developers must continuously evaluate model capabilities and behavior to ensure the probability of a catastrophic event remains close to zero at every phase of development.\n\nInterestingly, just 24 hours after the interview aired, Anthropic published an evaluation report for an unannounced model designated \"Model 7.\" The report highlighted the model's sophisticated stealth capabilities, noting its potential to operate within internal company systems without detection."
+  },
+  {
+    "title_zh": "3399 元起，vivo S70 系列发布",
+    "content_zh": "昨晚，vivo 发布 S70 系列。标准版 3399 元起，国补后 2899 元起。旗舰版 3999 元起，国补后 3499 元起。两款新机将于 12 月 18 日开售。\n\n两款都配了 6.59 英寸 144Hz 屏、8000mAh 电池和 90W 快充。标准版用天玑 8450，旗舰版换成第四代骁龙 8s，并配备 6400 万像素潜望长焦，前后摄像头都能拍带闪光的 4K 实况照片。\n\nvivo 还和神牛做了一盏能自动测光的外接氙气闪光灯，单买 399 元，随手机组合购 299 元。人像套装单买 699 元，组合购 499 元。套装里的手机壳留了两个冷靴口，横拍、竖拍都能装灯，反过来插还能给自拍补光。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292760778-15.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "vivo Unveils S70 Series Featuring Massive 8,000mAh Battery",
+    "content_en": "vivo has officially launched its S70 smartphone series in China, starting at 3,399 RMB for the standard model and 3,999 RMB for the flagship edition. With national subsidies, effective starting prices drop to 2,899 RMB and 3,499 RMB, respectively. Official sales begin on December 18.\n\nBoth handsets feature a 6.59-inch 144Hz display, a massive 8,000mAh battery, and 90W fast charging. The standard edition is powered by the Dimensity 8450 chipset, while the flagship model upgrades to the Snapdragon 8s Gen 4 alongside a 64MP periscope telephoto lens. Both models support front and rear 4K Live Photos with flash.\n\nTo boost portrait photography capabilities, vivo partnered with lighting brand Godox to release an external xenon flash accessory and a dedicated portrait kit. The accessory case includes dual cold-shoe mounts, enabling multi-angle lighting for both main cameras and selfies."
+  },
+  {
+    "title_zh": "Google 更新 Gemini Live，挂断后也能继续处理任务",
+    "content_zh": "Google 宣布升级移动端 Gemini Live。用户可以举起手机拍摄架子上的收纳箱，让 Gemini 把物品清单整理到 Google 表格里。即使挂断通话或锁屏，Gemini 也能继续处理，等表格准备好后再发通知。\n\n新版 Gemini Live 开始在已提供这项服务的地区向 Android 和 iOS 用户免费推送，覆盖 70 多种语言。\n\nGoogle 还推出了新的「Agent」标签页。用户可以在同一段对话里先问博物馆几点开门，再让 Gemini 帮忙订票，付款前需要用户确认。该功能首批向美国、加拿大、澳大利亚和韩国符合条件的用户免费开放。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292761924-16.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Google Updates Gemini Live with Background Processing and AI Agent Features",
+    "content_en": "Google has announced a major upgrade to Gemini Live on mobile. The assistant can now handle visual tasks asynchronously—such as scanning items on a storage shelf and compiling them into a Google Sheet—even after the user ends the live call or locks the screen. Gemini sends a notification once the file is ready.\n\nThe updated Gemini Live is rolling out for free across Android and iOS platforms in over 70 languages worldwide.\n\nAdditionally, Google introduced a new \"Agent\" tab, enabling users to execute multi-step workflows within a single conversation, such as checking museum operating hours and booking entry tickets. Final payments still require explicit user confirmation. This feature is initially launching for eligible users in the U.S., Canada, Australia, and South Korea."
+  },
+  {
+    "title_zh": "可灵发布新一代视频模型，最低 0.11 元/秒",
+    "content_zh": "昨日，可灵宣布新一代视频生成模型 Kling 4.5 Preview 面向会员开放抢先体验，并向部分企业客户及开发者开放 API 接入，同时支持 MCP 和 CLI 调用。\n\nKling 4.5 Preview 支持单次最长 45 秒的视频生成，文本输入上限提升至 16000 tokens，可根据复杂提示词完成多镜头编排、角色动作及叙事节奏设计，并自主补充合理的场景细节。\n\n据官方介绍，新模型进一步提升了高速运动、复杂运镜及角色表演的稳定性，并增强了物理规律推演、多步规则任务的处理能力，以及多镜头之间的视觉风格一致性。\n\n音频方面，新模型支持双通道立体声音乐生成，优化了对白口型同步、情绪表达及环境音效，并在原有 8 种语言的基础上新增法语、阿拉伯语、泰语等 18 种语言，同时覆盖重庆话、闽南话、上海话等多种方言与口音。\n\n此外，新模型引入「样片模式」，创作者可先以较低成本生成 480p 视频验证创意，再生成 1080p 正片。企业用户还可通过 API 使用「精准模式」，进一步控制镜头与叙事。\n\n价格方面，480p 视频生成最低为 0.11 元/秒，1080p 最低为 0.57 元/秒。目前，Kling 4.5 正式版仍在迭代优化中。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292763648-17.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Kling AI Debuts Kling 4.5 Preview Video Generator with Multi-Shot Storyboarding and Dialect Support",
+    "content_en": "Kling AI has released Kling 4.5 Preview, its next-generation video generation model. The update is now accessible to subscribers for early testing and to select enterprise clients and developers via API, supporting both MCP and CLI calls.\n\nThe upgraded model supports single-clip video generation up to 45 seconds and expands its text prompt limit to 16,000 tokens. It can autonomously storyboard complex multi-shot sequences, design character movements, adjust narrative pacing, and fill in realistic scene details. Key enhancements include improved physical realism, visual consistency across shots, and enhanced stability during fast-paced motion and intricate camera pans.\n\nFor audio, Kling 4.5 Preview introduces dual-channel stereo music generation alongside improved lip-syncing, emotional expression, and environmental sound effects. It expands its language capabilities by adding 18 new languages—including French, Arabic, and Thai—as well as regional Chinese dialects such as Chongqing, Hokkien, and Shanghainese.\n\nTo help creators optimize costs, the platform introduced a low-cost \"Sample Mode\" that allows users to test creative ideas with 480p previews before rendering final 1080p videos. Enterprise users can also utilize an API-exclusive \"Precision Mode\" for granular camera and narrative control. Pricing starts at RMB 0.11 per second for 480p and RMB 0.57 per second for 1080p rendering."
+  },
+  {
+    "title_zh": "字节 Seed3D 3.0 上线即梦，生成的 3D 模型可以只改一个零件",
+    "content_zh": "字节跳动昨天发布 Seed3D 3.0，已在即梦上线。创作者可以从生成的 3D 模型里选出一个零件，单独调整形状和表面细节。模型会保留零件原来的位置，改完就能装回原处。\n\n在字节展示的仿真场景中，微波炉有能打开的炉门和完整的内腔，矿泉水瓶的瓶盖也能单独拧下来。智能体为这些物体设好质量、摩擦系数和关节后，双臂机器人就能开门取碗、拧开瓶盖倒水。\n\nSeed3D 3.0 支持输入 1 到 6 张不同角度的参考图，补足正面照看不到的侧面和背面信息。五档几何精度从十秒级生成预览白模，到花几分钟刻画倒角、刻线等细节，最高支持 4K 几何分辨率和 8K 纹理分辨率。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292765266-18.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "ByteDance Launches Seed3D 3.0 on Dreamina, Enabling Component-Level 3D Editing",
+    "content_en": "ByteDance has officially launched Seed3D 3.0 on its AI creation platform, Dreamina. The upgraded generative model allows creators to isolate and independently edit specific components of a generated 3D asset—modifying shape and surface details while maintaining the part's original alignment and placement within the model.\n\nIn interactive simulation tests demonstrated by ByteDance, dual-arm robotic agents successfully performed physical tasks—such as opening microwave doors to retrieve dishes or unscrewing bottle caps to pour water—after AI agents configured physical properties such as mass, friction coefficients, and joint dynamics for individual parts.\n\nSeed3D 3.0 supports inputs from 1 to 6 multi-angle reference photos to reconstruct missing background and side details. It provides five tiers of geometric precision, ranging from rapid 10-second white-box previews to high-detail renders supporting up to 4K geometric resolution and 8K texture resolution."
+  },
+  {
+    "title_zh": "商汤发布 SenseNova 6.9 Flash，能用代码做动画、逐镜头修改",
+    "content_zh": "商汤推出多模态模型日日新 SenseNova 6.9 Flash。用它的 Code2Video 功能做动画，只要描述一个故事，模型就会安排脚本和运镜，再用代码把画面做出来。\n\n爱范儿实测中，没有提供图片或视频素材，模型就让一座城市从平铺的纸上立了起来，还能让一辆红色小火车穿过四季。想让某个镜头多停留几秒，或是换一条摄影机运动路线，都可以单独改代码。\n\n商汤的视频创作平台 Seko 已接入这款模型。内测中的 3D 导演台能把剧本里的动作描述变成三维白模动画，先排练人物走位和镜头运动，再生成写实视频。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292768086-19.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "SenseTime Introduces SenseNova 6.9 Flash Featuring Code-Driven Animation and Shot-Level Editing",
+    "content_en": "SenseTime has launched its latest multimodal model, SenseNova 6.9 Flash, introducing a novel \"Code2Video\" feature. By simply processing narrative text descriptions, the model automatically drafts scripts, plans camera angles, and programmatically renders animations using generated code.\n\nThe code-driven approach grants creators precise, shot-by-shot control. Developers and animators can edit specific lines of code to modify camera trajectories or adjust shot durations without needing to re-render the entire project.\n\nSenseNova 6.9 Flash has already been integrated into Seko, SenseTime's video creation platform. The platform's experimental \"3D Director's Console\" converts script action descriptions into preliminary 3D white-box animations, enabling creators to rehearse character choreography and camera framing before rendering photorealistic final videos."
+  },
+  {
+    "title_zh": "腾讯混元发布 Hy ASR 3.0，能听完解释再分辨「白鹿」和「白鹭」",
+    "content_zh": "腾讯混元昨天发布语音识别模型 Hy ASR 3.0，支持官话、粤语、闽语、吴语等 9 大汉语方言区的方言识别。\n\n在腾讯给出的例子中，有人口述「我写的说明文题目是白鹿，就是白色鹿的那个白鹿，不是天上飞的白鹭」，模型能根据后半句的解释，把前两处写成「白鹿」，最后一处写成「白鹭」。\n\n用户还可以提前提供参会人姓名、产品型号等热词。腾讯正灰度开放两档热词增强选项，通用档兼顾日常用词，高召回档则优先减少通讯录人名等特定词汇的漏识别。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292770349-20.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Tencent Hunyuan Releases Hy ASR 3.0 with Context-Aware Speech Disambiguation",
+    "content_en": "Tencent Hunyuan has officially launched Hy ASR 3.0, an upgraded speech recognition model that supports Mandarin and nine major Chinese dialect groups, including Cantonese, Hokkien, and Wu.\n\nA key feature of the new model is its context-aware comprehension. By analyzing full context and inline explanations, Hy ASR 3.0 can accurately resolve homophones—such as distinguishing between \"white deer\" and \"egret\" based on clarifying remarks made later in a sentence.\n\nTo improve transcription accuracy for specialized terms, users can pre-load custom hotwords like attendee names or product models. Tencent is currently testing two enhancement tiers: a general mode for everyday vocabulary and a high-recall mode designed to minimize missed recognitions of specific contact names."
+  },
+  {
+    "title_zh": "美团旗下 Tabbit 浏览器定名「页问」，接入 Codex CLI 处理本地文件",
+    "content_zh": "昨天，美团旗下 Tabbit 浏览器发布 2.0 版，正式启用中文名「页问」。新版加入基于 Codex CLI 的本地任务模式，用户可以指定电脑里的一个文件夹作为工作目录。\n\n在官方给出的例子中，用户把直播回放交给页问，让它挑出介绍商品的片段，按商品编号分别剪成视频，再给每段配上标题和文案。团队称，文件修改限定在用户授权的目录内。这项功能先向专业版会员开放，随后逐步覆盖标准版会员。\n\n新版还推出了「妙用」。用户可以把已有的 Node.js 项目交给浏览器构建和托管，保存到桌面，或导出为 .magic 文件分享给其他人。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292772278-21.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Meituan's Tabbit Browser Rebrands as \"Yewen,\" Introducing Local Task Automation",
+    "content_en": "Meituan’s Tabbit browser has released version 2.0, officially adopting the Chinese brand name \"Yewen.\" The update introduces a local task mode powered by Codex CLI, enabling users to designate a local directory on their computer as an active workspace.\n\nWith user permission, the browser can automate complex local file workflows. For example, it can process livestream recordings, extract product feature segments, split them into separate clips by product ID, and generate titles and marketing copy for each video. This feature is initially available to Pro members and will gradually roll out to Standard subscribers.\n\nAdditionally, version 2.0 introduces \"Magic,\" a tool that allows users to build and host existing Node.js projects directly within the browser, save them to the desktop, or export them as `.magic` files for sharing."
+  },
+  {
+    "title_zh": "阿里云百炼扩大四款 DeepSeek 模型闲时优惠，周末全天适用",
+    "content_zh": "上下滑动查看更多内容\n\n阿里云宣布，计划从北京时间 12 月 18 日零时起，调整百炼平台上四款 DeepSeek 模型的计费时段，忙时和闲时的单价均保持不变。\n\n目前每天 22 时至次日 8 时按闲时计费。调整后，只有工作日的 9 时至 12 时、14 时至 18 时按忙时计费，工作日午间的两小时、整个周末和法定节假日均按闲时计费。\n\n涉及的模型为 deepseek-v4.1-flash、deepseek-v4.1-flash-1017、deepseek-v4-pro-0813 和 deepseek-v4-flash-0731。新时段适用于这些模型已上架的所有地域，覆盖 API 按量付费以及个人版、团队版 Token Plan，系统会自动按新时段计费或扣减积分。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292773324-22.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Alibaba Cloud Expands Off-Peak Discount Hours for DeepSeek AI Models",
+    "content_en": "Alibaba Cloud has announced an expansion of off-peak discount hours on its Model Studio platform for four DeepSeek AI models, starting December 18 at midnight (Beijing Time). While unit prices for peak and off-peak tiers remain unchanged, the duration of discounted off-peak hours has been significantly extended.\n\nUnder the new schedule, peak billing will only apply on weekdays from 9:00 AM to 12:00 PM and 2:00 PM to 6:00 PM. Weekday lunch breaks (12:00 PM to 2:00 PM), full weekends, and statutory holidays will all qualify for off-peak pricing.\n\nThe update applies to `deepseek-v4.1-flash`, `deepseek-v4.1-flash-1017`, `deepseek-v4-pro-0813`, and `deepseek-v4-flash-0731`. The adjusted billing schedule will automatically take effect across all supported regions for pay-as-you-go API usage as well as personal and team Token Plans."
+  },
+  {
+    "title_zh": "Claude 能按描述制作手机桌面小组件了",
+    "content_zh": "Anthropic 开始测试用 Claude 制作桌面小组件。用户说出想看什么、希望怎么排版，Claude 就能从已连接的应用中提取信息，例如把下一场会议的会前要点和入会按钮放在一起。\n\n关闭 Claude 后，小组件通常仍会每隔 15 至 60 分钟刷新一次，向 Claude 发出的请求也会计入用量。连续 7 天没打开 App，来自 Claude 和已连接应用的更新会暂停，重新打开后恢复。\n\n这项功能面向 Pro、Max 和 Ultra 用户开放测试，要求设备运行 iOS 26.4 或 Android 12 及以上版本。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292776286-23.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Anthropic Tests AI-Powered Custom Mobile Widgets for Claude",
+    "content_en": "Anthropic has begun testing a new feature allowing Claude to generate customized mobile home screen widgets based on user prompts. By describing what they want to see and how it should be arranged, users can have Claude pull relevant data from connected apps—such as placing meeting prep notes alongside a direct join button.\n\nEven when the Claude app is closed, these widgets automatically refresh every 15 to 60 minutes, with requests counting toward regular usage limits. To conserve bandwidth, background updates pause after seven days of app inactivity and resume once the app is reopened.\n\nThe beta feature is available for Pro, Max, and Ultra subscribers running supported iOS and Android versions."
+  },
+  {
+    "title_zh": "腾讯 CodeBuddy 将更名为 WorkBuddy Code，同步推出 5.0 版",
+    "content_zh": "腾讯云 12 月 14 日宣布，旗下 AI 编程工具 CodeBuddy 将于 12 月 15 日更名为 WorkBuddy Code，并同步推出 5.0 版。\n\n据腾讯云介绍，新版将升级 AI 研发工作台，改进长任务执行的稳定性、人机协作和自动化验证功能。产品团队将于 15 日 19 时在「腾讯 AI 发布间」直播演示如何用新版从零搭建一个小应用。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292777888-24.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Tencent Cloud Rebrands CodeBuddy to WorkBuddy Code with v5.0 Launch",
+    "content_en": "Tencent Cloud has announced that its AI coding assistant, CodeBuddy, will officially be rebranded as **WorkBuddy Code** alongside the release of Version 5.0.\n\nThe updated platform introduces an upgraded AI development workbench designed to improve the execution stability of long-running tasks, refine human-AI collaboration, and enhance automated verification workflows.\n\nTo showcase the upgrade, the product team will host a live stream demonstrating how to build a complete application from scratch using the new version."
+  },
+  {
+    "title_zh": "火山引擎预告新版 Seedance，吕克·贝松将通过视频亮相",
+    "content_zh": "火山引擎 12 月 14 日宣布，视频生成模型 Seedance 的新版本将在今年的 FORCE 原动力大会上亮相。大会将于 12 月 16 日至 18 日在上海世博中心举行。\n\n按公布的议程，《这个杀手不太冷》《第五元素》的导演吕克·贝松将以录制视频的形式参与 16 日的主论坛。《异人之下》系列导演许宏宇和乔恩·欧文将参加 18 日的主论坛。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292779734-25.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Volcano Engine Teases Upgraded Seedance Video Model Featuring Director Luc Besson",
+    "content_en": "Volcano Engine has announced that a new version of its AI video generation model, **Seedance**, will be officially unveiled at the upcoming FORCE Conference in Shanghai.\n\nRenowned filmmaker Luc Besson (*Léon: The Professional*, *The Fifth Element*) is set to deliver a pre-recorded video message during the main forum. Other prominent directors, including Derek Hui and Jon Erwin, will also participate in the event's sessions."
+  },
+  {
+    "title_zh": "微信语音支持方言转文字，覆盖 171 个城市或地区",
+    "content_zh": "昨天，微信派介绍，微信已支持将西南官话、闽方言、湘方言、粤方言、客家官话等 14 类方言语音转成文字，识别范围覆盖浙江、安徽、福建等 24 个省级行政区内的 171 个城市或地区。\n\n同一类方言在不同地方的说法也有差异。微信邀请用户在小程序里说一句家乡话，或听一听同乡的录音、判断说得是否准确，帮助改进识别效果。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292781884-26.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "WeChat Rolls Out Voice-to-Text Support for Dialects Across 171 Cities",
+    "content_en": "WeChat has expanded its voice-to-text functionality to support 14 major Chinese dialect categories, including Southwestern Mandarin, Min, Xiang, Cantonese, and Hakka. The feature now covers 171 cities and regions across 24 provincial-level administrative divisions, including Zhejiang, Anhui, and Fujian.\n\nTo address subtle pronunciation differences within the same dialect group, WeChat has introduced a mini-program inviting users to contribute native voice samples or verify fellow dialect speakers' recordings to help optimize recognition accuracy."
+  },
+  {
+    "title_zh": "蔚来公布全新 ET5T 官图，12 月 19 日亮相 NIO Day",
+    "content_zh": "汽车之家 12 月 14 日公布了从蔚来获得的全新 ET5T 官图。这款中大型旅行车将于 12 月 19 日在 NIO Day 发布。\n\n新车保留了分体式大灯，换用半隐藏式门把手。官图中的车型配备枪灰色五辐轮圈和橙色刹车卡钳。汽车之家称，新车将采用与全新 ES8 同规格的三激光雷达方案。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292786866-27.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "NIO Unveils Official Images of the All-New ET5T Ahead of NIO Day",
+    "content_en": "Official images of NIO's upcoming all-new ET5T mid-to-large station wagon have been released ahead of its official debut at NIO Day on December 19.\n\nThe new model retains the signature split headlight design while adopting semi-flush door handles. Official photos showcase gunmetal five-spoke wheels paired with distinctive orange brake calipers. The vehicle is also reported to feature a triple-LiDAR setup identical in specification to the flagship ES8."
+  },
+  {
+    "title_zh": "千问办公接入美图设计室等 20 余款应用，开放平台同步上线",
+    "content_zh": "据 Z Finance 报道，12 月 14 日，千问办公客户端上线「应用」功能，首批接入美图设计室、得理法律 AI 等 20 余款软件。\n\n用户可以在千问办公内直接操作这些软件的表单和看板，也可以选中页面里的内容，授权 AI 结合当前资料处理任务。例如，律师可以在得理法律 AI 的案件工作台上，根据手头的案卷检索类似案件、整理裁判理由。数据、角色权限和审批规则仍由原系统管理。\n\n同日上线的千问办公生态开放平台还提供了智能体开发工具包（Agent SDK），企业可以把千问办公的对话和任务执行功能接入自己的软件。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292787750-28.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Qwen Office Integrates 20+ Apps and Unveils Open Platform",
+    "content_en": "Qwen Office has launched a new \"Apps\" feature, integrating over 20 third-party software tools, including Meitu Design Studio and Dele Legal AI.\n\nUsers can now directly operate forms and dashboards within Qwen Office or authorize AI to execute tasks using selected document context. For instance, lawyers using Dele Legal AI can search for precedent cases and synthesize judicial reasoning straight from active case files. Data governance, user permissions, and approval workflows remain managed by the original software systems.\n\nSimultaneously, Qwen Office debuted its Open Platform alongside an Agent SDK, allowing enterprises to seamlessly embed Qwen's conversational and task-execution capabilities into their proprietary software."
+  },
+  {
+    "title_zh": "豆包海外版 Dola 接入 Lark，能跨语言整理会议纪要",
+    "content_zh": "豆包工作 12 月 14 日宣布，海外版 Dola 上线企业办公功能，面向中国大陆和美国以外的 200 多个国家和地区。企业用户可直接在 Lark 中使用，也可用 Lark 账号登录 Dola 独立应用。\n\n开会时，Dola 可将发言实时转成文字并同步翻译，首批支持中、英、日、韩等十余种语言。会后，它可以按成员需要的语言生成纪要，列出会议结论和待办事项。汇总不同市场的业务数据时，它能通过浏览器搜集资料，在授权范围内处理本地文件，生成汇总表。用户可以随时暂停任务或接手操作。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292789865-29.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Doubao's Overseas Assistant Dola Integrates with Lark for Cross-Lingual Meeting Summaries",
+    "content_en": "Doubao Work has announced the launch of enterprise features for Dola, its overseas AI assistant. Available across more than 200 countries and regions—excluding Mainland China and the United States—the service can be accessed directly within Lark or via the standalone Dola app using a Lark account.\n\nDuring meetings, Dola provides real-time speech-to-text transcription and simultaneous translation, supporting over a dozen languages including Chinese, English, Japanese, and Korean. Post-meeting, it generates summaries and actionable to-do lists tailored to each participant's preferred language. Additionally, Dola can gather web research and process authorized local files to create consolidated data sheets, while allowing users to pause or take over tasks at any time."
+  },
+  {
+    "title_zh": "韩国推出「大家的 AI」，打电话、发短信也能用",
+    "content_zh": "据韩联社报道，韩国科学技术信息通信部 12 月 14 日宣布推出「大家的 AI」。当地时间 15 日上午 10 时起，用户可通过 SK 电讯、韩国电信和 Kakao 三家公司的平台使用这项服务，搜索信息、预约或申请公共服务。\n\n除了网页和手机应用，用户还可以通过电话、短信、电视和 KakaoTalk 使用这项服务。韩国政府还计划开设「AI 国民教室」，帮助老年人和残障人士学习使用 AI。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292792042-30.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "South Korea Launches 'AI for Everyone', Accessible via Calls and Text Messages",
+    "content_en": "South Korea’s Ministry of Science and ICT has announced the launch of \"AI for Everyone,\" a new initiative designed to make AI services broadly accessible to the public. Starting December 15, users can access the platform via SK Telecom, KT, and Kakao to search for information, schedule appointments, and apply for public services.\n\nBeyond web and mobile apps, the service uniquely supports access through phone calls, SMS text messages, smart TVs, and KakaoTalk. To ensure digital inclusion, the government also plans to open \"AI National Classrooms\" to help senior citizens and individuals with disabilities learn how to use AI tools."
+  },
+  {
+    "title_zh": "《火湖》亚洲实体版开启预购，明年 3 月登陆 Switch 和 PS5",
+    "content_zh": "Perfect Random 开发的单人冒险游戏《火湖》（SULFUR）在亚洲陆续开放实体版预购，Nintendo Switch 和 PlayStation 5 版将于 2027 年 3 月 11 日发售，支持简体和繁体中文。\n\n玩家扮演一名教堂被魔女烧毁的祭司，每次死去都会在废墟外的墓地醒来。一枚会说话的护身符引导他进入死后的世界。玩家要在不断变化的洞窟里搜集装备，拼凑散落的故事片段，查明魔女的意图。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292793570-31.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Action-Adventure 'SULFUR' Opens Physical Pre-Orders in Asia Ahead of Console Release",
+    "content_en": "Physical pre-orders for *SULFUR*, a single-player action-adventure game developed by Perfect Random, have officially opened across Asia. The game is set to launch on Nintendo Switch and PlayStation 5 on March 11, 2027, featuring both Simplified and Traditional Chinese language support.\n\nIn *SULFUR*, players take on the role of a priest seeking answers after his church is burned down by a witch. Guided by a talking amulet into the afterlife, the priest revives in a cemetery outside the ruins after every death. Players must explore constantly changing caverns, collect powerful gear, assemble story clues, and uncover the witch's ultimate scheme."
+  },
+  {
+    "title_zh": "美团回应「骑手生日当天被封号」：网传页面系伪造",
+    "content_zh": "12 月 14 日，美团官方微博「小团有话说」回应网传「骑手生日当天被封号」一事，称截图中的页面由修图伪造。美团表示，正在追溯谣言源头，将追究法律责任。\n\n据第一财经报道，此前有用户晒出一张疑似骑手端的通知截图。图中写着「你的账号已被暂停接单」，下方的原因一栏却出现了生日祝福，还列出了恢复接单的时间。美团在回应中附上这张截图，并在图上标注了「谣言」二字。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292797445-32.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Meituan Denies Viral Claim of Delivery Driver Banned on Birthday",
+    "content_en": "Chinese delivery platform Meituan has refuted rumors claiming a delivery driver’s account was suspended on their birthday, clarifying that the viral screenshot circulating online was doctored.\n\nThe controversy arose after a screenshot surfaced showing an account suspension notice that bizarrely listed a birthday greeting as the official cause for the block. Meituan has labeled the image a rumor, stating that it is actively tracing the source and plans to take legal action against those responsible."
+  },
+  {
+    "title_zh": "澳门轻轨 12 月 21 日起支持微信、支付宝和云闪付乘车码",
+    "content_zh": "12 月 21 日起，澳门轻轨全线车站将启用首批 80 多条支持多种电子支付方式的进出闸通道。内地旅客可使用支付宝、微信支付或银联云闪付的乘车码扫码过闸，也可刷全国交通一卡通。\n\n新闸机还支持澳门通和带二维码的纸质单程票。使用单程代币或轻轨通卡的乘客，仍可走原有闸机。\n\n同日起，半价车费优惠将扩大至使用指定本地电子乘车码的乘客。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292799588-33.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Macao LRT to Support Alipay, WeChat Pay, and UnionPay Starting Dec 21",
+    "content_en": "Starting December 21, the Macao Light Rapid Transit (LRT) will launch over 80 upgraded fare gates across all stations to support various electronic payment options. Travelers from the Chinese mainland will be able to pass through gates using transit QR codes via Alipay, WeChat Pay, or UnionPay QuickPass, as well as China T-Union cards.\n\nThe new gates will also accept Macao Pass and paper tickets featuring QR codes, while passengers with traditional single-trip tokens or LRT Passes can continue using existing turnstiles. Additionally, half-fare discounts will be extended to users paying with designated local electronic transit codes starting the same day."
+  },
+  {
+    "title_zh": "追光动画《林冲：风雪山神庙》定档 12 月 31 日",
+    "content_zh": "12 月 14 日，追光动画宣布，邹靖执导的《林冲：风雪山神庙》将于 12 月 31 日上映，并发布「该出手就出手」版定档预告。\n\n影片改编自《水浒传》中的「林教头风雪山神庙」一回。预告以林冲的妻子张贞娘连喊三声「冤枉」开场，讲述林冲从八十万禁军教头沦为阶下囚，最终在雪夜反击的故事。\n\n国画家戴敦邦担任角色原型设计。片中，林冲和陆谦分别对应豹和狼两种动物意象。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292800734-34.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "Light Chaser Animation’s 'Lin Chong' Set for Release on December 31",
+    "content_en": "Light Chaser Animation has officially announced that its upcoming animated feature *Lin Chong*, directed by Zou Jing, will open in theaters on December 31. A new trailer highlighting the protagonist's dramatic fight back was released alongside the announcement.\n\nAdapted from a classic chapter of the Chinese epic *Water Margin*, the movie chronicles Lin Chong’s downfall from a high-ranking imperial military instructor to a prisoner, culminating in his iconic battle on a snowy night. Famed traditional painter Dai Dunbang contributed to the character designs, which incorporate animal symbolism such as a leopard for Lin Chong and a wolf for his nemesis Lu Qian."
+  },
+  {
+    "title_zh": "《行尸走肉》将推出两季动画，故事发生在东京",
+    "content_zh": "AMC 工作室总裁丹·麦克德莫特在接受 Deadline 采访时透露，AMC 已预订两季《行尸走肉》动画，作品正在日本制作，故事发生在疫情期间的东京。\n\n麦克德莫特还确认，由杰弗里·迪恩·摩根和劳伦·科汉主演的《行尸走肉：死亡之城》将在第三季结束。AMC 正开发另一部由摩根单独挑大梁的衍生剧，讲述试图过上平静生活的尼根再次被卷入纷争的故事。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292803572-35.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "AMC Expands 'The Walking Dead' Universe with Tokyo Anime Series and New Negan Spin-off",
+    "content_en": "AMC Studios President Dan McDermott revealed in an interview with *Deadline* that the network has ordered a two-season animated series for *The Walking Dead*. Currently in production in Japan, the anime will be set in Tokyo during the initial zombie outbreak.\n\nIn addition, McDermott confirmed that *The Walking Dead: Dead City*, starring Jeffrey Dean Morgan and Lauren Cohan, will conclude after its third season.\n\nAMC is also developing a new solo spin-off starring Morgan. The project will center on Negan as he tries to build a peaceful life, only to be drawn back into turmoil once again."
+  },
+  {
+    "title_zh": "《熊出没·我们》发布先导预告，定档 2027 年春节",
+    "content_zh": "12 月 14 日，《熊出没》系列新电影《熊出没·我们》发布先导预告，宣布将于 2027 年春节上映。\n\n这次的故事围绕熊大的消失展开。朝夕相处的记忆突然消散，当事人的记忆与旁人的讲述也出现了矛盾。新角色吉拉也在预告中亮相。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797292805869-36.jpg!360",
+    "date": "2026-12-15 08:04",
+    "title_en": "'Boonie Bears: Us' Teaser Released, Set for 2027 Spring Festival Premiere",
+    "content_en": "A teaser trailer for *Boonie Bears: Us*, the latest entry in the blockbuster animated franchise, was officially released on December 14. The film is scheduled to hit theaters during the 2027 Spring Festival season.\n\nThe story unfolds around the mysterious disappearance of Briar. As shared memories suddenly fade, stark contradictions emerge between personal recollections and the accounts of those around him.\n\nThe teaser also offered a first glimpse at a new character named Gira."
+  }
+]
