@@ -1,122 +1,266 @@
 [
   {
-    "title_zh": "ChatGPT 合并 Chat 与 Work 模式，更多 Plus 用户获推送",
-    "content_zh": "OpenAI 扩大了 ChatGPT 普通聊天（Chat）与智能体工作模式（Work）合并体验的推送范围，更多 Plus 用户现已陆续收到更新。\n\n合并后，ChatGPT 将采用统一的对话界面，用户无需手动切换至 Work 模式，即可调用云端浏览器、文件操作等智能体能力。ChatGPT 也可以根据任务的复杂程度，自动切换至更高的推理强度。\n\n与此同时，ChatGPT 与 Codex 将共享使用额度。共享额度耗尽后，用户仍可使用 Instant 模式进行普通文本对话。\n\n新的额度体系以 token 为计量单位，Plus 用户同时受到 5 小时和每周使用额度的限制。普通文本对话、网页搜索、上传文件问答及 Python 工具调用在 Instant 模式下不消耗共享额度，但高阶推理、图像生成和语音等功能将计入额度。\n\n此次更新于 12 月 14 日率先向 Pro 用户推送，随后扩大至 Plus 和符合条件的 Business 用户，并将在未来几周内陆续覆盖 Enterprise 用户。Codex 则继续保留独立入口。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379894747-4.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "OpenAI Expands Unified 'Chat' and 'Work' Experience to More ChatGPT Plus Users",
-    "content_en": "OpenAI has expanded the rollout of its consolidated ChatGPT interface to more Plus subscribers, merging standard conversation and agent-driven \"Work\" capabilities into a single environment. Under this unified design, users no longer need to switch modes manually to access tools like cloud browsing or file manipulation, as ChatGPT automatically adjusts its reasoning intensity based on task complexity.\n\nAlong with the interface overhaul, OpenAI introduced a unified token-based usage system shared between ChatGPT and Codex. While advanced reasoning, image generation, and voice features draw from shared limits—subject to five-hour and weekly caps for Plus subscribers—standard text chats, web searches, file Q&A, and Python tool calls remain unmetered in Instant mode.\n\nThe update initially launched for Pro users on December 14 and is now rolling out to Plus and eligible Business accounts, with Enterprise coverage planned in the coming weeks. Codex will retain its dedicated entry point."
+    "title_zh": "苹果缩减 Vision Pro 销售，美国 99% 门店已无法线上下单自提",
+    "content_zh": "据彭博社报道，苹果正在缩减 Vision Pro 的销售规模。彭博社查询苹果美国在线商店后发现，99% 的美国零售店已无法选择到店自提，这曾是购买这款头显的主要方式之一。\n\n据 MacRumors 转述，少数仍接受自提订单的门店，取货时间也排到了明年 2 月。选择送货上门，预计送达时间为明年 1 月或 2 月。多名零售店员工告诉彭博社，供顾客直接到店购买的库存也在减少。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465114877-1.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Apple Scales Back Vision Pro Retail Availability as In-Store Pickups Disappear Across 99% of US Stores",
+    "content_en": "Apple appears to be scaling back retail availability for its Vision Pro headset. According to a report by Bloomberg, roughly 99% of Apple’s U.S. retail stores no longer offer online ordering with in-store pickup—previously one of the primary methods for purchasing the spatial computer.\n\nFor the small fraction of stores still accepting pickup orders, fulfillment dates have been pushed back to February next year. Home delivery orders face similar delays, with estimated delivery windows extending into January or February. Apple Store employees also confirmed that physical inventory reserved for walk-in purchases is steadily declining."
   },
   {
-    "title_zh": "曝追觅飞书账号已停用，内部人士估计坏账或超 100 万元",
-    "content_zh": "12 月 15 日，据第一财经报道，一位飞书内部人士确认，追觅的飞书账号已被停用。另一位飞书内部人士估计，按追觅的企业规模，这笔坏账可能超过 100 万元。\n\n后者表示，飞书通常只会在多次追款无果后才考虑停服。\n\n飞书按企业实际分配的付费席位计费，产线员工及部分外包人员通常不占用这些席位。截至第一财经发稿，飞书方面尚未公开回应。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379896069-5.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Dreame's Feishu Account Suspended Over Alleged Unpaid Fees Exceeding ¥1 Million",
-    "content_en": "Smart home appliance maker Dreame has reportedly had its account suspended on enterprise platform Feishu following overdue payments, according to a report by Yicai on December 15. A Feishu insider estimated that the unpaid balance from Dreame could exceed 1 million RMB.\n\nSources familiar with the matter noted that Feishu typically resorts to service termination only after multiple unsuccessful collection attempts. The platform charges enterprises based on active assigned seats, excluding factory workers and certain external contractors.\n\nFeishu has not yet released an official statement regarding the report."
+    "title_zh": "汽车新国标要求保留实体操纵件，换挡、雨刷、双闪不能只靠触屏",
+    "content_zh": "工信部发布汽车强制性国家标准 GB 4094—2026 的解读。换挡、雨刷、除霜除雾、双闪和车载事故紧急呼叫等功能都要配备实体操纵件。\n\n这些操纵件的位置要固定，电源和控制回路须独立于车载显示屏，感应操作和功能触发也不能依赖屏幕。操作面有效尺寸至少为 10 毫米 × 10 毫米，或能让驾驶员通过凸起、间隙等触觉特征定位，操作后还要有反馈。\n\n新国标从 2027 年 7 月 1 日起分阶段实施。其中，实体操纵件要求从 2028 年 7 月 1 日起适用于新申请型式批准的车型，已获型式批准的车型从 2029 年 1 月 1 日起执行。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465119890-2.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "China Mandates Physical Buttons in Cars, Banning Touchscreen-Only Controls for Essential Functions",
+    "content_en": "China’s Ministry of Industry and Information Technology (MIIT) has published an official interpretation of the updated mandatory automotive standard (GB 4094—2026), requiring vehicle manufacturers to maintain physical controls for critical driving functions. Under the new rules, essential operations—including gear shifting, windshield wipers, defrosting, hazard lights, and emergency call systems—can no longer rely exclusively on touchscreens.\n\nThe standard specifies that these physical switches must be placed in fixed locations with electrical circuits completely independent of the vehicle's central display screen. Controls must feature an operational surface of at least 10 mm × 10 mm (or offer distinct tactile identifiers like ridges and gaps) and provide tangible feedback upon activation.\n\nThe updated standard will be implemented in phases starting July 1, 2027. The requirement for physical controls will apply to newly approved vehicle models beginning July 1, 2028, and to existing models starting January 1, 2029."
   },
   {
-    "title_zh": "《我爱我家》AI 续集在 B 站下架，UP 主致歉",
-    "content_zh": "据长安街知事报道，12 月 15 日，B 站 UP 主「吐嚎影院」制作的《我爱我家》AI 续集已从其账号主页下架。作者在微博向著作权人和原剧主创致歉，承认自己「在版权边界和法律意识上存在严重不足」，承诺不再制作、发布相关内容。\n\n原版《我爱我家》共 120 集。「吐嚎影院」从 11 月起用生成式 AI 续写了第 121 至 123 集，沿用了原剧的人物、台词和场景，还制作了衍生视频《老和大战维达》。\n\n12 月 14 日，著作权方中国国际文化艺术中心委托律师事务所发布声明，称上述视频未经授权，涉嫌侵犯改编权、信息网络传播权并构成不正当竞争，要求下架相关视频。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379896798-6.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Creator Takes Down Unauthorized AI Sequel to Classic Chinese Sitcom 'I Love My Family'",
-    "content_en": "A Bilibili content creator operating under the name \"Tuhao Movie\" has removed an AI-generated continuation of the iconic Chinese sitcom *I Love My Family* following legal action by the show's copyright owner. The creator posted an apology on Weibo, citing a lack of legal awareness and promising to permanently cease producing related content.\n\nOriginally spanning 120 episodes, *I Love My Family* was extended by the creator starting in November using generative AI to produce episodes 121 through 123, along with spinoff clips. The AI-generated videos directly reused the original show's characters, dialogue, and iconic settings.\n\nOn December 14, copyright owner China International Cultural & Arts Center issued a formal legal notice alleging unauthorized adaptation, infringement of information network transmission rights, and unfair competition, demanding an immediate takedown of all related material."
+    "title_zh": "梁汝波回应视频生成耗算力：只占字节推理 Token 总量的 1.4%",
+    "content_zh": "在 12 月 16 日的火山引擎 FORCE 大会上，字节跳动 CEO 梁汝波谈到视频生成的算力开销。他给出的一个数字是，在字节跳动全部推理 Token 中，视频生成占 1.4%。\n\n梁汝波解释，Seedance 生成视频用不到高带宽内存（HBM）。字节把五年前为搜索和推荐业务设计、后来淘汰下来的芯片互联起来，用于生成视频，单颗芯片成本为 30 美元。公司目前几乎把所有高性能算力都用在了扩大语言模型规模上。\n\n他认为，视频只要生成一次，就能反复播放，每次观看都无需再消耗 Token。以徐工集团为例，团队尝试用 Seedance 等模型将技术手册和设备三维模型转成操作演示，制作一条售后服务视频的时间从 5 天缩短到了 4 小时。海科集团则把储罐泄漏等危险场景做成安全培训视频。\n\n梁汝波把企业服务列为字节跳动会长期投入的核心业务之一。他认为，AI 能改变团队协作的方式。据他透露，豆包工作上线 4 个月，日活跃用户已突破 1200 万。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465121168-3.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "ByteDance CEO Demystifies AI Video Costs, Revealing It Accounts for Just 1.4% of Inference Tokens",
+    "content_en": "Speaking at the Volcano Engine FORCE conference, ByteDance CEO Liang Rubo addressed concerns over the massive compute resources typically required for AI video generation. Liang revealed that video generation currently accounts for a mere 1.4% of ByteDance’s total inference token usage.\n\nLiang explained that ByteDance's Seedance video generation model does not rely on costly High Bandwidth Memory (HBM). Instead, the company repurposed interconnected legacy chips—originally designed five years ago for search and recommendation systems—costing just $30 per chip. This strategy enables ByteDance to allocate almost all of its top-tier high-performance computing power toward scaling large language models.\n\nHighlighting the practicality of AI video, Liang pointed out that once a video is generated, it can be replayed infinitely without consuming further compute tokens. Practical enterprise adoption is already accelerating: manufacturing giant XCMG reduced its technical demonstration video production time from five days to just four hours using Seedance. Liang also revealed that Doubao Work has reached over 12 million daily active users within four months of its launch."
   },
   {
-    "title_zh": "DeepSeek 一天两次服务中断，12 月以来已出现 6 次异常",
-    "content_zh": "据界面新闻，DeepSeek 自 12 月以来已出现 6 次服务异常，其中两次发生在 12 月 15 日。\n\n当天下午 1 点 39 分至 1 点 54 分，DeepSeek 网页服务部分中断。晚间 7 点 10 分，DeepSeek 的 API 服务也出现部分中断。状态页面显示，晚间受影响的是 DeepSeek V4 Pro 的 API 服务，持续 8 分钟后恢复。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379897609-7.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "DeepSeek Suffers Sixth Outage Since December After Double Disruption in a Single Day",
-    "content_en": "Chinese AI provider DeepSeek suffered two separate service outages on December 15, bringing its total number of technical disruptions to six since the start of December, according to Jiemian News.\n\nThe first incident occurred in the afternoon, resulting in a 15-minute partial outage of DeepSeek's web platform. Later that evening, the company's API service—specifically affecting the DeepSeek V4 Pro model—experienced an eight-minute disruption before normal operations were restored."
+    "title_zh": "Google 发布最强网络安全模型 Gemini Titanium，暂不向公众开放",
+    "content_zh": "Google DeepMind 正式发布网络安全专用 AI 模型 Gemini Titanium，目前仅向少数通过严格审查的合作伙伴开放。\n\n与面向大众的 Gemini 4 Neon 不同，Gemini Titanium 专门针对网络安全任务进行优化，能够自主发现软件漏洞、验证漏洞是否可被利用，并编写相应的修复补丁。\n\n根据 Google 公布的测试数据，在考察漏洞利用能力的 ExploitBench PLUS 测试中，Gemini Titanium 的得分达到 63.5%，高于 GPT-6.2 Astra 的 40.4%、Claude Mythos 5.2 的 36.5% 和 Gemini 4 Neon 的 7.7%。\n\n在实际应用中，Chrome 安全团队借助 Gemini Titanium 在 Chromium 代码库中发现了 140 个此前未知的漏洞，发现的已验证漏洞数量达到同级别竞品模型的 5 倍。\n\n考虑到相关能力也可能被攻击者利用，Google 将通过其网络防御计划新增的 Fairwind Beacon 层级，向符合条件的关键基础设施运营商、盟友国家政府机构及授权安全研究机构等开放模型。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465144529-4.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Google DeepMind Debuts Gemini Titanium, Its Powerful Cybersecurity AI Model",
+    "content_en": "Google DeepMind has officially launched Gemini Titanium, a specialized AI model engineered specifically for advanced cybersecurity tasks. Unlike general-purpose models such as Gemini 4 Neon, Titanium is optimized to autonomously discover software vulnerabilities, verify exploitability, and generate security patches.\n\nIn Google's ExploitBench PLUS benchmark tests, Gemini Titanium scored 63.5%, significantly outperforming rival models such as GPT-6.2 Astra (40.4%) and Claude Mythos 5.2 (36.5%). During real-world testing, Chrome's security team leveraged Titanium to discover 140 previously unknown vulnerabilities within the Chromium codebase—yielding five times more verified flaws than competing models.\n\nTo prevent potential misuse by cyber attackers, Google is withholding a public release. Instead, access will be restricted to vetted partners—including critical infrastructure operators, allied government agencies, and authorized security researchers—via the newly added Fairwind Beacon tier of its cyber defense initiative."
   },
   {
-    "title_zh": "「海牛Ⅲ号」在 7742.5 米深海底作业，刷新世界钻探水深纪录",
-    "content_zh": "据央视新闻报道，由湖南科技大学牵头研制的海底取芯钻机系统「海牛Ⅲ号」完成海试，将深海地质钻探的最大作业水深从 7608 米推进至 7742.5 米。此前的纪录由日本「地球号」钻探船保持。\n\n在为期 23 天的海试中，「海牛Ⅲ号」在太平洋海底完成了 4 个试验孔的钻探，还首次在水深 7733 米的海底钻获洋壳硬岩样品。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379898706-8.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "China's Hainiu III Sets Deep-Sea World Record with 7,742-Meter Drilling Operation",
-    "content_en": "China’s *Hainiu III* seabed coring drill system has successfully completed its sea trials, setting a new world record for deep-sea geological drilling at an operational depth of 7,742.5 meters. Led by Hunan University of Science and Technology, the mission broke the previous record of 7,608 meters held by Japan's drilling vessel *Chikyu*.\n\nDuring its 23-day trial in the Pacific Ocean, *Hainiu III* completed drilling operations across four test holes and successfully retrieved hard rock samples from the oceanic crust at a depth of 7,733 meters for the first time."
+    "title_zh": "字节发布 Seedance 2.6，李连杰在 AI 短片里对战年轻时的方世玉",
+    "content_zh": "12 月 16 日，火山引擎在 FORCE 原动力大会上发布视频生成模型 Seedance 2.6。现场播放了一段李连杰参与创作的武侠短片，片中的他与自己年轻时饰演的方世玉交了手。\n\n据火山引擎介绍，新版加强了对参考素材的利用，支持视频编辑和续接，改善了人物快速运动时的稳定性和前后画面的一致性，也能更准确地执行运镜和剪辑指令。\n\nSeedance 2.6 将提供旗舰版和 Flash 版，API 将于近期上线。发布会最后，火山引擎还预告了 Seedance 3.0。\n\n火山引擎同时上线 AI 版权商业化平台，创作者获得授权后可以用 AI 改编经典作品。首批上线的近百个 IP 包括李连杰及其经典动作电影。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465151426-5.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "ByteDance Unveils Seedance 2.6 Video AI, Features Jet Li Fighting His Younger Self",
+    "content_en": "At the FORCE conference on December 16, ByteDance's cloud unit, Volcano Engine, unveiled its latest video generation model, Seedance 2.6. To highlight the model's capabilities, the event premiered a martial arts short film featuring martial arts legend Jet Li battling a digital version of his younger self playing the iconic character Fong Sai-yuk.\n\nSeedance 2.6 offers major upgrades in video editing, scene extension, fast-motion stability, visual consistency across frames, and precise execution of camera movement commands. Volcano Engine announced that Seedance 2.6 will be available in both Flagship and Flash versions via API soon, while also teasing the development of Seedance 3.0.\n\nIn addition, Volcano Engine introduced an AI copyright commercialization platform, allowing authorized creators to adapt classic works using AI. The initial catalog includes nearly 100 licensed intellectual properties, anchored by Jet Li and his classic action film portfolio."
   },
   {
-    "title_zh": "国行 Switch 将于 12 月 31 日停止维修",
-    "content_zh": "腾讯 Nintendo Switch 12 月 15 日提醒，国行 Nintendo Switch、OLED 版主机及相关配件的维修服务和相关客户服务将于 12 月 31 日停止。需要维修的用户应提前联系客服，12 月 31 日前寄出的设备仍可送修，以寄件时间为准。\n\n涉及的配件包括 Joy-Con、底座、电源适配器、专业手柄、充电握把、转轴式充电支架、Ring-Con（不含握把海绵）和精灵球 Plus。\n\n腾讯还提醒，国行 Switch 的网络相关服务已于今年 5 月 15 日停止。如果维修时需要更换主板，换板后将无法重新下载数字版游戏或工具类软件。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379901488-9.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Tencent to End Official Repair Services for Mainland Chinese Nintendo Switch on December 31",
-    "content_en": "Tencent Nintendo Switch announced that repair and customer support services for official mainland Chinese Nintendo Switch consoles, OLED models, and related accessories will permanently end on December 31. Users requiring repairs must submit requests and mail their devices before the cutoff date.\n\nThe service termination covers a wide array of official accessories, including Joy-Cons, docks, power adapters, Pro Controllers, charging grips, Ring-Cons, and the Poké Ball Plus.\n\nThis announcement follows the termination of online network services for mainland Chinese Switch units on May 15. Tencent cautioned that if a hardware repair requires a motherboard replacement, users will no longer be able to re-download previously owned digital games or software applications."
+    "title_zh": "国行 iPhone 升级 iOS 27.3 后可接收地震、台风预警",
+    "content_zh": "据界面新闻援引澎湃新闻报道，苹果 12 月 15 日推送的 iOS 27.3 更新支持公共预警系统的警报推送，国行 iPhone 可通过系统接收地震、台风等预警信息。\n\n实测显示，升级后打开「设置」里的「通知」，滑到页面底部就能找到「政府警报」，其中包括迫近威胁警报、测试警报等选项。\n\n苹果支持文档显示，「政府警报」默认开启，接收警报需要使用受支持运营商提供的 SIM 卡或 eSIM。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465154992-6.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "iOS 27.3 Brings Native Earthquake and Typhoon Emergency Alerts to iPhones in China",
+    "content_en": "Apple's latest iOS 27.3 update brings native support for public emergency warnings to iPhones in mainland China, enabling users to receive real-time alerts for severe weather and natural disasters, such as earthquakes and typhoons.\n\nAfter updating, users can access these settings by navigating to **Settings > Notifications** and scrolling to the bottom to find the **Government Alerts** section, which includes toggles for imminent threat alerts and test broadcasts.\n\nAccording to Apple's official documentation, government alerts are enabled by default. To receive emergency notifications, devices must be connected using a supported carrier SIM or eSIM."
   },
   {
-    "title_zh": "OpenAI：智能体贡献了企业用户 76% 的输出量，占比半年翻倍",
-    "content_zh": "OpenAI 12 月 15 日发布的企业使用报告显示，按模型输出的 token 数计算，Codex、ChatGPT Work 和 Dots 等智能体产品在企业客户中的用量占比，从今年 5 月的 38% 升至 11 月的 76%。\n\n企业之间的使用差距也在扩大。OpenAI 每月按每名活跃用户平均产生的输出 token 数给企业客户排名，再比较排名前 10% 和位于中间 10% 的两组企业。5 月，前一组的人均输出量是后一组的 4.9 倍，到 11 月已达 8.1 倍。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379902061-10.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "AI Agents Now Drive 76% of Enterprise Output, OpenAI Report Shows",
-    "content_en": "According to an enterprise usage report released by OpenAI on December 15, AI agents—including Codex, ChatGPT Work, and Dots—now account for 76% of model output tokens among corporate clients. This represents a dramatic surge from 38% in May, effectively doubling agent usage in just six months.\n\nThe report also highlights a widening divide between top enterprise adopters and average users. OpenAI ranked corporate clients by average output tokens per active user, comparing the top 10% of power users against the median 10%. In May, power users generated 4.9 times more output per user than the median group; by November, that gap expanded to 8.1 times."
+    "title_zh": "新国标充电宝卖到四五百元、民航局回应将预留过渡期",
+    "content_zh": "界面新闻 12 月 16 日在电商平台调查发现，主流品牌的新国标充电宝从百元出头卖到四五百元。同等容量和规格下，新国标产品普遍比旧国标版本贵 60 元至 100 元。\n\n在小米天猫官方旗舰店，同样是 20000mAh、22.5W、自带充电线的充电宝，未标注新国标的浅灰色款标价 105.67 元，标注新国标的款式为 166.06 元。\n\n磁吸、大功率快充等功能还会拉大价差。界面新闻查询，某款「小云朵」三合一新国标充电宝标价 656 元。\n\n另据澎湃新闻报道，民航局 12 月 16 日回应，旅客携带充电宝乘机新规的施行日期尚未确定。在正式规定生效前，旧国标充电宝只要 3C 标识清晰、不属于召回型号或批次，额定能量等符合现行要求，乘坐境内航班时仍可随身携带。\n\n按征求意见稿，过渡期结束后，旅客在境内购买的充电宝须符合新国标才能带上飞机。民航局表示，会考虑新品生产周期、认证转换和存量充电宝的更换节奏，为企业和旅客预留合理的过渡期。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465158136-7.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "New Safety Standards Drive Up Power Bank Prices; China's Aviation Authority Assures Grace Period",
+    "content_en": "Prices for power banks compliant with China's latest national safety standards have risen sharply, with mainstream models selling for up to several hundred yuan. According to an e-commerce survey by Jiemian News, new-standard products are generally 60 to 100 yuan more expensive than legacy models of identical capacity and specifications. High-end features such as magnetic charging and high-wattage fast charging have pushed prices even higher, with certain premium models listed at over 650 yuan.\n\nAddressing growing consumer concerns, the Civil Aviation Administration of China (CAAC) clarified on December 16 that the official implementation date for new flight regulations regarding power banks has not yet been set. Until the formal rules take effect, passengers may continue bringing legacy power banks on domestic flights, provided they feature clear 3C safety certification, are not subject to recalls, and meet current energy capacity limits.\n\nThe CAAC emphasized that a reasonable transition period will be granted for both manufacturers and consumers. This grace period will account for production cycles, certification transitions, and the realistic pace of device replacement before compliance with the new standard becomes strictly mandatory for air travel."
   },
   {
-    "title_zh": "Anthropic 内部约有 4.3 万个 AI 智能体同时工作，三分之一的输出用于检查",
-    "content_zh": "Anthropic 12 月 15 日公布了对公司内部 AI 智能体的研究。今年 10 月，在公司最常用的内部平台上，约有 4.3 万个智能体同时运行。同期，Anthropic 约有 5300 名员工。\n\n越来越多的智能体开始组队工作。3 月，只有 1% 的智能体参与了由至少 10 个智能体协作的项目，到 10 月，这一比例已升至 72%。\n\n按输出的 token 数计算，10 月约有三分之一的输出用来检查自己或其他智能体的工作。平均每三次会话中，就有两次出现智能体纠正自身错误的情况。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379905295-11.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Inside Anthropic: 43,000 AI Agents Run Concurrently, One-Third of Output Used for Self-Verification",
-    "content_en": "Anthropic disclosed internal research on December 15 revealing that approximately 43,000 AI agents were running concurrently on its primary internal platform in October—vastly outnumbering its human workforce of roughly 5,300 employees.\n\nMulti-agent teamwork has rapidly become the standard within the company. In March, only 1% of agents participated in projects involving ten or more collaborating agents; by October, that figure soared to 72%.\n\nQuality control accounts for a significant portion of their workload. Based on output token volume in October, roughly one-third of total output was dedicated to inspecting and verifying work. Furthermore, agents corrected their own errors in an average of two out of every three sessions."
+    "title_zh": "「奶龙」运营方发律师声明，要求停止未经授权的「奶蛙」商业化运营",
+    "content_zh": "据界面新闻报道，12 月 16 日，「奶龙」运营方第七印象委托律师发布声明，要求相关方停止未经授权使用、推广「奶蛙」形象，停止对外授权及相关商标申请。\n\n「奶蛙」是网友借助 AI 工具，以「奶龙」为原型二次创作的形象。声明称，「奶蛙」仍保留了「奶龙」的核心独创性表达，已有个别主体围绕「奶蛙」申请近 200 件商标，还推出了应用、周边商品，并对外洽谈授权。\n\n声明明确，网友出于个人娱乐目的进行的非商业二创不在此次维权范围内。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465159837-8.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "IP Owner of 'Milk Dragon' Demands End to Unauthorized Monetization of AI Derivative 'Milk Frog'",
+    "content_en": "Seventh Impression, the company behind the popular cartoon character \"Milk Dragon,\" has issued a legal statement demanding an immediate halt to the unauthorized commercial exploitation of \"Milk Frog\"—a derivative character generated by internet users using AI tools based on the original Milk Dragon design.\n\nThe legal notice demands that relevant parties cease all unauthorized use, promotion, commercial licensing, and trademark filings associated with Milk Frog. Seventh Impression noted that Milk Frog retains the core creative expressions of Milk Dragon, yet several commercial entities have already filed nearly 200 trademark applications, launched mobile apps and merchandise, and negotiated licensing deals without permission.\n\nHowever, Seventh Impression clarified that the enforcement action strictly targets commercial monetization. Non-commercial fan creations made purely for personal entertainment remain unaffected."
   },
   {
-    "title_zh": "💡 Cloudflare CEO：AI 找出老漏洞，银行每天都像在应对「千年虫」",
-    "content_zh": "Cloudflare 联合创始人兼 CEO 马修·普林斯（Matthew Prince）在接受 CNBC 节目《Mad Money》采访时表示，最近有大批金融服务公司找上门来。银行几乎每天都会遇到新发现的安全漏洞，他把这种处境形容为「每天都像在应对千年虫」。\n\n普林斯说，AI 公司不断发现漏洞，银行只能跟着一项一项处理。一些金融机构开始重新考虑把应用放在哪里。他举例说，银行可以把应用放到防护网络后面，先核验访问者身份，再让对方连接到应用。\n\n主持人吉姆·克莱默追问，AI 带来的风险究竟有多严重？普林斯打了个比方：一个人住在屋子里，不知道床底和柜子里藏着致命的怪物，照样能住得很安心，危险却一直都在。\n\n普林斯认为，许多漏洞早已存在，AI 很擅长把它们找出来。一下子看到这么多问题固然吓人，但随着人们逐一发现并修复这些漏洞，互联网和软件反倒会变得更安全。\n\n据 Business Insider 报道，普林斯预计，接下来两年互联网还会频繁出现状况。准备不足的企业可能遭遇严重的数据泄露，即使是忙着修补漏洞的团队，操作失误也可能导致服务中断。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379906641-12.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Banks Face a 'Daily Y2K' as AI Uncovers Legacy Vulnerabilities, Cloudflare CEO Warns",
-    "content_en": "In a recent interview on CNBC's *Mad Money*, Cloudflare CEO Matthew Prince revealed a massive influx of financial services clients seeking help. As AI tools rapidly uncover legacy security vulnerabilities, banks are forced to patch new flaws almost daily—a predicament Prince described as dealing with a \"Y2K bug every day.\"\n\nPrince explained that while discovering so many long-standing flaws at once is daunting, AI is simply exposing risks that were already present. He offered an analogy: living comfortably in a house unaware of monsters lurking under the bed does not mean the danger isn't real. In response, financial institutions are revamping their infrastructure, such as placing applications behind secure perimeter networks that verify user identities before granting connection.\n\nAlthough systematically addressing these vulnerabilities will ultimately make software safer, Prince cautioned that the transition will be rocky over the next two years. Unprepared organizations risk severe data breaches, while even proactive teams could accidentally trigger service outages during rushed patching efforts."
+    "title_zh": "蔡浩宇创业后的首款 AI 游戏《群星低语》将停服，玩家可申请全额退款",
+    "content_zh": "蔡浩宇创办的 Anuttacon 宣布，因公司政策调整，旗下首款 AI 互动游戏《群星低语》（Whispers from the Star）将于北京时间 12 月 24 日零点永久停服，12 月 23 日是最后一个运营日。\n\n这款买断制游戏于去年 8 月上线。团队曾在今年 2 月表示游戏会继续开放，这次在 Steam 发布的公告更改了此前的安排。\n\n据游戏那点事报道，Steam 和 iOS 玩家均可申请退款。申请截止时间为北京时间 2027 年 2 月 23 日 23 时 59 分，玩家需通过邮件提交购买凭证和收款信息。团队核实后将按订单实付金额全额退款，已通过平台退款的订单无需重复申请。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465163513-9.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Cai Haoyu’s Debut AI Game 'Whispers from the Star' to Shut Down with Full Refunds Offered",
+    "content_en": "Anuttacon, an AI startup founded by miHoYo co-founder Cai Haoyu, has announced that its first AI interactive title, *Whispers from the Star*, will permanently shut down its servers at midnight on December 24 (Beijing Time) due to corporate strategy adjustments.\n\nThe buy-to-play title originally launched in August 2023. Although the development team stated in February that the game would remain open, the latest announcement on Steam reverses that commitment, marking December 23 as its final operational day.\n\nTo compensate affected players, Anuttacon is offering full refunds for purchases made on both Steam and iOS. Players can submit purchase proofs and payment details via email until the deadline on February 23, 2027. Verified claims will be fully refunded based on the actual amount paid, while orders already refunded directly through platform channels do not need to reapply."
   },
   {
-    "title_zh": "问界新 M7 上市，增程版 28.98 万元起",
-    "content_zh": "问界新 M7 于 12 月 15 日正式上市，提供五座和六座两种布局，增程和纯电车型均有后驱、四驱可选。增程版和纯电版的起售价分别为 28.98 万元和 30.98 万元，对应的都是五座 Max 后驱版。\n\n新车全系采用 800V 高压平台，增程版配备 56kWh 磷酸铁锂电池，纯电版配备 100kWh 三元锂电池。两种动力版本的轴距均为 3030mm，车身新增「翡冷翠」和「暖阳金」两款配色。\n\n辅助驾驶方面，新 M7 搭载华为乾崑智驾 ADS 5。Ultra 版配备 4 颗激光雷达，包括 1 颗 896 线双光路图像级激光雷达和 3 颗高精度固态激光雷达。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379908311-13.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Huawei-Backed AITO Launches Upgraded M7 SUV Starting at 289,800 Yuan",
-    "content_en": "The upgraded AITO M7 officially launched on December 15, offering both extended-range electric (EREV) and fully electric (BEV) powertrains in five- and six-seat configurations. Starting prices are set at 289,800 yuan ($40,600) for the EREV model and 308,800 yuan for the BEV variant, both available with rear-wheel or all-wheel drive options.\n\nBuilt on an advanced 800V high-voltage architecture, the EREV version packs a 56 kWh LFP battery, while the pure electric model carries a 100 kWh ternary lithium battery pack. Both powertrains share a 3,030 mm wheelbase and feature two new colorways: Emerald Green and Warm Sun Gold.\n\nFor intelligent driving, the new M7 integrates Huawei's Qiankun ADS 5 suite. The premium Ultra trim is equipped with a quad-LiDAR setup, including a flagship 896-line dual-light path image-grade LiDAR alongside three high-precision solid-state LiDAR sensors."
+    "title_zh": "百度回应文心智能体平台停运：相关能力已并入「百度一镜」",
+    "content_zh": "百度回应文心智能体平台停运一事，称相关产品能力已整合至旗下数字人平台「百度一镜」。据新黄河报道，该平台主要用于数字人直播、视频制作和实时互动。\n\n文心智能体平台此前发布公告，将于 12 月 31 日零点停止运营。届时，用户已经创建的智能体、插件、工作流和知识库都将无法使用。\n\n今年 8 月底，平台已关闭创建智能体、做同款和创建工作流的入口，当时已有的智能体仍可使用和编辑。百度提醒用户在停服前完成备份和迁移，有收益的用户可前往百度交易平台提现。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465165779-10.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Baidu to Shut Down Ernie Agent Platform, Integrating Features into Digital Human Service",
+    "content_en": "Baidu has announced that its Ernie Agent Platform will permanently cease operations at midnight on December 31. Following the shutdown, all user-created AI agents, plugins, workflows, and knowledge bases will become completely inaccessible.\n\nThe Chinese tech giant clarified that the platform's core capabilities have been integrated into \"Baidu Yijing,\" its specialized service focused on digital human livestreaming, video creation, and real-time interactive avatars.\n\nFeature creation on the agent platform was already suspended in late August. Baidu urges users to complete data backups and migrations before the deadline, while reminding creators with earnings to process withdrawals via the Baidu Transaction Platform."
   },
   {
-    "title_zh": "谷歌发布音乐模型 Lyria 4，可以只改一段副歌或换掉一种乐器",
-    "content_zh": "谷歌 DeepMind 12 月 15 日发布音乐生成模型 Lyria 4。用户可以录下一段哼唱，让它扩写成最长 5 分钟、采样率为 48kHz 的歌曲。\n\n生成音乐前，Lyria 4 会先列出带时间标记的歌曲结构，标明各段的乐器、速度、歌词和过渡方式。用户可以在对话中要求它重写某一段，或单独替换一条乐器音轨，保留其余部分。\n\n谷歌已开始向符合条件的 Google AI Ultra 订户开放 Lyria 4，入口包括 Google Flow Music、Gemini 应用、Google AI Studio 和 Gemini API。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379910418-14.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Google DeepMind Unveils Lyria 4 AI Music Model with Precision Track Editing",
-    "content_en": "Google DeepMind has introduced Lyria 4, an advanced music generation AI model capable of expanding simple hummed melodies into full-length, high-fidelity songs up to five minutes long at a 48kHz sampling rate.\n\nUnlike traditional music generators, Lyria 4 outlines a timestamped structural breakdown before composing, detailing instruments, tempo, lyrics, and transitions. This allows users to iteratively edit specific parts—such as rewriting a chorus or replacing a single instrument track—without altering the rest of the track.\n\nLyria 4 is currently rolling out to eligible Google AI Ultra subscribers through Google Flow Music, the Gemini app, Google AI Studio, and the Gemini API."
+    "title_zh": "字节跳动大模型业务年度经常性收入超过 500 亿元",
+    "content_zh": "12 月 16 日，火山引擎总裁谭待在 FORCE 原动力大会上披露，截至 11 月底，字节跳动大模型业务的年度经常性收入（ARR）已超过 500 亿元。\n\n据《科创板日报》报道，进入 12 月，豆包大模型日均 Token 调用量已达到 400 万亿，较去年同期增加了 6 倍。\n\n据界面新闻报道，谭待还公布了高调用量客户的规模。火山引擎的「万亿 Tokens 俱乐部」已有超过 500 家成员，豆包工作和飞书的「万亿 Tokens 俱乐部」成员则超过 100 家。\n\n梁汝波在会上披露，豆包工作与飞书两项业务的企业客户 ARR 合计已超过 65 亿元。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465167721-11.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "ByteDance's AI Model Business Surpasses 50 Billion Yuan in Annual Recurring Revenue",
+    "content_en": "ByteDance’s large language model (LLM) business has reached a major financial milestone, generating over 50 billion RMB in Annual Recurring Revenue (ARR) as of late November. The figure was disclosed by Tan Dai, President of Volcano Engine, at the company's FORCE conference on December 16.\n\nDriven by rapid enterprise adoption, daily token consumption for ByteDance's flagship Doubao model reached 400 trillion in December, marking a sixfold increase compared to the same period last year. Volcano Engine's \"Trillion Tokens Club\"—which tracks high-volume enterprise clients—now counts over 500 members, while Doubao Work and Feishu jointly boast more than 100 enterprise members in the same tier.\n\nAdditionally, ByteDance CEO Liang Rubo revealed that the combined enterprise ARR for Doubao Work and enterprise collaboration platform Feishu has surpassed 6.5 billion RMB, highlighting the accelerating commercialization of ByteDance's AI ecosystem."
   },
   {
-    "title_zh": "英伟达推出首款决策模型 Nemotron 3.5 Decision，专做选择题",
-    "content_zh": "英伟达 12 月 15 日发布开放模型 Nemotron 3.5 Decision，参数量约为 80 亿。开发者给出一段材料、一个问题和一组选项，模型会直接返回每个选项的概率，省去生成和解析一段文字的步骤。\n\n例如，收到一张客服工单后，智能体可以先让模型判断工单是否紧急，再根据概率决定是直接分派，还是把拿不准的工单交给更大的模型或人工处理。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379911556-15.gif!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "NVIDIA Debuts Nemotron 3.5 Decision, an 8B Parameter Model Built for Multiple-Choice Tasks",
-    "content_en": "NVIDIA has released Nemotron 3.5 Decision, an open-weights 8-billion-parameter model designed specifically to streamline automated decision-making. Given context, a query, and a set of options, the model outputs raw probabilities for each choice, bypassing the slower process of generating and parsing text.\n\nThis specialized architecture enables automated agents to make rapid triage decisions. For instance, in customer support workflows, the model can assess ticket urgency probabilities to automatically route straightforward issues while escalating ambiguous cases to human agents or larger LLMs."
+    "title_zh": "Cloudflare 年报：约六成网页请求来自机器人",
+    "content_zh": "Cloudflare 发布 2026 年度互联网报告。在其网络观测到的 HTML 网页请求中，约 60% 来自自动化程序，包括搜索爬虫、AI 训练爬虫和替用户访问网页的 AI 助手。\n\n人在网上的活动也在增加。在流量稳定的网站样本中，来自人的各类请求增长了 27%，自动化请求则增长了 94%。\n\n到了 11 月，搜索爬虫和 AI 训练爬虫分别占已验证机器人请求的 19% 和 18%。单看 AI 助手发出的网页请求，Claude 在 9 月超过 ChatGPT，第四季度平均占到这一类别的一半。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465170519-12.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Cloudflare Report: Bots Account for Nearly 60% of Web Page Requests",
+    "content_en": "Automated programs now drive the majority of web activity, accounting for roughly 60% of all HTML page requests, according to Cloudflare's latest annual internet report. This automated traffic includes search engine crawlers, AI model training bots, and AI assistants fetching web content for users.\n\nWhile human online activity remains on the rise—up 27% across a stable sample of monitored websites—automated traffic has expanded at a far steeper pace, surging 94%. As of November, search crawlers and AI training crawlers represented 19% and 18% of verified bot requests, respectively.\n\nNotably, the report revealed a shift in traffic generated by AI assistants. Anthropic's Claude surpassed OpenAI's ChatGPT in web request volume in September, capturing an average of nearly 50% of all AI assistant web activity throughout the fourth quarter."
   },
   {
-    "title_zh": "吉考斯工业推出《赛博朋克：边缘行者 2》联名服饰和斜挎包",
-    "content_zh": "吉考斯工业 12 月 15 日发售《赛博朋克：边缘行者 2》联名系列，把动画角色的服装和随身物件做成了夹克、卫衣、棉服和包。\n\n以角色「D」为原型的工装衬衫夹克，背后绣有蛇帮徽记。以 CAPRI 为原型的连帽棉服可以双面穿，一面印满数据流图案，翻过来则是纯黑色。\n\n罗曼的黄色背包也有了对应的三点式斜挎包，内层可以放下 Nintendo Switch 2，包身留有贴角色光栅魔术贴的位置。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379927161-24.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "GCORES' GFX Brand Launches Official Cyberpunk: Edgerunners Apparel and Accessory Line",
-    "content_en": "Apparel brand GFX Industries officially launched a new line inspired by *Cyberpunk: Edgerunners* on December 15. The collection translates iconic character outfits and gear into wearable fashion, including jackets, hoodies, padded coats, and bags.\n\nFeatured pieces include a workwear shirt jacket inspired by the character \"D,\" detailed with an embroidered Snake Gang emblem on the back. Another key item is a reversible hooded padded coat modeled after CAPRI, featuring a digital data-stream print on one side and a clean, solid black finish on the other.\n\nThe lineup also includes a three-point crossbody bag based on Roman's signature yellow backpack. Designed for modern tech, it offers enough internal space to accommodate a Nintendo Switch 2 and includes dedicated exterior velcro slots for displaying lenticular character patches."
+    "title_zh": "消息称 OpenAI 高管讨论明春上市，最快明年 2 月底公开招股文件",
+    "content_zh": "据 The Information 援引知情人士消息，OpenAI 部分高管讨论过最快在明年 2 月底公开招股文件，为春季上市做准备。公司仍在评估多个时间方案，股市表现可能影响最终安排。\n\nOpenAI 已于今年 6 月向监管机构秘密提交上市申请，随后推迟了上市计划。知情人士称，公司计划在未来几天与证券交易所会面，讨论上市事宜。OpenAI 发言人表示，公司不评论传闻或猜测。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465178586-13.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "OpenAI Eyes Spring IPO, Could File Publicly as Early as Late February",
+    "content_en": "OpenAI executives have reportedly discussed releasing their initial public offering (IPO) paperwork as early as late February, setting the stage for a potential spring debut, according to sources cited by *The Information*. However, the company is still evaluating multiple timelines, and market conditions could impact the final schedule.\n\nThe AI giant secretly filed its IPO application with regulators in June before pausing the plans. Sources indicate that OpenAI management plans to meet with stock exchange officials in the coming days to discuss listing details. A company spokesperson declined to comment on the matter."
   },
   {
-    "title_zh": "任天堂日服会员游戏库新增《平成 新·鬼岛》前后篇等 4 款游戏",
-    "content_zh": "任天堂 12 月 15 日更新了日服 Nintendo Switch Online 的超级任天堂游戏库，加入《平成 新·鬼岛》前篇和后篇、《Super Drakkhen》和《Mr. Nutz》。\n\n《平成 新·鬼岛》把原作里跟随主角冒险的狗、猴子和雉鸡推到了台前。玩家需要反复调查场景、和角色交谈来寻找线索，后篇还穿插了动作和解谜小游戏。\n\n另外两款作品都发行于 1994 年。《Super Drakkhen》是一款动作角色扮演游戏。在《Mr. Nutz》里，玩家则要操纵松鼠，用踩踏、甩尾和扔橡果迎战敌人。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379929400-25.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "Nintendo Switch Online Japan Adds Four Classic SNES Titles Including 'Heisei Shin Onigashima'",
-    "content_en": "Nintendo expanded its Super Famicom (SNES) library for Nintendo Switch Online subscribers in Japan on December 15, adding four retro titles: *Heisei Shin Onigashima* (Parts 1 & 2), *Super Drakkhen*, and *Mr. Nutz*.\n\n*Heisei Shin Onigashima* shifts focus to the companion dog, monkey, and pheasant from the original tale. Players advance the story by investigating environments and speaking with non-player characters to uncover clues, with Part 2 incorporating action and puzzle minigames.\n\nThe remaining two additions both debuted in 1994. *Super Drakkhen* delivers classic action-RPG gameplay, while *Mr. Nutz* is a side-scrolling platformer starring a heroic squirrel who attacks enemies with tail swipes, stomps, and thrown acorns."
+    "title_zh": "Counterpoint：预计明年超 5000 万部智能手机将用上翻新存储芯片",
+    "content_zh": "Counterpoint Research 预计，全球搭载翻新存储芯片的智能手机出货量将从今年的约 2000 万部增至明年的 5000 万部以上，占比从 1.9% 升至 4.9%。\n\n这些芯片来自废旧手机主板，拆下后要经过筛选、清洁、测试和重新植球，再进入流通渠道。与同容量全新芯片的合约价相比，翻新芯片可节省 40% 至 60% 的采购成本，主要用于入门级手机。\n\nCounterpoint 研究总监 Tarun Pathak 表示，除了不同批次的质量差异，供货也是难题。手机厂商通常希望锁定至少半年的供应，小型翻新芯片供应商却往往两三个月就会断货。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465181870-14.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Over 50 Million Smartphones to Use Refurbished Memory Chips Next Year, Report Shows",
+    "content_en": "Global shipments of smartphones powered by refurbished memory chips are projected to surge from roughly 20 million units this year to over 50 million in 2025, according to Counterpoint Research. This growth would increase their market penetration from 1.9% to 4.9%.\n\nHarvested from discarded phone motherboards, these chips are sorted, cleaned, tested, and reballed before re-entering the market. Primarily used in entry-level devices, refurbished memory offers procurement cost savings of 40% to 60% compared to contract prices for new chips.\n\nDespite the cost benefits, adoption faces hurdles. Counterpoint Research Director Tarun Pathak pointed out that alongside quality variance across batches, supply constraints pose a major challenge. While smartphone makers typically prefer locking in six-month supply commitments, smaller refurbishers often face inventory depletion within two to three months."
   },
   {
-    "title_zh": "第 99 届奥斯卡公布 12 个奖项短名单，《奥德赛》以 7 项领跑",
-    "content_zh": "当地时间 12 月 15 日，美国电影艺术与科学学院公布第 99 届奥斯卡金像奖 12 个奖项的短名单。《奥德赛》在有资格参评的 7 个奖项中全部入围。\n\n《沙丘 3》《Digger》和《La Bola Negra》各入围 5 项，《挽救计划》和《Wildwood》各入围 4 项。漫威新片《复仇者联盟 5》未能进入最佳视觉效果奖短名单。",
-    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797379930796-26.jpg!360",
-    "date": "2026-12-16 08:18",
-    "title_en": "99th Oscars Shortlists Announced: 'The Odyssey' Leads with Seven Nominations",
-    "content_en": "The Academy of Motion Picture Arts and Sciences unveiled shortlists for 12 categories for the 99th Academy Awards on December 15. *The Odyssey* emerged as the leading contender, securing spots in all seven eligible categories.\n\nOther major contenders include *Dune: Part Three*, *Digger*, and *La Bola Negra*, each earning five shortlist spots, followed by *Project Hail Mary* and *Wildwood* with four mentions each.\n\nNotably, Marvel Studios' *Avengers 5* failed to make the cut for the Best Visual Effects shortlist."
+    "title_zh": "曝 SpaceX 正与博通合作开发自用 AI 芯片",
+    "content_zh": "路透社援引两名知情人士消息称，SpaceX 正与博通合作开发 AI 芯片。两人都表示，双方没有计划交由特斯拉和 SpaceX 在得州合建的 Terafab 工厂生产。\n\n其中一人称，SpaceX 计划委托台积电代工，目标是最早在 2028 年年中投产。不过，两名知情人士都表示，芯片设计可能要到 2029 年才能达到投产要求。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465183306-15.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "SpaceX Teaming Up with Broadcom to Develop Custom AI Chips",
+    "content_en": "SpaceX is collaborating with Broadcom to develop in-house artificial intelligence chips, according to two sources familiar with the matter cited by Reuters. The reports indicate there are no plans to manufacture the hardware at the Texas \"Terafab\" facility joint-owned by Tesla and SpaceX.\n\nInstead, SpaceX aims to outsource manufacturing to Taiwan Semiconductor Manufacturing Company (TSMC), targeting a production launch as early as mid-2028. However, both sources noted that the chip design may not reach production readiness until 2029."
+  },
+  {
+    "title_zh": "小鹏在香港科学园设立研发中心，主攻机器人和通用智能",
+    "content_zh": "小鹏集团 12 月 16 日宣布成立香港研发中心，计划将其建成小鹏最大的国际研发枢纽。\n\n据汽车之家报道，中心落户香港科学园。机器人团队将研究如何控制机器人全身运动、让机器人在移动中操作物体，同时开展世界模型和具身智能体研究。\n\n小鹏已与香港大学、香港理工大学和香港科技大学启动联合研究和实习项目。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465188836-16.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "XPeng Launches Hong Kong R&D Hub to Advance Robotics and Embodied AI",
+    "content_en": "XPeng Group announced the establishment of a new research and development center in Hong Kong on December 16, aiming to build what will become its largest international R&D hub.\n\nLocated in the Hong Kong Science Park, the facility's robotics division will focus on advanced research, including full-body motion control, mobile object manipulation, world models, and embodied AI agents.\n\nTo foster local talent and accelerate technology transfer, XPeng has already initiated joint research initiatives and internship programs with the University of Hong Kong, The Hong Kong Polytechnic University, and The Hong Kong University of Science and Technology."
+  },
+  {
+    "title_zh": "清程极智用 8 张昇腾卡跑 DeepSeek，单请求每秒最多输出 1321 个 Token",
+    "content_zh": "清程极智与昇腾联合发布了一套 DeepSeek 推理加速方案，用自研的「赤兔」推理引擎，在一台配备 8 张昇腾 950DT 加速卡的服务器上运行 DeepSeek-V4.1-Flash。\n\n据昇腾 CANN 公布的测试结果，在单个用户只发起一条请求的情况下，文本生成速度峰值达到每秒 1321 个 Token。换成智能体任务，AgentX 测试中的平均输出速度为每秒 843 个 Token。\n\n清程极智已开放镜像下载，开发者可以在相同的单机八卡环境下复现测试。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465198525-17.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Qingcheng Jizhi and Ascend Boost DeepSeek Inference Speed on 8-Card Setup",
+    "content_en": "Qingcheng Jizhi, in collaboration with Huawei's Ascend, has unveiled a new inference acceleration solution for DeepSeek. Powered by Qingcheng Jizhi's proprietary \"Chitu\" engine, the setup runs DeepSeek-V4.1-Flash on a single server equipped with eight Ascend 950DT accelerator cards.\n\nBenchmark results published by Ascend CANN show that the system achieves a peak text generation speed of 1,321 tokens per second for single-user requests. When handling AI agent workloads in AgentX tests, it maintained an average output speed of 843 tokens per second.\n\nQingcheng Jizhi has released the software image for public download, enabling developers to replicate and verify the benchmark performance on identical hardware."
+  },
+  {
+    "title_zh": "长鑫科技拟入股中兴通讯，认购款将用于算力产品研发",
+    "content_zh": "中兴通讯公告称，公司于 12 月 16 日收市后与长鑫科技全资子公司长鑫存储技术（香港）有限公司签署认购协议，拟向后者定向发行约 1.48 亿股新 H 股。\n\n长鑫香港将以现金认购，每股认购价为 17.87 港元，较当日中兴通讯 H 股收盘价折让约 5%。中兴通讯计划将此次募集的资金净额用于加强算力产品研发。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465202182-18.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "ChangXin Technology to Take Stake in ZTE to Fund Computing Infrastructure R&D",
+    "content_en": "ZTE Corporation announced on December 16 that it has entered into a subscription agreement with ChangXin Storage Technology (Hong Kong), a wholly-owned subsidiary of ChangXin Technology. Under the terms of the deal, ZTE will issue approximately 148 million new H-shares to the subscriber.\n\nChangXin Hong Kong will complete the transaction in cash at HK$17.87 per share, representing a discount of roughly 5% to ZTE's H-share closing price on the day of the announcement.\n\nZTE intends to direct the net proceeds from the private placement toward bolstering its research and development capabilities in computing power and infrastructure products."
+  },
+  {
+    "title_zh": "美国四州起诉 OpenAI、Google 等公司，申请暂停部分 AI 模型开发",
+    "content_zh": "据 The Verge 报道，12 月 16 日，美国新墨西哥州、罗得岛州、肯塔基州和新罕布什尔州的总检察长在罗得岛州联邦地区法院提起诉讼，被告包括 OpenAI、Anthropic、Google、Meta、SpaceX，以及 DeepSeek、月之暗面和阿里巴巴等公司。\n\n四州指控这些公司明知产品可能危及公众安全，仍在缺乏充分防护措施的情况下推进研发。诉状还指控相关企业违反联邦儿童隐私保护法规。\n\n四州申请法院颁发全美范围的初步禁令，暂停开发和测试可能因自主行动、故障或人为滥用而造成或显著助长大规模危害的模型，并要求企业在测试或部署新模型前接受可由独立第三方强制执行的标准。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465211616-19.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Four U.S. States Sue Tech Giants Seeking Halt to High-Risk AI Model Development",
+    "content_en": "Attorneys general from four U.S. states—New Mexico, Rhode Island, Kentucky, and New Hampshire—have filed a federal lawsuit against major AI and technology companies, including OpenAI, Anthropic, Google, Meta, SpaceX, DeepSeek, Moonshot AI, and Alibaba.\n\nThe lawsuit accuses these firms of recklessly advancing AI development without adequate safety measures, despite awareness of potential risks to public safety. It also alleges violations of federal child privacy protection regulations.\n\nThe plaintiffs are asking the court to issue a nationwide preliminary injunction to halt the development and testing of AI models capable of causing or significantly contributing to mass harm. Furthermore, they are demanding that companies submit to enforceable, independent third-party standards prior to testing or deploying new models."
+  },
+  {
+    "title_zh": "沙特主权财富基金将整合 EA 和 Savvy，EA 掌门人兼任新公司 CEO",
+    "content_zh": "据《综艺》和 Deadline 报道，沙特公共投资基金（PIF）12 月 16 日宣布成立 Savvy Entertainment，将游戏发行商艺电（EA）和 Savvy Games Group 纳入同一家公司。\n\nEA 首席执行官安德鲁·威尔逊将兼任新公司 CEO，EA 继续以独立公司和品牌运营。新公司旗下还将包括《宝可梦 GO》运营商 Scopely 和电竞公司 ESL FACEIT Group。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465215284-20.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Saudi PIF Consolidates EA and Savvy Games into New Entity Led by EA CEO",
+    "content_en": "Saudi Arabia's Public Investment Fund (PIF) has announced the launch of Savvy Entertainment, bringing game publisher Electronic Arts (EA) and Savvy Games Group under a single entity.\n\nEA Chief Executive Officer Andrew Wilson will serve as CEO of the newly formed company, while EA will continue to operate as an independent business and brand.\n\nThe consolidated entity will also encompass mobile game operator Scopely and esports organization ESL FACEIT Group, marking a major restructuring of PIF's global gaming portfolio."
+  },
+  {
+    "title_zh": "一箭双星，力箭一号在日照附近海域将中国移动 03 星、泰景六号送入轨道",
+    "content_zh": "据国家航天局消息，12 月 16 日 11 时 21 分，太原卫星发射中心在山东日照附近海域发射力箭一号遥十六运载火箭。\n\n火箭搭载的中国移动 03 星和泰景六号卫星均已进入预定轨道。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465218490-21.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "China Successfully Deploys Two Satellites via Kinetica-1 Sea Launch",
+    "content_en": "The Taiyuan Satellite Launch Center successfully launched a Kinetica-1 Y16 carrier rocket from waters off the coast of Rizhao, Shandong Province.\n\nThe rocket carried the China Mobile 03 satellite and the Taijing-6 satellite, successfully placing both payloads into their designated orbits."
+  },
+  {
+    "title_zh": "💡 Anthropic 联合创始人：明年 AI 的发展速度，感觉会是今年的 10 倍",
+    "content_zh": "在接受英国天空新闻台采访时，Anthropic 联合创始人 Jack Clark 被问到，明年 AI 还能往前走多远。他的回答是，体感上会是今年的 10 倍，「所以，趁圣诞节好好睡一觉吧」。\n\nClark 说，AI 已经改变了程序员写代码的方式，他现在看到了一些迹象，类似的变化即将在科学研究和机器人领域发生。随着机器开始参与前沿科学研究，他预计人们会迎来一轮新的科学发现。\n\n他还把一项预测提前了一年。此前，Clark 认为 AI 到 2028 年才可能完全靠自己开发出更强的下一代 AI，现在他觉得，2027 年实现这种「递归式自我改进」的可能性更大。他主张保留人类对研发过程的控制权。\n\n谈到如何控制风险，Clark 主张由政府制定行业共同遵守的规则。他说，Anthropic 已经把约 100 名原本负责提升模型能力的技术人员调去做安全工作，还邀请了第三方评估人员进公司测试。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465221677-22.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Anthropic Co-founder Predicts AI Progress Could Feel 10x Faster Next Year",
+    "content_en": "In a recent interview with Sky News, Anthropic co-founder Jack Clark stated that the pace of AI advancement next year could feel ten times faster than in 2024, advising people to rest well over the holidays.\n\nHaving already reshaped software development, Clark noted early signs of AI transforming scientific research and robotics, which he expects will trigger a new wave of scientific discovery. He also updated his timeline for AI achieving \"recursive self-improvement\"—where AI independently builds more advanced models—moving his prediction up from 2028 to 2027 while stressing the need for human oversight.\n\nTo manage potential risks, Clark advocated for government-enforced industry standards. He revealed that Anthropic has reassigned around 100 capabilities engineers to AI safety roles and brought in third-party auditors to test its models."
+  },
+  {
+    "title_zh": "REDMI Note 18 系列定档 12 月 22 日，首次加入 Pro Max 机型",
+    "content_zh": "REDMI 宣布，Note 18 系列将于 12 月 22 日晚 7 点发布。此次共有标准版、Pro 和 Pro Max 三款机型，Pro Max 首次出现在 Note 系列中。\n\n官方预热主打抗摔、防水、续航和流畅度。海报展示了白色和渐变蓝两种配色，其中一款手机的镜头模组上标有 5000 万像素。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465225479-23.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "REDMI Note 18 Series Set for Dec 22 Launch, Debuting First Pro Max Model",
+    "content_en": "REDMI has announced that its Note 18 series will officially launch on December 22 at 7:00 PM. The upcoming lineup includes three variants: Standard, Pro, and for the first time in the Note series, a flagship Pro Max model.\n\nOfficial teaser materials emphasize key features including drop resistance, waterproofing, long battery life, and system smoothness. Promotional images showcase white and gradient blue colorways, with one model featuring a 50-megapixel main camera setup."
+  },
+  {
+    "title_zh": "比亚迪第三代秦 PLUS EV 改用后驱，新增 105 升前备厢",
+    "content_zh": "比亚迪 12 月 16 日推出第三代秦 PLUS EV。两款车型的 CLTC 续航均为 505 公里，超越型指导价为 9.99 万元，卓越型为 10.99 万元。网上车市报道，叠加置换补贴后，两款车限时分别为 9.69 万元和 10.69 万元。\n\n新车基于 e 平台 3.0 Evo 打造，电机从前轴移到后轴，车头腾出了一个 105 升的前备厢。后悬架换成五连杆独立悬架，最小转弯半径从 5.5 米缩小到 4.75 米。\n\n这一代秦 PLUS EV 还首次用上 CTB 电池车身一体化技术，配备宽温域热泵，单电机最大功率为 100 千瓦。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465228071-24.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "BYD Launches 3rd-Gen Qin PLUS EV with Rear-Wheel Drive and 105L Frunk",
+    "content_en": "BYD has officially introduced the third-generation Qin PLUS EV, priced between 99,900 and 109,900 RMB (with limited-time trade-in offers reducing prices to 96,900 and 106,900 RMB). Both available trims provide a CLTC range of 505 kilometers.\n\nBuilt on the e-Platform 3.0 Evo architecture, the EV transitions to a rear-wheel-drive layout by relocating the motor to the rear axle. This design frees up space under the hood for a 105-liter front trunk (frunk). Additionally, the vehicle adopts a five-link independent rear suspension, reducing its minimum turning radius from 5.5 meters to 4.75 meters.\n\nThe updated sedan also incorporates BYD's Cell-to-Body (CTB) battery integration, a wide-temperature heat pump, and a single motor producing a maximum output of 100 kW."
+  },
+  {
+    "title_zh": "苹果与 LG 合作的智能门锁开售，戴着 Apple Watch 靠近就能开门",
+    "content_zh": "苹果 12 月 16 日宣布，Apple Home Collection 系列首批 7 款 LG 智能家居配件在部分市场开售，涵盖智能门锁、可视门铃、室内摄像头、室外摄像头、带泛光灯的摄像头、智能温控器和温度传感器。\n\n其中，智能门锁在美国和加拿大开售，支持苹果钱包中的家庭钥匙。用户携带兼容的 iPhone 或佩戴 Apple Watch 走近家门，门锁就能自动解锁，无需把设备贴到锁上。\n\n可视门铃则用两颗摄像头分别看人和包裹，正面的 2.5K 摄像头拍摄访客，底部的全高清摄像头对准门前地面。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465232064-25.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Hands-Free Apple-LG Smart Lock Hits the Market",
+    "content_en": "Apple has launched the first seven LG smart home accessories under the Apple Home Collection in select markets. The lineup includes a smart lock, video doorbell, indoor and outdoor cameras, a floodlight camera, a smart thermostat, and a temperature sensor.\n\nAvailable in the U.S. and Canada, the new smart lock supports Home Key in Apple Wallet. It allows users to unlock their doors automatically simply by walking up to them while wearing an Apple Watch or carrying a compatible iPhone—no physical contact required.\n\nAdditionally, the video doorbell features a dual-camera system designed to monitor both visitors and deliveries. It pairs a front-facing 2.5K camera for people with a bottom-mounted Full HD camera focused on packages on the doorstep."
+  },
+  {
+    "title_zh": "谷歌发布首款全双工语音模型 Gemini Live Duplex 1，能边说边听",
+    "content_zh": "谷歌发布了两款实时语音模型。其中，Gemini Live Duplex 1 能同时看、听和说，在自己说话时继续听用户讲话，也能对镜头里出现的变化实时作出回应。这款模型主要针对英语优化。\n\n另一款 Gemini Live 1 已接入 Gemini 手机应用的实时对话功能，支持 70 多种语言，能在连续调用多个工具的过程中向用户讲解进度。\n\n两款模型都提供超过 2000 种声音，开发者可以在 Google AI Studio 试用，或通过 Live Interactions API 接入。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465235296-26.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Google Debuts Gemini Live Duplex 1: A Full-Duplex AI Model That Listens While Speaking",
+    "content_en": "Google has released two new real-time voice models, headlined by Gemini Live Duplex 1. This full-duplex AI model can simultaneously see, hear, and speak, enabling it to process user input while actively talking and respond in real time to visual changes on camera. The model is currently optimized primarily for English.\n\nAlongside it, Google rolled out Gemini Live 1, which powers real-time voice features in the Gemini mobile app. Supporting over 70 languages, it can narrate its step-by-step progress to users while executing multi-tool workflows.\n\nBoth models offer access to over 2,000 distinct voices. Developers can experiment with them in Google AI Studio or integrate them via the Live Interactions API."
+  },
+  {
+    "title_zh": "Bungie 将于明年 3 月推出《失落星船：马拉松》免费入门版",
+    "content_zh": "据 Eurogamer 报道，Bungie 宣布，撤离射击游戏《失落星船：马拉松》（Marathon）将在明年 3 月随 Evolved 更新推出免费入门版。\n\n此前，Bungie 在 Symbiosis 更新上线时举办了一周的免费体验活动。新入门版允许玩家和好友组队，在 Tau Ceti IV 上搜集战利品，过程中可以随时升级到完整版。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465238474-27.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Bungie to Release Free Starter Edition for 'Marathon' in March",
+    "content_en": "Bungie has announced that its extraction shooter *Marathon* will introduce a free Starter Edition next March alongside its upcoming \"Evolved\" update, Eurogamer reports.\n\nThe Starter Edition will allow players to team up with friends to scavenge for loot on Tau Ceti IV, with the flexibility to upgrade to the full game at any point. The move follows a week-long free trial event previously hosted during the game's \"Symbiosis\" update."
+  },
+  {
+    "title_zh": "谷歌向四国用户免费开放 Gemini 智能体，能主动提醒日程冲突",
+    "content_zh": "谷歌宣布，美国、加拿大、澳大利亚和韩国符合条件的用户可以免费使用新版 Gemini 智能体。它能跨谷歌应用整理当天的待办事项，遇到会议时间冲突或紧急邮件时主动提醒用户。\n\n用户可以在同一个对话里先问博物馆几点开门，再把订票交给 Gemini，自己接着聊别的事。\n\n谷歌还更新了 Windows 版 Gemini。在其他应用里按下 Alt+G 就能调出迷你对话框，用户可以共享当前窗口，也能接入本地文件夹，让 Gemini 整理和编辑文件。",
+    "image_url": "",
+    "date": "2026-12-17 08:00",
+    "title_en": "Google Rolls Out Free Upgraded Gemini Agent with Proactive Scheduling in Four Countries",
+    "content_en": "Google has announced that eligible users in the US, Canada, Australia, and South Korea can now access an upgraded version of its Gemini agent for free. The updated assistant seamlessly organizes daily tasks across Google apps and proactively alerts users to meeting conflicts or urgent emails.\n\nDesigned to streamline multitasking within a single chat session, Gemini can handle multi-step workflows—such as checking venue opening hours and managing ticket bookings—without interrupting the conversation flow.\n\nAdditionally, Google updated Gemini for Windows. Pressing `Alt+G` from any desktop application now brings up a mini dialog box, allowing users to share their active window or connect local folders for instant file organization and editing."
+  },
+  {
+    "title_zh": "OPPO 成立智能影像产品线，将推出首款云台相机",
+    "content_zh": "据新浪科技报道，OPPO 首席产品官刘作虎 12 月 16 日在 INNO DAY 未来科技大会上宣布，OPPO 正式成立智能影像产品线，首款云台相机即将亮相。\n\n据 IDC 预测，到 2030 年全球手持智能相机年出货量将接近 4100 万台。OPPO 此前还成立了 AI 新硬件实验室，推出「AI 心力球」。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465241070-28.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "OPPO Establishes Smart Imaging Division, Teases Debut Gimbal Camera",
+    "content_en": "OPPO Chief Product Officer Pete Lau announced at the company's INNO DAY event on December 16 that OPPO has officially established a dedicated Smart Imaging product line. As part of this expansion, the brand is set to unveil its first gimbal camera in the near future.\n\nThe strategic move comes as market intelligence firm IDC projects global annual shipments of handheld smart cameras to approach 41 million units by 2030.\n\nThis expansion builds on OPPO's ongoing investment in emerging tech hardware, following the previous creation of its AI New Hardware Lab and the release of experimental devices like the AI Stress Ball."
+  },
+  {
+    "title_zh": "舒达推出 AI DREAM X1 床垫，能跟着睡姿调节左右两侧软硬度",
+    "content_zh": "12 月 16 日，舒达在深圳发布「AI 睡眠世界模型」，首款搭载这一模型的产品是 AI DREAM 智适应床垫 X1。\n\n据舒达介绍，床垫用三层柔性织物上的 960 个感知点识别六种睡姿。人在睡梦中翻身时，床垫会随之调整不同部位的支撑力度，左右两侧可独立进行 100 级软硬调节。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465242406-29.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Serta Unveils AI DREAM X1 Smart Mattress with Real-Time Dual-Zone Adjustment",
+    "content_en": "Serta unveiled its \"AI Sleep World Model\" on December 16 in Shenzhen, debuting the AI DREAM Smart Adaptive Mattress X1 as the first product powered by the new platform.\n\nThe smart mattress incorporates 960 sensing points embedded across three layers of flexible fabric to recognize six distinct sleeping positions.\n\nAs sleepers roll over throughout the night, the mattress dynamically adjusts targeted support. It also features 100 levels of independent firmness control for each side of the bed, allowing personalized comfort for both partners."
+  },
+  {
+    "title_zh": "Photoshop 和 Lightroom 新增生成式 AI 总开关",
+    "content_zh": "Adobe 开始为 Photoshop 和 Lightroom 推送生成式 AI 总开关。\n\n桌面端更新到 Photoshop 28.1、Lightroom 10.1 或 Lightroom Classic 16.1 后，可以在「首选项」的「生成式 AI」中取消勾选「启用生成式 AI 功能」。Photoshop 和 Lightroom 网页版也会提供这一选项。\n\n关掉后，生成式填充、扩展、移除等功能会停用，选择主体、蒙版等不依赖生成式 AI 的功能仍可使用。\n\n按 Adobe 的说明，Photoshop 的移除工具还能在关闭生成式 AI 的模式下使用。这个开关不会停用第三方插件提供的生成式 AI 功能，也不会抹掉文件里已有的元数据。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465247550-30.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "Adobe Adds Master Toggle to Disable Generative AI in Photoshop and Lightroom",
+    "content_en": "Adobe has introduced a master toggle switch that allows users to completely turn off generative AI features across Photoshop and Lightroom. Available in desktop updates (Photoshop 28.1, Lightroom 10.1, and Lightroom Classic 16.1) as well as the web versions, the option can be accessed under the Generative AI section in Preferences.\n\nDisabling the setting turns off generative tools such as Generative Fill, Generative Expand, and Generative Remove. However, non-generative features—including Select Subject, Masking, and the standard Photoshop Remove Tool—remain fully functional.\n\nAdobe noted that this master toggle does not disable generative AI features provided by third-party plugins, nor does it remove existing metadata embedded in project files."
+  },
+  {
+    "title_zh": "微信蓝包能送 Token 了，WorkBuddy 积分卡上架微信小店",
+    "content_zh": "微信派宣布，WorkBuddy 正式入驻微信小店，用户可以通过微信蓝包把积分卡送给好友。\n\n在微信「我」页面进入「小店与卡包」，搜索「WorkBuddy」即可找到店铺。除了积分卡，店里还上架了 WorkBuddy 个人标准版月卡。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465250630-31.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "WorkBuddy Launches on WeChat Store, Enabling Token Gift Cards via Blue Packets",
+    "content_en": "WorkBuddy has officially launched its official storefront on WeChat, introducing a feature that allows users to send digital token gift cards to friends using WeChat's signature \"Blue Packet\" gifting feature.\n\nUsers can access the store by searching for \"WorkBuddy\" under the \"Stores & Cards\" section in the WeChat app. In addition to token credit cards, the storefront also offers WorkBuddy's Personal Standard Edition monthly subscriptions."
+  },
+  {
+    "title_zh": "Omdia 预计美国 PC 年出货量明年将跌破 6000 万台",
+    "content_zh": "据市场研究机构 Omdia 数据，2026 年第三季度，美国 PC 出货量同比下滑 13.6%，至 1530 万台，不含平板电脑。内存涨价推高了整机价格，市场营收反而同比增长 17%，达到 190 亿美元。\n\n入门机型的出货量降幅更大。当季，美国售价低于 700 美元的 PC 出货量同比下降 28.7%。Omdia 高级分析师 Scott Braverman 表示，按目前的零部件成本，这个价位几乎没有利润空间，厂商更愿意把有限的内存留给高价机型。\n\nOmdia 预计，美国 PC 出货量今年将下降 9.9%，明年再降 8.1%，全年跌破 6000 万台，到 2028 年才会恢复增长。",
+    "image_url": "https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797465252668-32.jpg!360",
+    "date": "2026-12-17 08:00",
+    "title_en": "U.S. PC Shipments Projected to Drop Below 60 Million Units Next Year Amid Rising Component Costs",
+    "content_en": "According to market research firm Omdia, U.S. PC shipments (excluding tablets) fell 13.6% year-over-year to 15.3 million units in the third quarter. However, surging memory prices drove up average selling prices, boosting total market revenue by 17% year-over-year to $19 billion.\n\nEntry-level computers suffered the steepest drop, with shipments of PCs priced under $700 plunging 28.7% year-over-year. Omdia Senior Analyst Scott Braverman explained that current component costs leave virtually no profit margin in the budget segment, prompting manufacturers to prioritize their limited memory inventory for higher-margin models.\n\nOmdia forecasts that U.S. PC shipments will decrease by 9.9% this year and an additional 8.1% next year, dipping below 60 million units annually before regaining growth momentum in 2028."
   }
 ]
