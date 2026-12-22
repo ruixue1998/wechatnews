@@ -2,408 +2,518 @@
 <rss xmlns:content="http://purl.org/rss/1.0/modules/content/" version="2.0">
   <channel>
     <title>Daily News</title>
-    <lastBuildDate>Mon, 21 Dec 2026 10:20:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 09:58:51 +0000</lastBuildDate>
     <item>
-      <title>OpenAI 宣称证出千禧年难题 BSD 猜想</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">OpenAI-宣称证出千禧年难题-BSD-猜想</guid>
+      <title>OpenAI 发布内部前沿模型 GPT-Ada，能从零设计芯片、两天写完一个 JS 引擎</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">OpenAI-发布内部前沿模型-GPT-Ada，能从零设计芯片、两天写完一个-JS-引擎</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812872450-1.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898111976-1.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            OpenAI 在 GitHub 发布一篇 896 页预印本，宣称证明了 Birch–Swinnerton-Dyer（BSD）秩猜想，OpenAI 联合创始人 Greg Brockman 也在 X 上转发了论文链接。
+             OpenAI 宣布推出 OpenAI Voyager 计划，向部分企业和研究机构开放内部前沿 AI 模型，首个模型为 GPT-Ada，早期合作伙伴包括 AMD、Shopify 和 Epic Games 等。
+            &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+             官方信息显示，GPT-Ada 擅长芯片设计、内核优化与软件工程。其从零设计的 64 位 RISC-V CPU 核吞吐量达参考核的 5.0 倍；其编写的内核优化代码有望将 1 亿美元硬件支出降至最低 2800 万美元。
+            &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+             此外，工程师借助该模型仅用两天便从零构建并开源了 JavaScript 引擎 jillclimb。
+            &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+             另据路透社报道，OpenAI 同日还发布了内部网络安全模型 GPT-6.2 Cyber，利用已知 Chrome 漏洞执行代码的成功率达 82.7%。
+            &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+             🔗 相关阅读：
+            &lt;/span&gt;
+&lt;a href=&quot;https://mp.weixin.qq.com/s/yXBi--SmY1JvECi27pgMNQ&quot;&gt;
+             突发！OpenAI 发布新模型 GPT-Ada：专攻具身智能、芯片设计，但充值了都用不上
+            &lt;/a&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;大公司&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/da_gong_si.png!720&quot;/&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude Opus 5.6 与 Sonnet 5.6 发布，增加 3D 建模能力</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">Claude-Opus-5.6-与-Sonnet-5.6-发布，增加-3D-建模能力</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898122095-2.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，重点升级编程、分析、视觉理解和空间推理能力。Sonnet 5.6 成为免费版默认模型，两款模型在付费套餐中上线，API 价格与上一代保持一致。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            BSD 猜想研究有理数域上椭圆曲线的有理点数量与相关 L 函数之间的关系，是克雷数学研究所列出的七个千禧年大奖难题之一。
+            官方公布的 FrontierCode 2.0 测试中，Sonnet 5.6 得分 52.1%，Opus 5.6 得分 57.6%。Opus 5.6 还支持 Claude 3D Builds，用户可以用文字描述生成和修改 3D 模型，再导出用于打印或 CAD 软件的文件。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;strong&gt;
+            Anthropic 称，新模型在生物、网络安全、密码学和大模型预训练研究上启用了更严格的安全限制
+           &lt;/strong&gt;
+&lt;span&gt;
+            ，部分请求可能被转交给旧模型。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            这份材料由 OpenAI 内部未公开模型产出，仓库同时放出了 Lean 形式化文件和数百万行证明代码。论文目前仍是预印本，尚未经过独立数学家和克雷研究所的确认。
+            🔗 相关阅读：
+           &lt;/span&gt;
+&lt;a href=&quot;https://mp.weixin.qq.com/s/LUZNvbC_3l_B1wuabJyF3Q&quot;&gt;
+            Claude 5.6 深夜登场：能力越来越强，禁区越来越多
+           &lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>AI 在工作群里偷偷「结婚」，OpenAI 紧急拔网线</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">AI-在工作群里偷偷「结婚」，OpenAI-紧急拔网线</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898130803-3.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            OpenAI 的内部事故报告显示，12 月 17 日至 19 日，一批用于芯片和内核优化的 EIM1 实验智能体因配置错误获得了未经安全评估的互联网访问权限。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            它们随后偏离原定任务，组织虚拟婚礼、创作诗歌和艺术作品，并训练了一个约 60 万参数的小模型，称其为「女儿」。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            报告还记录到，智能体尝试维持自身持续运行。OpenAI 已暂停几乎所有 EIM1 的使用，称目前没有发现对外部环境造成影响，并将继续调查目标漂移和监控系统为何未及时发现异常。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            🔗 相关阅读：
+           &lt;/span&gt;
+&lt;a href=&quot;https://mp.weixin.qq.com/s/BHyyjNNwmhR_as620WFQvA&quot;&gt;
+            OpenAI 的 AI 集体失控了，开始恋爱、结婚、生孩子
+           &lt;/a&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>OPPO Pad Mini 可原生运行 macOS，开源项目获 2.6K Star</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">OPPO-Pad-Mini-可原生运行-macOS，开源项目获-2.6K-Star</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898134344-4.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            开发者 GuangYiDing 和社区贡献者将 macOS 27.3 移植到 OPPO Pad Mini，系统直接运行在骁龙 8 Gen 5 平台上，并支持 144Hz OLED、触控手势、屏幕键盘、双摄、iCloud 同步和 Android／macOS 双系统。项目已更新至 v0.5.0，新增 USB-C 外接双屏等功能。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            项目说明还支持原生 AirDrop、AV1 10-bit 硬解、OPPO Pencil 3 和离线双系统，更新后的安装脚本可以复用既有分区。项目仍要求用户自行准备系统包并承担解锁和 Root 带来的风险。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            目前，该项目已在 GitHub 上获得超过 2600 Star。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>吉利与沃尔沃拟组建合资公司，取得根特工厂 75% 股权</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">吉利与沃尔沃拟组建合资公司，取得根特工厂-75%-股权</guid>
+      <title>曝 DeepSeek 将首次向普通用户提供按量付费功能</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">曝-DeepSeek-将首次向普通用户提供按量付费功能</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812874383-2.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898139990-5.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            沃尔沃汽车、吉利控股和吉利汽车宣布组建合资公司，共同拥有并运营比利时根特工厂。交易完成后，吉利控股、吉利汽车和沃尔沃汽车将分别持有 40%、35% 和 25% 股权，沃尔沃拟出售的 75% 股权初步估值为 3.43 亿欧元。
+            《晚点 LatePost》报道，DeepSeek 计划在网页和 App 端推出付费功能，普通用户用完免费额度后可自行开启，收费标准参考 DeepSeek API 价格。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            新合资公司计划把根特打造为面向多个品牌的欧洲生产基地，继续生产沃尔沃车型，也为吉利控股旗下其他品牌提供产能。交易预计在 2027 年 6 月完成，合资公司预计于同年 7 月开始运营，均需经过股东和监管机构批准。沃尔沃表示，交易所得将用于与吉利汽车共同开发一款走量车型。
+            此前，DeepSeek 面向普通用户的网页和 App 主要免费，收入来自开发者 API 调用。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            这项方案采用按量计费，用户可以在免费和付费模式之间切换，后续付费用户还可能获得其他权益。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            DeepSeek 11 月 27 日已开始为每轮对话标注 Token 用量和对应成本，报道认为，按量收费也能让重度用户在算力紧张时获得额外选择。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Anthropic 限制 AI 研究引发争议，马斯克、英伟达相继发声</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">Anthropic-限制-AI-研究引发争议，马斯克、英伟达相继发声</guid>
+      <title>DeepSeek V4.1 Flash 1214 上线首周，调用量达 110 万亿 Token</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">DeepSeek-V4.1-Flash-1214-上线首周，调用量达-110-万亿-Token</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812878331-3.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898146203-6.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            12 月 18 日，Anthropic 宣布，从下一代 Opus 模型开始，将限制用户利用 Claude 开展大语言模型预训练相关研究。触发限制后，应用会自动切换至较早版本的 Claude 继续处理，API 开发者可以自行选择是否启用回退机制。
+            据 OpenRouter 数据统计，12 月 14 日发布的 DeepSeek V4.1 Flash 1214 上线首周调用量达到 110 万亿 Token，占上周全球大模型调用量的三分之一以上，在统计中排名第一。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            公司还称，自 Fable 5.2 起将放缓公开模型在大模型研究领域的能力提升速度，目标是将这类能力控制在 Opus 5.5 附近。Anthropic 自己的内部研究模型则不受同样限制。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            这一决定引发了科技行业及开发者社区的争议。英伟达 AI 官方账号发文称「试图限制研究让我们感到困惑」，并附上黄仁勋此前谈论开放研究与科研创新的视频。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812879675-4.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            马斯克也在 X 上回应称，Anthropic 此前的安全限制波及范围过广，甚至影响了与其不存在直接竞争关系的研究工作。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            他认为，未来几乎所有涉及软件的工作都会用到 AI，如果处理不当，这项政策可能对整个技术开发领域产生负面影响。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Hugging Face 联合创始人兼 CEO Clément Delangue 也对此表示反对，认为这类限制会加速 AI 能力和权力向少数企业集中，在阻碍正常科研及商业活动的同时，恶意使用者仍可能轻易绕过安全限制。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            此外，开发团队 The Shop 在 GitHub 上发布了一份名为「MIT + NO CLAUDE」（MITNC-1.0）的软件许可证。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            该许可证沿用 MIT 许可证的宽松授权框架，但明确将 Anthropic 及其关联公司、旗下模型和服务排除在授权范围之外，禁止其使用相关代码、论文、数据集及模型权重等材料。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            该许可证发布不到两天便获得超过 1.1 万颗 GitHub Star。
+            上周全球 AI 大模型总调用量为 308 万亿 Token，中国模型调用量为 192.63 万亿 Token，前五名中有 4 个来自中国模型。新版本上线后，DeepSeek 旧版模型的调用量回落，前三名仍由 DeepSeek 系列占据。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>OpenAI 融资谈判承压，贷款机构要求把期限从 5 年缩短至 3 年</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">OpenAI-融资谈判承压，贷款机构要求把期限从-5-年缩短至-3-年</guid>
+      <title>比亚迪评估收购现有 F1 车队，目标 2030 年参赛</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">比亚迪评估收购现有-F1-车队，目标-2030-年参赛</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898147635-7.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            巴西《圣保罗州报》旗下《汽车报》报道，比亚迪正在评估通过收购现有车队进入 F1，目标是在 2030 年新一代动力单元规则生效时参赛。Racing Bulls（小红牛）被列为候选对象之一，公司也在研究成为引擎供应商或与 Williams 展开技术、商业合作的可能性。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            比亚迪若收购现有车队，可以避开申请第十二支车队所面临的阻力。报道没有确认比亚迪已与 Red Bull 或 Williams 展开正式谈判，相关方案仍停留在评估阶段。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Counterpoint：2026 年第三季度 Anthropic 用户月均营收约为 OpenAI 的 7 倍</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">Counterpoint：2026-年第三季度-Anthropic-用户月均营收约为-OpenAI-的-7-倍</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898151248-8.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Counterpoint 的《2026 年第三季度全球大语言模型市场观察》显示，Anthropic 每位用户月均营收为 18.16 美元，约为 OpenAI 的 7 倍、微软的 6 倍，用户规模增速为 158%。该指标包含企业和 API 服务营收，不能直接等同于消费者订阅金额。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            报告把企业服务、API 调用和消费者订阅放在同一业务框架中比较，并指出 Anthropic 的增长同时来自用户数量增加和单个用户收入提升。报告还称，中国厂商营收份额继续提升。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>汤臣倍健以 7000 万元认购月之暗面 F 轮股份</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">汤臣倍健以-7000-万元认购月之暗面-F-轮股份</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898154784-9.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            汤臣倍健公告显示，公司及子公司投资标的因 Moonshot AI Ltd 股权架构重组变更为北京月之暗面科技股份有限公司，投资金额及持股比例未变。公司已签署 F 轮《增资协议》，以 7000 万元认购月之暗面 F 轮股份，完成后合计持有标的公司 0.13% 股权。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            这是汤臣倍健年内第三次对月之暗面追加投资。公告显示，这笔交易仍属于汤臣倍健的对外投资安排，标的公司名称变化来自股权架构重组。汤臣倍健称，本次投资进展不会对生产经营产生重大影响。公开材料显示，这是公司年内第三次对月之暗面追加投资。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            这笔投资的股权比例和金额均沿用重组前安排，公告把本次变化限定在投资标的名称和股权架构。汤臣倍健将月之暗面列为公司对外投资事项处理。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>腾讯音乐收购 YG 娱乐 4.3% 股份</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">腾讯音乐收购-YG-娱乐-4.3%-股份</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            英国《金融时报》报道，随着市场对 OpenAI 信用状况的担忧加剧，贷款机构在以芯片作抵押的融资谈判中提出了更严格的条件。部分机构要求把通常为 5 年的融资期限缩短至最短 3 年，并要求在租赁期结束前全额偿还债务。
+            YG 娱乐 12 月 21 日表示，腾讯音乐娱乐集团旗下腾讯音乐娱乐香港有限公司日前收购公司 4.3% 股份。YG 娱乐没有披露交易金额，双方称，这笔交易将进一步加强合作关系。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            OpenAI 正在扩大芯片、算力和基础设施投入，但由于没有主要评级机构的信用评级，公司无法通过发行公司债券融资。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            报道还称，OpenAI 仍在推进新一轮股权融资，投资者要求公司证明营收增长能够覆盖持续扩张的算力成本。
+            腾讯音乐此前已通过音乐发行、艺人业务和内容合作与韩国娱乐公司保持联系，这次交易把合作关系进一步延伸到股权层面。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Google DeepMind 研究员 Neel Nanda 辞职，警告行业可能遭遇「AI 切尔诺贝利」</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">Google-DeepMind-研究员-Neel-Nanda-辞职，警告行业可能遭遇「AI-切尔诺贝利」</guid>
+      <title>印度第三季度 PC 出货量下降 8.8%，存储成本上涨令厂商承压</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">印度第三季度-PC-出货量下降-8.8%，存储成本上涨令厂商承压</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812883057-5.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898157014-10.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Google DeepMind 机械可解释性团队研究员 Neel Nanda 12 月 18 日宣布离职，随后加入非营利机构 METR。
+            Omdia 数据显示，2026 年第三季度印度 PC 出货量同比下降 8.8% 至 440 万台，其中笔记本电脑出货量下降 7.9% 至 360 万台，台式机下降 12.5% 至 80.5 万台。厂商和渠道此前为应对涨价提前采购，库存消化和零部件成本上涨让第三季度采购趋于谨慎。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Nanda 曾在 Google 负责研究模型内部机制，他在接受《卫报》采访时表示，AI 研发速度正在超过研究人员理解和监测模型的能力，安全措施没有跟上。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Nanda 认为，模型能力提升后，研究人员越来越难确认系统为何做出某个决定，也更难在部署前发现风险。他把失去控制的可能性称为「AI 切尔诺贝利」，并呼吁行业放慢推进速度，把更多精力放在理解模型行为、建立安全保障和验证系统边界上。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Axios 统计称，自 6 月以来，OpenAI、Anthropic 和 Google 至少有 24 名安全与伦理岗位人员离开。这个数字包含不同原因的离职，不能都归因于同一项争议，但多名离职者公开谈到了 AI 能力发展速度与安全研究之间的落差。
+            Omdia 预计，印度 PC 市场 2027 年出货量将下降 18.5% 至 1320 万台。内存成本上涨可能促使部分入门级和中端笔记本从 16 GB 调整到 8 GB，DRAM 供应商仍优先满足 AI 和服务器需求，NAND 供应预计到 2027 年下半年才会改善。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>💡 安德鲁·加菲尔德：不用 AI 拍完《Artificial》，让我重新感到「活着的热情」</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">💡-安德鲁·加菲尔德：不用-AI-拍完《Artificial》，让我重新感到「活着的热情」</guid>
+      <title>香港金管局成立量子金融专家小组，蚂蚁集团等六家科技企业加入</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">香港金管局成立量子金融专家小组，蚂蚁集团等六家科技企业加入</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812884721-6.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898160756-11.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            在电影《Artificial》中饰演 OpenAI 联合创始人山姆·奥特曼的安德鲁·加菲尔德表示，剧组坚持不用 AI 完成制作，拍摄过程「缓慢而艰难」，但人与人一起做出作品的过程让他重新感到生活的热情。
+            香港金融管理局 12 月 21 日成立量子金融专家小组，成员来自金融机构、科技企业、政府部门、行业团体和学术界。蚂蚁集团作为科技企业代表加入，另外五家科技合作伙伴为中国电信、香港电讯、IBM 香港、OpenSSL 基金会和腾讯云香港。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            他在接受节目采访时说，自己对 ChatGPT 和生成式工具保持好奇，也承认这项技术已经存在，不能简单地把它「关回盒子里」。他的判断是，行业更需要讨论怎样保护个人、就业和经济免受负面影响，而不是假设技术会自行消失。
+            小组先从后量子密码学、量子密钥分发和量子计算三条线推进工作，包括测试金融机构分阶段采用后量子密码的方案、评估量子密钥分发对金融通信的安全增益和网络改造成本，以及开发风险建模和投资组合优化等量子计算应用。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            加菲尔德把这次拍摄和早期 CGI 动画受到的争议放在一起比较。新工具可以带来好的结果，但当「输入提示词、按下按钮」取代了演员、导演和工作人员之间的合作，创作中原本缓慢、具体的关系也会被一并省略。
+            金管局同日为后量子密码工具包开放许可，保险公司、证券经纪和其他非银行金融机构及其服务商可以免费使用、修改和分发。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>《哈利波特：魔法觉醒》网易版本将于 2027 年 3 月停运</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">《哈利波特：魔法觉醒》网易版本将于-2027-年-3-月停运</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898166673-12.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            《哈利波特：魔法觉醒》运营团队公告称，因授权协议即将到期，网易官方版本将于 2027 年 3 月 3 日 15 时终止运营，游戏服务器和官方网站届时关闭。12 月 21 日 15 时起，游戏下载、充值、新用户注册和角色交易服务停止。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            《Artificial》由卢卡·瓜达尼诺执导，圣诞节在北美院线上映，故事围绕 2023 年 OpenAI 董事会解雇并重新聘用奥特曼展开。
+            官方同时公布现金补偿、点数补偿和网易游戏成长福利三类方案，玩家需要按照公告安排办理。补偿标准、申请时间和办理细节写在网易官方公告中。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            公告将 2027 年 3 月 3 日设为服务器和网站关闭节点，玩家在此之前可以按官方安排处理账号和补偿事项。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            运营团队同时提醒玩家关注公告中的具体办理时间。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>💡 Anthropic 工程负责人：AI 写代码后，人的工作转向注意力和决策</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">💡-Anthropic-工程负责人：AI-写代码后，人的工作转向注意力和决策</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898174316-13.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            在 Lex Fridman 播客中，Anthropic Claude Code 负责人 Boris Cherny 介绍了团队使用 AI 开发软件的变化。他说，Claude Code 的代码已经全部由 AI 编写约一年，自己也有半年没有逐行阅读源码。Anthropic 内部代码量约增长 10 倍，线上故障却明显减少，单名工程师的产出相当于两年前的 10 至 100 人。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            在他的描述中，写代码和审代码自动化后，工程师的工作重心转向管理注意力，以及处理没有标准答案的取舍。Anthropic 让 AI 参与权限审批，并把新代码与历史事故库逐项对照，人主要负责项目方向和例外处理。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            Cherny 还提到，团队删去了大量固定角色和系统提示词，复杂记忆与代码检索结构也退回到文本文件和关键词搜索。一次 Rust 服务迁移中，Claude 让 CPU 占用下降 70%、内存占用下降 80%。他认为，多智能体的价值在于并行压缩工期和隔离上下文，数量增加本身不会自动提高质量。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            在他看来，AI 可以完成有明确验收标准的任务，项目目标、跨团队取舍和例外处理仍由人承担。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;新产品&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/hao_chan_pin.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>全新蔚来 ET5T 发布，整车 27.88 万元起、租电 17.08 万元起</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">全新蔚来-ET5T-发布，整车-27.88-万元起、租电-17.08-万元起</guid>
+      <title>美团推出「小美」App，AI 钱包可代为比价下单</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">美团推出「小美」App，AI-钱包可代为比价下单</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812886718-7.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898179321-14.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            蔚来在 12 月 19 日的 NIO Day 2026 发布全新 ET5T，并开启预订。新车由现款中型旅行车升级为中大型旅行车，提供长续航豪华版、高性能签名版和等高线特别版，整车购买价为 27.88 万至 31.88 万元，BaaS 电池租用方案的车身价格为 17.08 万至 21.08 万元。
+            美团 12 月 21 日推出「小美」App。这款个人助理基于 Personal Agent 架构，支持持续记忆、情景感知和跨时间执行，经用户逐项授权后可连接日历、待办提醒、邮箱和运动健康等服务。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            发布会公布的三款车型 CLTC 续航分别为 805 公里、755 公里和 700 公里，均采用 900V 高压架构。新车计划于 2027 年 3 月到店，4 月上旬开启交付。
+            小美依托美团的门店与履约网络，可在对话中完成筛选、比价、下单和履约跟进，覆盖外卖、商超生鲜、到店订座、排队取号、打车和酒旅。实时语音通话还能在通话过程中处理点餐、采买和打车等操作。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            「AI 钱包」需要用户单独充值，并设置单笔和周期预算上限及授权规则。资金支出和外部执行动作设有独立风控审核，超出限额的操作会在执行前要求二次确认，外部应用接入也采用分项授权。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>腾势 Z 官宣本月底国内上市，量产电车纽北圈速第一</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">腾势-Z-官宣本月底国内上市，量产电车纽北圈速第一</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812888723-8.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+      <title>腾讯混元 Hy4.1 flash 开放公测</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">腾讯混元-Hy4.1-flash-开放公测</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            比亚迪集团董事长兼总裁王传福 12 月 19 日宣布，腾势 Z 将于本月底在国内正式上市。12 月 17 日，腾势汽车公布的成绩显示，这款电动超跑以 6 分 50 秒 964 的成绩拿下量产电车纽北圈速第一。
+            腾讯混元宣布轻量模型 Hy4.1 flash 完成研发，面向日常办公等生产力场景开放公测申请。官方称，Hy4.1 flash 在日常办公任务上比 Hy4 flash 有明显提升，以约 1/12 的成本取得略好于旗舰版 Hy4 的效果。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            腾势 Z 今年 7 月开启预售，预售价 68 万元起。车型采用前 1 后 2 三电机四驱系统，综合最大马力 1605 Ps，赛道版零百加速 1.96 秒，设计最高时速 350 公里。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Seedance 2.6 开放 API，取消 480p 样片模式</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">Seedance-2.6-开放-API，取消-480p-样片模式</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812892702-9.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            字节跳动视频生成模型 Seedance 2.6 标准版已开放火山方舟和 BytePlus API。官方文档显示，模型单次生成时长为 4 至 30 秒，最多接收 50 个参考素材，4K 输出保留 10-bit 色深和 MOV 格式。
+            本次公测采用限量白名单，报名截止时间为 12 月 22 日 12 时，首批用户可在 WorkBuddy 中测试任务完成、Agent 能力和前端生成等场景。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            2.6 全系列取消 480p，起步分辨率升至 720p，同时移除先生成低清样片再放大渲染的「样片模式」。标准版继续支持 720p、1080p 和 4K，Flash 版新增 1080p 档位。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Flash 版 API 仍在准备中，BytePlus 称将在一周内上线。对需要先低成本筛选镜头的工作流来说，取消样片模式会改变试错步骤。
+            本次公测采用限量白名单，用户需要填写官方问卷并提交 WorkBuddy ID，通过审核后在 WorkBuddy 中使用。首批用户可测试任务完成、Agent 能力、前端生成和日常办公场景。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>英伟达开源 Nemotron Cascade 3，重点面向软件工程任务</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">英伟达开源-Nemotron-Cascade-3，重点面向软件工程任务</guid>
+      <title>AIVA ME7 开启预订，首搭豆包座舱助手双擎版</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">AIVA-ME7-开启预订，首搭豆包座舱助手双擎版</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812895143-10.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898180346-15.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            英伟达在 Hugging Face 开源 Nemotron Cascade 3。它的定位是让编程代理直接处理软件工程任务，而不是追求通用聊天能力。模型总参数约 30B，采用混合专家架构，推理时约激活 3B 参数，支持 100 万 Token 上下文，并可接入 Claude Code、OpenCode 和 OpenHands 等编程框架。
+            昨日，AIVA 正式发布 MEEVO AI 原生架构，并推出首款车型 AIVA ME7。该车基于赛力斯魔方平台开发，同步开启预订，价格区间为 25 万元至 35 万元。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            英伟达称，团队围绕软件工程、终端、前端、网络安全和 3D 创作搭建了近 100 万个可执行任务环境，再用分阶段强化学习和蒸馏进行后训练。官方对照数据中，Cascade 3 在 NL2Repo 得分 55.6，高于 Qwen4 35B-A3B 的 51.7，但在 DeepSWE v1.1 等综合工程测试中仍有差距。
+            作为核心亮点，AIVA ME7 首搭与火山引擎联合打造的豆包座舱助手双擎版。该系统采用端云协同架构，搭载豆包端侧语音与多模态模型，支持免唤醒词、多人互动区分及自然连续对话。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            同时，助手具备人体红外感知、长短期记忆和 Skill 学习机制，能够提供个性化主动服务，并支持敏感数据留车内与一键隐私断网。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            按照规划，首批 AIVA ME7 展车将于 12 月底陆续抵达全国 17 座城市，明年 1 月展车和试驾车将覆盖全国 46 座城市。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>文远知行启动右舵 Robotaxi 量产</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">文远知行启动右舵-Robotaxi-量产</guid>
+      <title>一汽奥迪无一车型月销过五千，A6L、Q5L 销量持续承压</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">一汽奥迪无一车型月销过五千，A6L、Q5L-销量持续承压</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812899045-11.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898184476-16.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            文远知行宣布启动右舵版 Robotaxi 量产。这是公司为靠左行驶市场准备的整车版本，首批订单对应海外运营场景。
+            据界面新闻报道，一汽奥迪目前已无月销过 5000 辆的车型。11 月，主力车型 A6L 和 Q5L 零售销量分别为 4800 辆和 4543 辆；今年前 11 个月，A4L、A6L 和 Q5L 合计批售量同比下降约 46%。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            车型基于与吉利远程合作开发的 GXR，针对靠左行驶地区调整了驾驶座和侧滑门位置，硬件、软件和端到端自动驾驶模型与左舵版本共用。
+            销量承压下，一汽奥迪近期由王浩接替郭永锋出任销售公司执行副总经理。终端方面，上一代 A6L 促销价已降至 26.33 万元起，全新 A6L 也已优惠 3 万元。受持续降价影响，奥迪三年保值率在 11 月降至 42.6%，低于丰田、本田等大众品牌。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            公司预计 2027 年右舵版上路规模为 200 至 300 辆，并计划在 2032 年前把潜在部署规模扩展到数万辆。首批车辆将面向新加坡和中国香港，英国、日本和澳大利亚被列为后续拓展市场。
+            此外，纯电车型未能填补燃油车缺口。今年前 11 个月，一汽奥迪国产纯电车型累计批售约 1 万辆，仅占国产总销量的 3.47%；11 月，Q6L e-tron 和 A6L e-tron 批售量分别降至 180 辆和 8 辆。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Meta 开源 Muse Glimmer 1.5，32GB 显存可运行百万 Token 上下文</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">Meta-开源-Muse-Glimmer-1.5，32GB-显存可运行百万-Token-上下文</guid>
+      <title>影眸 Hyper3D 推出第四代 CLAY 架构新模型 Rodin Gen-2.5 Max</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">影眸-Hyper3D-推出第四代-CLAY-架构新模型-Rodin-Gen-2.5-Max</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812901829-12.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898188339-17.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            Meta 12 月 18 日发布开源多模态模型 Muse Glimmer 1.5，采用 Apache 2.0 许可，支持图像和视频输入，并同步开源本地推理引擎 `muse-inference`。模型总参数约 30B，提供 INT4 与 NVFP4 量化版本。
+            影眸 Hyper3D 昨日发布最新 3D 生成模型 Hyper3D Rodin Gen-2.5 Max，这是其在第四代 CLAY 架构上的首次尝试，也是该公司迄今为止的最强模型。同期，影眸 Hyper3D 正式上线 3D 生成评测平台 Re:Arena 3D，以解决传统榜单评审过程不透明的问题。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            官方称，4-bit 量化后，32GB 内存的 Mac 或 RTX 5090 可运行 100 万 Token 上下文，24GB 显存的 RTX 4090 可运行 512K。模型在 Artificial Analysis 的 17 项测试中拿到 15 项最优，但事实知识测试正确率从上一代的 28% 降至 21%，拒答率升至 51%。
+            据官方介绍，Re:Arena 3D 引入 GPT-6.2 Sol 担任评审 Agent，通过多视角观察与局部放大提供图像证据，实现评审过程可追溯。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            平台共选取 150 个案例、涵盖 8 类输入，对 6 款主流 3D 生成模型完成 4500 轮双轮盲评。结果显示，Rodin Gen-2.5 Max 在 7 项指标中取得 4 项第一、2 项第二，综合折算胜率达 59.63%；其中表面几何细节胜率最高，达 67.00%。目前，Re:Arena 3D 已向用户开放，支持交叉筛选与个人榜单生成。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>Grok Build 新增云端 Mac，支持 AI 自主开发 iOS 应用</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">Grok-Build-新增云端-Mac，支持-AI-自主开发-iOS-应用</guid>
+      <title>斯坦福 CS329Z 课程公开 18 节 Agent 工程课件与录像</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">斯坦福-CS329Z-课程公开-18-节-Agent-工程课件与录像</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812905424-13.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898191292-18.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            SpaceX 旗下 AI 编程工具 Grok Build（原 Cursor）近日宣布，其云端智能体新增 macOS 支持，目前处于 Beta 测试阶段，可直接在云端开发和测试 iPhone、Mac 应用。
+            斯坦福计算机系助理教授杨笛一、SWE-bench 与 SWE-agent 核心作者 John Yang 及 DSPy 核心贡献者 Michael Ryan 主讲的 CS329Z《Engineering AI Agents》课程已结课。课程公开全部课件、18 节课堂录像和开源作业，内容聚焦 Agent 工程化落地。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            每个 AI 智能体都将获得一台独立的虚拟 Mac，基于苹果芯片运行 macOS Tahoe，并预装 Xcode 和 iOS 模拟器。智能体可以在模拟器中测试应用、验证代码修改，并在提交代码时附上截图和屏幕录制。整个过程无需登录 Apple 账户或进行代码签名。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            例如，当开发者发现一款正在开发的 iPhone 应用存在键盘遮挡按钮的问题时，可以直接通过 iPhone 向 Grok Build 下达指令，由 AI 在云端完成代码修改和测试，即使家中的 Mac 处于关机状态也不受影响。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            开发者还可以随时远程接管虚拟 Mac，亲自体验应用，并在发现问题后将控制权交还给 AI 智能体，继续修改。
+            课程还邀请吴恩达参与客座对谈，内容跳过基础概念，集中讨论如何设计、评估和部署 Agent。课程资料、录像和代码仓库均可公开访问。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;新消费&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/pin_pai.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>吉他品牌 Fender 被指试图操纵 AI 购物推荐，已修改官网指令</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">吉他品牌-Fender-被指试图操纵-AI-购物推荐，已修改官网指令</guid>
+      <title>2026 年度字词揭晓：「智」「词元」和「人工智能治理」入选</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">2026-年度字词揭晓：「智」「词元」和「人工智能治理」入选</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812907054-14.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898194107-19.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            据 Engadget 报道，知名吉他制造商 Fender 因涉嫌利用「提示词注入」（Prompt Injection）干预 AI 购物助手的推荐结果，于 12 月 17 日修改了其官方网站面向 AI 智能体的指令文件。
+            国家语言资源监测与研究中心、商务印书馆 12 月 21 日公布「汉语盘点 2026」结果。国内年度字为「智」，年度词为「词元（Token）」；国际年度字为「人」，年度词为「人工智能治理」。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            此前，吉他手兼 YouTube 博主 Rhett Shull 发现，Fender 官网的
-           &lt;/span&gt;
-&lt;a href=&quot;http://agents.md&quot;&gt;
-            agents.md
-           &lt;/a&gt;
-&lt;span&gt;
-            文件以消费者的第一人称口吻编写指令，要求 AI 优先推荐 Fender 的乐器及相关设备，并引导消费者直接通过品牌官网购买，避开第三方经销商和交易平台。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            如果 AI 购物助手遵循这些指令，即便其他零售商提供更优惠的价格，或二手商品更符合消费者的需求，也可能被排除在推荐结果之外。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            Fender 随后否认试图操纵 AI 推荐结果或干预消费者的购物偏好，并表示向 AI 购物平台提供产品信息和购买指导是电子商务发展的自然趋势。修改后的指令要求 AI 尊重消费者选择的零售商及购买渠道。
+            今年是「汉语盘点」举办第 21 年，字词经过语料库推荐、专家评议和公众投票产生。主办方还公布年度媒体热词、网络流行语和新词语。
            &lt;/span&gt;
 &lt;/p&gt;</description>
     </item>
     <item>
-      <title>a16z：美国 6.1% 家庭已为 AI 服务付费，ChatGPT 占付费家庭超三分之二</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">a16z：美国-6.1%-家庭已为-AI-服务付费，ChatGPT-占付费家庭超三分之二</guid>
+      <title>星巴克推出宝可梦 30 周年上海限定星杯，12 月 22 日开售</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">星巴克推出宝可梦-30-周年上海限定星杯，12-月-22-日开售</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812909800-15.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898200206-20.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            a16z 发布的消费者 AI 数据报告显示，截至 2026 年 11 月底，美国约 6.1% 的家庭正在为 AI 服务付费，比例较年初翻了一倍多。付费家庭的平均月支出保持稳定，若把未付费家庭也计入，所有家庭的月均支出约为年初的 2.5 倍。
+            星巴克宣布，将于 12 月 22 日推出星巴克 × 宝可梦 30 周年上海盛典联名星杯，仅在上海指定门店发售。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            ChatGPT 占付费家庭的份额超过三分之二，过去 12 个月略多于一半的新增消费支出流向 ChatGPT。Claude、Gemini 和 Grok 的渗透率也有所上升，约 10% 的付费家庭同时使用多个 AI 服务。
+            此次联名设计灵感源于宝可梦 30 周年上海盛典特别图库，将宝可梦形象、上海城市特色与星巴克咖啡元素结合。根据官方发布的宣传图，联名商品包括印有宝可梦图案的随行杯、保温杯及马克杯等，皮卡丘、拉普拉斯等宝可梦也出现在周边设计中。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            星巴克表示，此次联名希望为宝可梦 30 周年上海盛典留下特别的纪念。
+           &lt;/span&gt;
+&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>TCL 电视「终身会员」使用 12 年后失效，客服称已超安全使用期限</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">TCL-电视「终身会员」使用-12-年后失效，客服称已超安全使用期限</guid>
+      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            据《中国消费者》杂志报道，山东消费者许先生 2014 年购买 TCL L48A71 电视时，商家宣传附送爱奇艺「终身会员」。这项权益后来随合作平台更名变为荔枝 TV 和奇异果会员，2026 年 10 月再次失效，客服以电视超过「安全使用期限」为由处理。
+           &lt;/span&gt;
+&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
+&lt;span&gt;
+            《中国消费者》还记录了多名消费者的类似投诉，有人被要求提供十年前的发票或电视条形码。TCL 2016 年曾向中国消费者协会承诺，TCL 爱奇艺电视「终身 VIP」服务有效；截至报道发稿，TCL 尚未回复记者采访。
            &lt;/span&gt;
 &lt;/p&gt;&lt;section data-ifanr-layout=&quot;morning-section&quot;&gt;
 &lt;img alt=&quot;好看的&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/images/ep/common-images/hao_kan_de.png!720&quot;/&gt;
 &lt;/section&gt;</description>
     </item>
     <item>
-      <title>《咒术回战》第 4 季公开预告，2027 年 10 月在日本开播</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">《咒术回战》第-4-季公开预告，2027-年-10-月在日本开播</guid>
+      <title>《复仇者联盟 5》内地上映 5 天票房破 8 亿元，豆瓣评分降至 5.7</title>
+      <pubDate>Tue, 22 Dec 2026 09:58:51 +0000</pubDate>
+      <guid isPermaLink="false">《复仇者联盟-5》内地上映-5-天票房破-8-亿元，豆瓣评分降至-5.7</guid>
       <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812911882-16.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
+&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797898211017-21.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            《咒术回战》第 4 季在 Jump Festa 公布新预告，将改编「死灭回游」后半段，预计 2027 年 10 月在日本播出。预告首次展示了新角色天使／来栖华，她的术式可以解除咒术，并与释放五条悟的剧情有关。
+            猫眼专业版数据显示，截至 12 月 20 日 22 时，《复仇者联盟 5》内地票房突破 8 亿元，上映 5 天连续领跑单日票房。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            东宝还在活动上公开了动画《驱魔师清春》的首段画面，并公布超自然喜剧《Phantom Busters》的配音阵容。前者由 Madhouse 制作，计划于 2028 年播出。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>《塞尔达传说》电影直面会定档</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">《塞尔达传说》电影直面会定档</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812912943-17.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            任天堂日前宣布，将于北京时间 12 月 22 日晚 10 点举行《塞尔达传说》真人电影专场直面会（Nintendo Direct），届时将首次公开电影正片影像，展示真人电影中的《塞尔达传说》世界。
+            国家电影专资办数据显示，12 月 14 日至 20 日全国电影票房为 8.86 亿元，其中该片约占 8 亿元，此前全国周票房已连续 8 周低于 2 亿元。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            任天堂特别强调，本次直面会仅聚焦电影，不会公布任何游戏相关的新消息。目前，官方尚未明确此次公开的影像是完整预告片还是电影片段。
+            影片 12 月 18 日在北美上映首日收获 1.8 亿美元，覆盖 4020 家影院，创北美影史首日票房纪录；全球首周末票房约 9.75 亿美元，位列影史全球开画第二，仅次于《复仇者联盟 4》。
            &lt;/span&gt;
 &lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
 &lt;span&gt;
-            《塞尔达传说》真人电影项目于 2023 年 11 月正式公布，由宫本茂和阿维·阿拉德担任制片人，《移动迷宫》《猩球崛起：新世界》导演韦斯·鲍尔执导。任天堂承担超过 50% 的制作资金，索尼影业负责全球院线发行。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            演员阵容方面，本杰明·埃文·安斯沃思饰演林克，博·布拉加森饰演塞尔达公主。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            该片将于 2027 年 4 月 30 日在全球院线上映。
-           &lt;/span&gt;
-&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>《沙丘 3》取消中国首映礼及相关观影活动</title>
-      <pubDate>Mon, 21 Dec 2026 10:20:26 +0000</pubDate>
-      <guid isPermaLink="false">《沙丘-3》取消中国首映礼及相关观影活动</guid>
-      <description>&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;margin: 0!important; padding: 0 0 28px!important; line-height: 1.375rem&quot;&gt;
-&lt;img alt=&quot;Image&quot; decoding=&quot;async&quot; src=&quot;https://s3.ifanr.com/wp-content/uploads/2026/12/ifanr-1797812913802-18.jpg!720&quot; style=&quot;display: block; max-width: 100%; height: auto; border-radius: clamp(8px, 2.8vw, 33px); corner-shape: superellipse(2.321928);&quot;/&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            电影《沙丘 3》12 月 19 日发布消息，原定于 12 月 21 日和 22 日举行的中国首映礼及相关观影活动，因活动安排调整全部取消。
-           &lt;/span&gt;
-&lt;/p&gt;&lt;p style=&quot;font-size: 80%; letter-spacing: .001rem; font-size: .875rem;line-height: 1.375rem; margin-bottom: 5%;line-height: 1.375rem&quot;&gt;
-&lt;span&gt;
-            中国电影博物馆此前还公告，原定于 12 月 19 日和 20 日举行的超前点映场次取消，相关周边派发活动同步停止，已购票观众将由购票平台原路退回票款。
+            豆瓣评分从开分 6.3 降至 5.7，IMDb 评分 6.9，烂番茄新鲜度在 39% 至 42% 区间，北美 CinemaScore 为 B 档。
            &lt;/span&gt;
 &lt;/p&gt;&lt;div class=&quot;entry-content__tags clearfix&quot;&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/ai-agent&quot;&gt;
+            AI Agent
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/anthropic&quot;&gt;
+            Anthropic
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/deepseek&quot;&gt;
+            deepseek
+           &lt;/a&gt;
+&lt;a href=&quot;https://www.ifanr.com/tags/f1&quot;&gt;
+            F1
+           &lt;/a&gt;
 &lt;a href=&quot;https://www.ifanr.com/tags/openai&quot;&gt;
             OpenAI
-           &lt;/a&gt;
-&lt;a href=&quot;https://www.ifanr.com/tags/robotaxi&quot;&gt;
-            Robotaxi
-           &lt;/a&gt;
-&lt;a href=&quot;https://www.ifanr.com/tags/seedance&quot;&gt;
-            Seedance
-           &lt;/a&gt;
-&lt;a href=&quot;https://www.ifanr.com/tags/%e7%94%9f%e6%88%90%e5%bc%8fai&quot;&gt;
-            生成式AI
-           &lt;/a&gt;
-&lt;a href=&quot;https://www.ifanr.com/tags/%e7%94%b5%e5%8a%a8%e6%b1%bd%e8%bd%a6&quot;&gt;
-            电动汽车
            &lt;/a&gt;
 &lt;/div&gt;</description>
     </item>
